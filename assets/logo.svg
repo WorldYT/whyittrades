@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-label="Why It Trades">
+  <rect width="1080" height="1080" fill="#0B0B0B"/>
+  <g fill="#6E6E6E" stroke="#6E6E6E" stroke-width="10" stroke-linecap="round">
+    <!-- candle 1 -->
+    <rect x="250" y="500" width="70" height="170" rx="6" stroke="none"/>
+    <line x1="285" y1="455" x2="285" y2="500"/>
+    <!-- candle 2 -->
+    <rect x="360" y="430" width="70" height="240" rx="6" stroke="none"/>
+    <line x1="395" y1="375" x2="395" y2="430"/>
+    <!-- candle 3 (slightly shorter than 2) -->
+    <rect x="470" y="455" width="70" height="215" rx="6" stroke="none"/>
+    <line x1="505" y1="410" x2="505" y2="455"/>
+    <!-- candle 4 -->
+    <rect x="580" y="360" width="70" height="310" rx="6" stroke="none"/>
+    <line x1="615" y1="310" x2="615" y2="360"/>
+  </g>
+  <g fill="#D4A017" stroke="#D4A017" stroke-width="10" stroke-linecap="round">
+    <rect x="690" y="280" width="70" height="390" rx="6" stroke="none"/>
+    <line x1="725" y1="215" x2="725" y2="280"/>
+  </g>
+  <text x="540" y="820" text-anchor="middle" fill="#F3EFE6"
+        font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700"
+        letter-spacing="8">WHY IT TRADES</text>
+</svg>
