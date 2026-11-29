@@ -1,0 +1,1554 @@
+{
+  "generated_at": "2026-11-29T02:45:10.803456-06:00",
+  "generated_at_ct": "Nov 29, 2026, 2:45 AM CT",
+  "timezone": "America/Chicago",
+  "brand": {
+    "name": "Why It Trades",
+    "handle": "@whyittrades",
+    "instagram": "https://www.instagram.com/whyittrades/",
+    "tagline": "News, then the trade."
+  },
+  "disclaimer": "Not financial advice. This is market information, not a recommendation to buy or sell anything. Directions on this page are labelled possibilities, not trade calls. Markets can move for reasons this page does not cover. Do your own work.",
+  "export": {
+    "source": "trading-bot daily export",
+    "generated_at": "2026-11-29T02:40:26-06:00"
+  },
+  "headlines": [
+    {
+      "time": "2026-11-29T02:45:10.803456-06:00",
+      "time_ct": "Nov 29, 2026, 2:45 AM CT",
+      "title": "Kalshi prices a 94% chance of a 25 bp hike at the Dec 9 FOMC meeting",
+      "source": "Kalshi public trade API",
+      "url": "https://kalshi.com/markets/kxfeddecision",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "TLT",
+        "DXY"
+      ],
+      "possible_direction": "mixed",
+      "why": "Market-implied odds (last 94¢, bid/ask 93–94¢), not a forecast. A path that is already heavily priced may matter more if it is confirmed or denied than as a fresh surprise.",
+      "could_move": [
+        {
+          "ticker": "TLT",
+          "direction": "watch",
+          "note": "Rates path; possibility only."
+        },
+        {
+          "ticker": "IWM",
+          "direction": "watch",
+          "note": "Small caps are often sensitive to the policy rate; possibility only."
+        },
+        {
+          "ticker": "DXY",
+          "direction": "watch",
+          "note": "Dollar often reacts to the funds-rate path; possibility only."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-29T02:45:10.803456-06:00",
+      "time_ct": "Nov 29, 2026, 2:45 AM CT",
+      "title": "The Fed’s next FOMC meeting is December 8–9, 2026, with a Summary of Economic Projections",
+      "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "TLT",
+        "DXY"
+      ],
+      "possible_direction": "watch",
+      "why": "Official meeting dates from the Federal Reserve calendar. Policy, the statement, and SEP dots can possibly move rates, the dollar, and index futures. This is not a call.",
+      "could_move": [
+        {
+          "ticker": "TLT",
+          "direction": "watch",
+          "note": "Possibility only."
+        },
+        {
+          "ticker": "SPY",
+          "direction": "watch",
+          "note": "Possibility only."
+        },
+        {
+          "ticker": "DXY",
+          "direction": "watch",
+          "note": "Possibility only."
+        }
+      ]
+    },
+    {
+      "time": "2026-12-04T07:30:00-0600",
+      "time_ct": "Fri, Dec 4, 7:30 AM CT",
+      "title": "U.S. nonfarm payrolls are due Friday, Dec 4 at 7:30 AM CT (forecast 92K, previous 165K)",
+      "source": "Forex Factory calendar, via the market-intelligence lab econ feed",
+      "url": "https://www.forexfactory.com/calendar",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "TLT",
+        "DXY",
+        "IWM"
+      ],
+      "possible_direction": "watch",
+      "why": "A jobs print that is stronger or weaker than the forecast can possibly move rate-path odds, the dollar, and index futures into the Dec 9 FOMC meeting. This is a calendar alert, not a call.",
+      "could_move": [
+        {
+          "ticker": "TLT",
+          "direction": "watch",
+          "note": "Rate-path sensitivity. Possibility only."
+        },
+        {
+          "ticker": "DXY",
+          "direction": "watch",
+          "note": "Dollar often reacts to labor data. Possibility only."
+        },
+        {
+          "ticker": "SPY",
+          "direction": "watch",
+          "note": "Index futures often reprice around the print. Possibility only."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-27T00:00:00-06:00",
+      "title": "US BTC spot ETF flows: net -389.0 US$m on 2026-11-27",
+      "source": "Farside",
+      "url": "https://farside.co.uk/btc/",
+      "tickers": [
+        "BTC",
+        "IBIT"
+      ],
+      "possible_direction": "bearish",
+      "why": "Latest published US BTC spot ETF day was a net outflow of -389.0 US$m (Farside public table). Direction follows the flow sign, not a price forecast.",
+      "as_of": "2026-11-27T00:00:00-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "BTC",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "IBIT",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-27T00:00:00-06:00",
+      "title": "US ETH spot ETF flows: net -69.4 US$m on 2026-11-27",
+      "source": "Farside",
+      "url": "https://farside.co.uk/eth/",
+      "tickers": [
+        "ETH",
+        "ETHA"
+      ],
+      "possible_direction": "bearish",
+      "why": "Latest published US ETH spot ETF day was a net outflow of -69.4 US$m (Farside public table). Direction follows the flow sign, not a price forecast.",
+      "as_of": "2026-11-27T00:00:00-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "ETH",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "ETHA",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-27",
+      "time_ct": "2026-11-27",
+      "title": "The 10-year Treasury yield was 4.94% on 2026-11-27",
+      "source": "U.S. Treasury daily yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "tickers": [
+        "TLT",
+        "SPY",
+        "IWM",
+        "XHB"
+      ],
+      "possible_direction": "watch",
+      "why": "Higher long-term yields can possibly weigh on duration-sensitive trades and housing-related names, and support the dollar; lower yields can possibly do the reverse. This is context, not a call.",
+      "could_move": [
+        {
+          "ticker": "TLT",
+          "direction": "watch",
+          "note": "Long duration. Possibility only."
+        },
+        {
+          "ticker": "XHB",
+          "direction": "watch",
+          "note": "Housing is often rate-sensitive. Possibility only."
+        },
+        {
+          "ticker": "IWM",
+          "direction": "watch",
+          "note": "Small caps often react to the rate path. Possibility only."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-29",
+      "time_ct": "2026-11-29",
+      "title": "Global crypto market cap was $2.01 trillion (-5.55% over 24h); BTC dominance 58.4%",
+      "source": "CoinGecko global market data, via the intel lab",
+      "url": "https://www.coingecko.com/en/global-charts",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "IBIT",
+        "COIN",
+        "MSTR"
+      ],
+      "possible_direction": "bearish",
+      "why": "24-hour CoinGecko snapshot. A broad market-cap move can possibly spill into BTC, ETH, and related equity names; this is not a call.",
+      "could_move": [
+        {
+          "ticker": "BTC",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "ETH",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "IBIT",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "COIN",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        },
+        {
+          "ticker": "MSTR",
+          "direction": "bearish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-29T02:31:02-06:00",
+      "title": "IREN +5.9% (last 13.61)",
+      "source": "Yahoo Finance (intel datacenter watch)",
+      "url": null,
+      "tickers": [
+        "IREN"
+      ],
+      "possible_direction": "bullish",
+      "why": "Observed daily move of +5.9% on the Yahoo quote (a printed move, not a forecast).",
+      "as_of": "2026-11-29T02:31:02-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "IREN",
+          "direction": "bullish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-29T02:31:01-06:00",
+      "title": "APLD +5.7% (last 12.99)",
+      "source": "Yahoo Finance (intel datacenter watch)",
+      "url": null,
+      "tickers": [
+        "APLD"
+      ],
+      "possible_direction": "bullish",
+      "why": "Observed daily move of +5.7% on the Yahoo quote (a printed move, not a forecast).",
+      "as_of": "2026-11-29T02:31:01-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "APLD",
+          "direction": "bullish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-29T02:30:58-06:00",
+      "title": "NBIS +5.3% (last 89.46)",
+      "source": "Yahoo Finance (intel datacenter watch)",
+      "url": null,
+      "tickers": [
+        "NBIS"
+      ],
+      "possible_direction": "bullish",
+      "why": "Observed daily move of +5.3% on the Yahoo quote (a printed move, not a forecast).",
+      "as_of": "2026-11-29T02:30:58-06:00",
+      "direction_is_soft": true,
+      "could_move": [
+        {
+          "ticker": "NBIS",
+          "direction": "bullish",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-28T09:10:36-06:00",
+      "title": "APLD: What Could New China Chip Curbs Mean For Applied Digital (APLD)?",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/could-china-chip-curbs-mean-151036208.html?.tsrc=rss",
+      "tickers": [
+        "APLD"
+      ],
+      "possible_direction": "watch",
+      "why": "Down-leaning wording matched: chip curbs. Collector tag: data-center mention.",
+      "as_of": "2026-11-28T09:10:36-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "APLD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-28T04:39:19-06:00",
+      "title": "GEV: Caterpillar Soars 10% in a Week as Jensen Huang’s Return Revives the AI Trade. Is It Still a Buy?",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/caterpillar-soars-10-in-a-week-as-jensen-huangs-return-revives-the-ai-trade-is-it-still-a-buy?ref=yahoofinance&tlnk=yf-261128-7rhfwrcg&.tsrc=rss",
+      "tickers": [
+        "GEV"
+      ],
+      "possible_direction": "watch",
+      "why": "Up-leaning wording matched: soars. Collector tag: data-center mention.",
+      "as_of": "2026-11-28T04:39:19-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "GEV",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-28T04:34:08-06:00",
+      "title": "GEV: GE Vernova Just Dropped 18% in a Month on Data Center Fears. Is It Time to Sell, or Load Up?",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/ge-vernova-just-dropped-18-in-a-month-on-data-center-fears-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-923r6rpx&.tsrc=rss",
+      "tickers": [
+        "GEV"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-11-28T04:34:08-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "GEV",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-27T17:20:02-06:00",
+      "title": "VST: Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/texas-is-racing-to-approve-spacexs-24-billion-starbase-data-center-before-its-new-governor-can-halt-it?ref=yahoofinance&tlnk=yf-261127-5cjgmqwx&.tsrc=rss",
+      "tickers": [
+        "VST"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-11-27T17:20:02-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "VST",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-27T14:29:49-06:00",
+      "title": "APLD: Applied Digital Has Over $41 Billion in Leases but Needs Billions to Build",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-over-41-billion-202949598.html?.tsrc=rss",
+      "tickers": [
+        "APLD"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-11-27T14:29:49-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "APLD",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-27T14:28:43-06:00",
+      "title": "IREN: IREN Is Transitioning From Bitcoin Mining to AI Cloud",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/iren-transitioning-bitcoin-mining-ai-202843357.html?.tsrc=rss",
+      "tickers": [
+        "IREN"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-11-27T14:28:43-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "IREN",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-27T11:34:38-06:00",
+      "title": "IREN: IREN Stock Jumps 8% as Analysts See 340% Upside Despite Sell Signals",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-jumps-8-analysts-173438398.html?.tsrc=rss",
+      "tickers": [
+        "IREN"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-11-27T11:34:38-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "IREN",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-27T09:31:36-06:00",
+      "title": "CRWV: 5 Best Up and Coming Data Center Stocks to Buy for 2027",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/5-best-coming-data-center-153136779.html?.tsrc=rss",
+      "tickers": [
+        "CRWV"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-11-27T09:31:36-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "CRWV",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-27T05:17:00-06:00",
+      "title": "IREN: Cipher Shifts Toward HPC Leasing: Can It Achieve Stable Earnings?",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cipher-shifts-toward-hpc-leasing-111700716.html?.tsrc=rss",
+      "tickers": [
+        "IREN"
+      ],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
+      "as_of": "2026-11-27T05:17:00-06:00",
+      "direction_is_soft": false,
+      "could_move": [
+        {
+          "ticker": "IREN",
+          "direction": "watch",
+          "note": "Possibility only, not a trade call."
+        }
+      ]
+    },
+    {
+      "time": "2026-11-25T14:00:00-06:00",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "source": "Federal Reserve press RSS",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "tickers": [],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-11-25T14:00:00-06:00",
+      "direction_is_soft": false,
+      "stale_feed_note": "From the Fed press RSS. As of 2026-11-25T14:00:00-06:00. This feed can lag; the date on the card is the item date, not 'today'."
+    },
+    {
+      "time": "2026-11-25T14:00:00-06:00",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "source": "Federal Reserve press RSS",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "tickers": [],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-11-25T14:00:00-06:00",
+      "direction_is_soft": false,
+      "stale_feed_note": "From the Fed press RSS. As of 2026-11-25T14:00:00-06:00. This feed can lag; the date on the card is the item date, not 'today'."
+    },
+    {
+      "time": "2026-11-24T13:00:00-06:00",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "source": "Federal Reserve press RSS",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "tickers": [],
+      "possible_direction": "watch",
+      "why": "No clear directional wording was matched, so direction is unclear.",
+      "as_of": "2026-11-24T13:00:00-06:00",
+      "direction_is_soft": false,
+      "stale_feed_note": "From the Fed press RSS. As of 2026-11-24T13:00:00-06:00. This feed can lag; the date on the card is the item date, not 'today'."
+    }
+  ],
+  "calendar": [
+    {
+      "time_ct": "2026-12-01 09:00 CT",
+      "event": "ISM Manufacturing PMI",
+      "forecast": "55.2",
+      "prior": "55.5",
+      "source": "Forex Factory (ff_calendar_thisweek)",
+      "as_of": "2026-11-29T00:05:24-06:00",
+      "country": "USD",
+      "impact": "Medium",
+      "category": null
+    },
+    {
+      "time_ct": "2026-12-01 09:00 CT",
+      "event": "JOLTS Job Openings",
+      "forecast": "7.49M",
+      "prior": "7.52M",
+      "source": "Forex Factory (ff_calendar_thisweek)",
+      "as_of": "2026-11-29T00:05:24-06:00",
+      "country": "USD",
+      "impact": "Medium",
+      "category": null
+    },
+    {
+      "time_ct": "Wed, Dec 2, 7:15 AM CT",
+      "time_iso": "2026-12-02T07:15:00-06:00",
+      "event": "USD ADP Non-Farm Employment Change",
+      "forecast": "80K",
+      "prior": "86K",
+      "impact": "Low",
+      "country": "USD",
+      "category": "NFP",
+      "source": "Forex Factory calendar, via the market-intelligence lab econ feed",
+      "source_url": "https://www.forexfactory.com/calendar",
+      "as_of": "2026-11-29T02:41:47-0600"
+    },
+    {
+      "time_ct": "2026-12-03 09:00 CT",
+      "event": "ISM Services PMI",
+      "forecast": "54.6",
+      "prior": "54.5",
+      "source": "Forex Factory (ff_calendar_thisweek)",
+      "as_of": "2026-11-29T00:05:24-06:00",
+      "country": "USD",
+      "impact": "Medium",
+      "category": null
+    },
+    {
+      "time_ct": "Thu, Dec 3, 7:30 AM CT",
+      "time_iso": "2026-12-03T07:30:00-06:00",
+      "event": "USD Unemployment Claims",
+      "forecast": "188K",
+      "prior": "189K",
+      "impact": "Low",
+      "country": "USD",
+      "category": null,
+      "source": "Forex Factory calendar, via the market-intelligence lab econ feed",
+      "source_url": "https://www.forexfactory.com/calendar",
+      "as_of": "2026-11-29T02:41:47-0600"
+    },
+    {
+      "time_ct": "2026-12-04 07:30 CT",
+      "event": "Average Hourly Earnings m/m",
+      "forecast": "0.3%",
+      "prior": "0.4%",
+      "source": "Forex Factory (ff_calendar_thisweek)",
+      "as_of": "2026-11-29T00:05:24-06:00",
+      "country": "USD",
+      "impact": "High",
+      "category": null
+    },
+    {
+      "time_ct": "2026-12-04 07:30 CT",
+      "event": "Non-Farm Employment Change",
+      "forecast": "92K",
+      "prior": "165K",
+      "source": "Forex Factory (ff_calendar_thisweek)",
+      "as_of": "2026-11-29T00:05:24-06:00",
+      "country": "USD",
+      "impact": "High",
+      "category": "NFP"
+    },
+    {
+      "time_ct": "2026-12-04 07:30 CT",
+      "event": "Unemployment Rate",
+      "forecast": "4.1%",
+      "prior": "4.1%",
+      "source": "Forex Factory (ff_calendar_thisweek)",
+      "as_of": "2026-11-29T00:05:24-06:00",
+      "country": "USD",
+      "impact": "High",
+      "category": null
+    },
+    {
+      "time_ct": "2026-12-04 09:00 CT",
+      "event": "Prelim UoM Consumer Sentiment",
+      "forecast": "53.1",
+      "prior": "51.0",
+      "source": "Forex Factory (ff_calendar_thisweek)",
+      "as_of": "2026-11-29T00:05:24-06:00",
+      "country": "USD",
+      "impact": "Medium",
+      "category": null
+    },
+    {
+      "time_ct": "2026-12-04 09:00 CT",
+      "event": "Prelim UoM Inflation Expectations",
+      "forecast": null,
+      "prior": "4.3%",
+      "source": "Forex Factory (ff_calendar_thisweek)",
+      "as_of": "2026-11-29T00:05:24-06:00",
+      "country": "USD",
+      "impact": "Medium",
+      "category": null
+    },
+    {
+      "time_ct": "Tue–Wed, Dec 8–9, 2026",
+      "time_iso": "2026-12-09",
+      "event": "FOMC meeting and rate decision (includes Summary of Economic Projections)",
+      "forecast": null,
+      "prior": null,
+      "impact": "High",
+      "country": "USD",
+      "category": "FOMC",
+      "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "as_of": "2026-11-29T02:45:10.803456-06:00",
+      "note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote."
+    }
+  ],
+  "fed_odds": {
+    "empty": false,
+    "meeting": "On Dec 9, 2026",
+    "title": "Fed decision in Dec 2026?",
+    "meeting_dates": "December 8–9, 2026",
+    "strike_date": "2026-12-09T19:00:00Z",
+    "source": "Kalshi public trade API",
+    "source_url": "https://api.elections.kalshi.com/trade-api/v2/events/KXFEDDECISION-26DEC?with_nested_markets=true",
+    "url": "https://kalshi.com/markets/kxfeddecision",
+    "event_ticker": "KXFEDDECISION-26DEC",
+    "fetched_at": "2026-11-29T02:45:10.803456-06:00",
+    "fetched_at_ct": "Nov 29, 2026, 2:45 AM CT",
+    "exchange_last_updated": "2026-11-13T01:45:27.378586Z",
+    "note": "Market-implied probabilities from last/bid/ask on Kalshi, fetched at the timestamp above. These are not a forecast and not a trade recommendation. Outcomes are mutually exclusive. Kalshi contract metadata can lag even when the bid/ask in the same response is current.",
+    "outcomes": [
+      {
+        "label": "Hike 25bps",
+        "ticker": "KXFEDDECISION-26DEC-H25",
+        "last": 0.94,
+        "bid": 0.93,
+        "ask": 0.94,
+        "mid": 0.935,
+        "volume": "5528113.24",
+        "updated_time": "2026-10-27T18:37:20.014572Z"
+      },
+      {
+        "label": "Fed maintains rate",
+        "ticker": "KXFEDDECISION-26DEC-H0",
+        "last": 0.05,
+        "bid": 0.04,
+        "ask": 0.05,
+        "mid": 0.045,
+        "volume": "11754720.45",
+        "updated_time": "2026-10-27T18:37:20.014572Z"
+      },
+      {
+        "label": "Hike >25bps",
+        "ticker": "KXFEDDECISION-26DEC-H26",
+        "last": 0.03,
+        "bid": 0.02,
+        "ask": 0.03,
+        "mid": 0.025,
+        "volume": "9169454.63",
+        "updated_time": "2026-10-27T18:37:20.014572Z"
+      },
+      {
+        "label": "Cut >25bps",
+        "ticker": "KXFEDDECISION-26DEC-C26",
+        "last": 0.01,
+        "bid": 0.0,
+        "ask": 0.01,
+        "mid": 0.005,
+        "volume": "1037202.47",
+        "updated_time": "2026-10-27T18:37:20.014572Z"
+      },
+      {
+        "label": "Cut 25bps",
+        "ticker": "KXFEDDECISION-26DEC-C25",
+        "last": 0.01,
+        "bid": 0.0,
+        "ask": 0.01,
+        "mid": 0.005,
+        "volume": "1757852.17",
+        "updated_time": "2026-10-27T18:37:20.014572Z"
+      }
+    ]
+  },
+  "fomc": {
+    "empty": false,
+    "dates": "December 8–9, 2026",
+    "start": "2026-12-08",
+    "end": "2026-12-09",
+    "includes_sep": true,
+    "sep_note": "Meeting associated with a Summary of Economic Projections, per the official calendar footnote.",
+    "source": "Board of Governors of the Federal Reserve System, FOMC meeting calendars",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "fetched_at": "2026-11-29T02:45:10.803456-06:00",
+    "fetched_at_ct": "Nov 29, 2026, 2:45 AM CT"
+  },
+  "levels": [
+    {
+      "symbol": "BTC",
+      "support": 58903.8,
+      "resistance": 59845.0,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 59494.6
+    },
+    {
+      "symbol": "ETH",
+      "support": 1633.21,
+      "resistance": 1659.0,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 1652.08
+    },
+    {
+      "symbol": "SOL",
+      "support": 70.02,
+      "resistance": 71.27,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 70.94
+    },
+    {
+      "symbol": "XRP",
+      "support": 0.9303,
+      "resistance": 0.9455,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 0.9328
+    },
+    {
+      "symbol": "DOGE",
+      "support": 0.05615,
+      "resistance": 0.05698,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 0.05663
+    },
+    {
+      "symbol": "ARB",
+      "support": 0.10973,
+      "resistance": 0.11317,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 0.11126
+    },
+    {
+      "symbol": "PENDLE",
+      "support": 1.138,
+      "resistance": 1.172,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 1.153
+    },
+    {
+      "symbol": "SEI",
+      "support": 0.03633,
+      "resistance": 0.03885,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 0.03641
+    },
+    {
+      "symbol": "1000BONK",
+      "support": 2.04e-06,
+      "resistance": 2.11e-06,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 2.05e-06
+    },
+    {
+      "symbol": "FET",
+      "support": 0.1202,
+      "resistance": 0.1247,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 0.1217
+    },
+    {
+      "symbol": "1000PEPE",
+      "support": 3.31e-06,
+      "resistance": 3.5e-06,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 3.36e-06
+    },
+    {
+      "symbol": "XLM",
+      "support": 0.12223,
+      "resistance": 0.12442,
+      "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
+      "source": "OKX (intel crypto_pos snapshot)",
+      "as_of": "2026-11-29T01:37:26-06:00",
+      "last": 0.1229
+    },
+    {
+      "symbol": "SPY",
+      "support": 719.61,
+      "resistance": 729.15,
+      "note": "Prior regular-session low / high from Yahoo daily bars stored in research23h/SPY_1d.csv.gz (session date 2026-11-27). These are that session's extremes, not tested support or resistance.",
+      "source": "Yahoo daily (research23h/SPY_1d.csv.gz)",
+      "as_of": "2026-11-27",
+      "last": 728.32
+    },
+    {
+      "symbol": "QQQ",
+      "support": 636.72,
+      "resistance": 651.34,
+      "note": "Prior regular-session low / high from Yahoo daily bars stored in research23h/QQQ_1d.csv.gz (session date 2026-11-27). These are that session's extremes, not tested support or resistance.",
+      "source": "Yahoo daily (research23h/QQQ_1d.csv.gz)",
+      "as_of": "2026-11-27",
+      "last": 650.99
+    },
+    {
+      "symbol": "IBIT",
+      "support": 33.21,
+      "resistance": 34.72,
+      "note": "Prior regular-session low / high from Yahoo daily bars stored in research23h/IBIT_1d.csv.gz (session date 2026-11-27). These are that session's extremes, not tested support or resistance.",
+      "source": "Yahoo daily (research23h/IBIT_1d.csv.gz)",
+      "as_of": "2026-11-27",
+      "last": 33.86
+    },
+    {
+      "symbol": "COIN",
+      "support": 104.42,
+      "resistance": 108.9,
+      "note": "Prior regular-session low / high from Yahoo daily bars stored in research23h/COIN_1d.csv.gz (session date 2026-11-27). These are that session's extremes, not tested support or resistance.",
+      "source": "Yahoo daily (research23h/COIN_1d.csv.gz)",
+      "as_of": "2026-11-27",
+      "last": 107.04
+    },
+    {
+      "symbol": "MSTR",
+      "support": 78.84,
+      "resistance": 84.67,
+      "note": "Prior regular-session low / high from Yahoo daily bars stored in research23h/MSTR_1d.csv.gz (session date 2026-11-27). These are that session's extremes, not tested support or resistance.",
+      "source": "Yahoo daily (research23h/MSTR_1d.csv.gz)",
+      "as_of": "2026-11-27",
+      "last": 81.62
+    }
+  ],
+  "levels_caption": "These are recent range extremes (session or 24-hour highs and lows) as labelled by the source, not backtested key levels.",
+  "setups_omitted": 65,
+  "tape": [
+    {
+      "symbol": "SPY",
+      "last": 728.32,
+      "change_pct": 1.62,
+      "as_of": "2026-11-27",
+      "prior_date": "2026-11-25",
+      "prior_close": 716.7,
+      "source": "Yahoo Finance daily close, stored in the intel lab series table",
+      "note": "Change is vs the previous session in this series (2026-11-25), not vs Yahoo's previousClose field, which can be stale."
+    },
+    {
+      "symbol": "QQQ",
+      "last": 650.99,
+      "change_pct": 2.69,
+      "as_of": "2026-11-27",
+      "prior_date": "2026-11-25",
+      "prior_close": 633.93,
+      "source": "Yahoo Finance daily close, stored in the intel lab series table",
+      "note": "Change is vs the previous session in this series (2026-11-25), not vs Yahoo's previousClose field, which can be stale."
+    },
+    {
+      "symbol": "TLT",
+      "last": 81.27,
+      "change_pct": -1.18,
+      "as_of": "2026-11-27",
+      "prior_date": "2026-11-25",
+      "prior_close": 82.24,
+      "source": "Yahoo Finance daily close, stored in the intel lab series table",
+      "note": "Change is vs the previous session in this series (2026-11-25), not vs Yahoo's previousClose field, which can be stale."
+    },
+    {
+      "symbol": "HYG",
+      "last": 76.61,
+      "change_pct": 0.12,
+      "as_of": "2026-11-27",
+      "prior_date": "2026-11-25",
+      "prior_close": 76.52,
+      "source": "Yahoo Finance daily close, stored in the intel lab series table",
+      "note": "Change is vs the previous session in this series (2026-11-25), not vs Yahoo's previousClose field, which can be stale."
+    },
+    {
+      "symbol": "LQD",
+      "last": 104.0,
+      "change_pct": -0.28,
+      "as_of": "2026-11-27",
+      "prior_date": "2026-11-25",
+      "prior_close": 104.29,
+      "source": "Yahoo Finance daily close, stored in the intel lab series table",
+      "note": "Change is vs the previous session in this series (2026-11-25), not vs Yahoo's previousClose field, which can be stale."
+    },
+    {
+      "symbol": "GLD",
+      "last": 334.4,
+      "change_pct": 2.12,
+      "as_of": "2026-11-27",
+      "prior_date": "2026-11-25",
+      "prior_close": 327.45,
+      "source": "Yahoo Finance daily close, stored in the intel lab series table",
+      "note": "Change is vs the previous session in this series (2026-11-25), not vs Yahoo's previousClose field, which can be stale."
+    },
+    {
+      "symbol": "IBIT",
+      "last": 33.86,
+      "change_pct": -0.62,
+      "as_of": "2026-11-27",
+      "prior_date": "2026-11-25",
+      "prior_close": 34.07,
+      "source": "Yahoo Finance daily close, stored in the intel lab series table",
+      "note": "Change is vs the previous session in this series (2026-11-25), not vs Yahoo's previousClose field, which can be stale."
+    },
+    {
+      "symbol": "VIX",
+      "last": 23.81,
+      "change_pct": -11.16,
+      "as_of": "2026-11-27",
+      "prior_date": "2026-11-26",
+      "prior_close": 26.8,
+      "source": "Yahoo Finance daily close, stored in the intel lab series table",
+      "note": "Change is vs the previous session in this series (2026-11-26), not vs Yahoo's previousClose field, which can be stale."
+    }
+  ],
+  "rates": {
+    "empty": false,
+    "as_of": "2026-11-27",
+    "source": "U.S. Treasury daily yield curve, via the intel lab",
+    "items": [
+      {
+        "label": "3-month",
+        "value": 4.35,
+        "unit": "%"
+      },
+      {
+        "label": "2-year",
+        "value": 4.69,
+        "unit": "%"
+      },
+      {
+        "label": "5-year",
+        "value": 4.74,
+        "unit": "%"
+      },
+      {
+        "label": "10-year",
+        "value": 4.94,
+        "unit": "%"
+      },
+      {
+        "label": "30-year",
+        "value": 5.33,
+        "unit": "%"
+      },
+      {
+        "label": "10-year minus 2-year",
+        "value": 0.25,
+        "unit": "%"
+      }
+    ],
+    "sofr": {
+      "rate": 3.95,
+      "effective_date": "2026-11-25",
+      "source": "NY Fed, Secured Overnight Financing Rate"
+    },
+    "effr": {
+      "rate": 3.88,
+      "target_from": 3.75,
+      "target_to": 4.0,
+      "effective_date": "2026-11-25",
+      "source": "NY Fed, effective federal funds rate"
+    }
+  },
+  "etf_flows": [
+    {
+      "asset": "BTC",
+      "date": "2026-11-27",
+      "net_usdm": -389.0,
+      "source": "Farside Investors, US spot ETF flow table",
+      "url": "https://farside.co.uk/btc/",
+      "unit": "US$m as published by Farside (parsed HTML table; check if a number looks off)"
+    },
+    {
+      "asset": "ETH",
+      "date": "2026-11-27",
+      "net_usdm": -69.4,
+      "source": "Farside Investors, US spot ETF flow table",
+      "url": "https://farside.co.uk/eth/",
+      "unit": "US$m as published by Farside (parsed HTML table; check if a number looks off)"
+    }
+  ],
+  "crypto": {
+    "market_cap_usd": 2009698287929.9019,
+    "change_24h_pct": -5.5528849108558545,
+    "btc_dominance": 58.42903207522543,
+    "as_of": "2026-11-29",
+    "source": "CoinGecko global market data, via the intel lab",
+    "url": "https://www.coingecko.com/en/global-charts"
+  },
+  "earnings": [
+    {
+      "date": "2026-11-30",
+      "symbol": "RBRK",
+      "name": "Rubrik, Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "($0.38)",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "symbol": "CHA",
+      "name": "Chagee Holdings Limited",
+      "time": "time-pre-market",
+      "eps_consensus": "$0.33",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "symbol": "NNE",
+      "name": "Nano Nuclear Energy Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "($0.31)",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "symbol": "CURR",
+      "name": "Currenc Group Inc.",
+      "time": "time-not-supplied",
+      "eps_consensus": "",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "symbol": "AIV",
+      "name": "Apartment Investment and Management Company",
+      "time": "time-not-supplied",
+      "eps_consensus": "",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "symbol": "HTT",
+      "name": "High Templar Tech Limited",
+      "time": "time-not-supplied",
+      "eps_consensus": "",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "symbol": "GDEV",
+      "name": "GDEV Inc.",
+      "time": "time-not-supplied",
+      "eps_consensus": "$1.33",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "symbol": "LOT",
+      "name": "Lotus Technology Inc.",
+      "time": "time-not-supplied",
+      "eps_consensus": "",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-11-30"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "time": "time-not-supplied",
+      "eps_consensus": "",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "$0.79",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "OKTA",
+      "name": "Okta, Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "$0.43",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "NTAP",
+      "name": "NetApp, Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "$2.14",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CPRT",
+      "name": "Copart, Inc.",
+      "time": "time-pre-market",
+      "eps_consensus": "$0.40",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "TCOM",
+      "name": "Trip.com Group Limited",
+      "time": "time-after-hours",
+      "eps_consensus": "$1.07",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "MDB",
+      "name": "MongoDB, Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "$0.08",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CRDO",
+      "name": "Credo Technology Group Holding Ltd",
+      "time": "time-after-hours",
+      "eps_consensus": "$1.03",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-01"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "CRM",
+      "name": "Salesforce, Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "$2.41",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "BMO",
+      "name": "Bank Of Montreal",
+      "time": "time-pre-market",
+      "eps_consensus": "$2.69",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "BNS",
+      "name": "Bank of Nova Scotia (The)",
+      "time": "time-pre-market",
+      "eps_consensus": "$1.54",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "SNOW",
+      "name": "Snowflake Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "($0.32)",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "FIVE",
+      "name": "Five Below, Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "$1.17",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "NTSK",
+      "name": "Netskope, Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "($0.21)",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "DCI",
+      "name": "Donaldson Company, Inc.",
+      "time": "time-pre-market",
+      "eps_consensus": "$0.97",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "symbol": "DSGX",
+      "name": "The Descartes Systems Group Inc.",
+      "time": "time-after-hours",
+      "eps_consensus": "$0.61",
+      "source": "Nasdaq earnings calendar, via the intel lab",
+      "as_of": "2026-12-02"
+    }
+  ],
+  "congress": {
+    "empty": false,
+    "reason": null,
+    "source": "Office of the Clerk, U.S. House of Representatives, financial-disclosure index (filing type P)",
+    "url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+    "as_of": "2026-11-29",
+    "note": "This list is who filed a periodic transaction report, and when, not what they traded. STOCK Act reports can lag the trade by up to 45 days. Senate trade-level filings were not reachable.",
+    "items": [
+      {
+        "name": "Kevin Hern",
+        "office": "OK01",
+        "filed": "2026-11-24",
+        "doc": "20036875"
+      },
+      {
+        "name": "Daniel Meuser",
+        "office": "PA09",
+        "filed": "2026-11-24",
+        "doc": "20036848"
+      },
+      {
+        "name": "Robert For Onder",
+        "office": "MO03",
+        "filed": "2026-11-24",
+        "doc": "20036908"
+      },
+      {
+        "name": "Harriet Hageman",
+        "office": "WY00",
+        "filed": "2026-11-23",
+        "doc": "20035776"
+      },
+      {
+        "name": "Ed Case",
+        "office": "HI01",
+        "filed": "2026-11-21",
+        "doc": "20036891"
+      },
+      {
+        "name": "Jennifer McClellan",
+        "office": "VA04",
+        "filed": "2026-11-20",
+        "doc": "20036883"
+      },
+      {
+        "name": "Thomas H. Kean",
+        "office": "NJ07",
+        "filed": "2026-11-19",
+        "doc": "20036844"
+      },
+      {
+        "name": "Steve Cohen",
+        "office": "TN09",
+        "filed": "2026-11-18",
+        "doc": "20036849"
+      },
+      {
+        "name": "Michael Rulli",
+        "office": "OH06",
+        "filed": "2026-11-18",
+        "doc": "20036855"
+      },
+      {
+        "name": "Terri A. Sewell",
+        "office": "AL07",
+        "filed": "2026-11-18",
+        "doc": "20036864"
+      },
+      {
+        "name": "Byron Donalds",
+        "office": "FL19",
+        "filed": "2026-11-16",
+        "doc": "20035811"
+      },
+      {
+        "name": "Suzan K. DelBene",
+        "office": "WA01",
+        "filed": "2026-11-13",
+        "doc": "20035779"
+      },
+      {
+        "name": "James French Hill",
+        "office": "AR02",
+        "filed": "2026-11-13",
+        "doc": "20035807"
+      },
+      {
+        "name": "Jonathan Jackson",
+        "office": "IL01",
+        "filed": "2026-11-13",
+        "doc": "20035757"
+      },
+      {
+        "name": "Scott H. Peters",
+        "office": "CA50",
+        "filed": "2026-11-13",
+        "doc": "20035786"
+      },
+      {
+        "name": "David J. Taylor",
+        "office": "OH02",
+        "filed": "2026-11-12",
+        "doc": "20035831"
+      },
+      {
+        "name": "Richard W. Allen",
+        "office": "GA12",
+        "filed": "2026-11-11",
+        "doc": "20035821"
+      },
+      {
+        "name": "Lloyd Doggett",
+        "office": "TX37",
+        "filed": "2026-11-11",
+        "doc": "20035826"
+      },
+      {
+        "name": "Gilbert Cisneros",
+        "office": "CA31",
+        "filed": "2026-11-10",
+        "doc": "20035788"
+      },
+      {
+        "name": "Charles J. \"Chuck\" Fleischmann",
+        "office": "TN03",
+        "filed": "2026-11-10",
+        "doc": "9116403"
+      },
+      {
+        "name": "Julie Johnson",
+        "office": "TX32",
+        "filed": "2026-11-10",
+        "doc": "20035806"
+      },
+      {
+        "name": "David Kustoff",
+        "office": "TN08",
+        "filed": "2026-11-09",
+        "doc": "20024921"
+      },
+      {
+        "name": "Thomas Suozzi",
+        "office": "NY03",
+        "filed": "2026-11-09",
+        "doc": "20035014"
+      }
+    ]
+  },
+  "setups": [
+    {
+      "symbol": "LIT",
+      "type": "fast_move",
+      "entry": 2.5681,
+      "stop": 2.5958,
+      "target": 2.5127,
+      "status": "paper-only",
+      "source": "scanner (alerts.jsonl / scanner.db), paper-only",
+      "as_of": "2026-11-29T02:25:41-06:00",
+      "side": "short",
+      "grade": "A",
+      "why": "fast_move: 5m move +1.36% (3.1x typical 5m ATR); +1 with 4h EMA200 trend; +1 volatility expanding (ATR ratio 1.01); +1 OI -1.4% over 5m (possible flush/squeeze); +1 confluence with wick_reclaim Triage: TAKE(paper) — score 5: fast_move: 5m move +1.36% (3.1x typical 5m ATR); +1 with 4h EMA200 trend; +1 volatility expanding (ATR ratio 1.01); +1 OI -1.4% over 5m (possible flush/squeeze); +1 confl",
+      "scanner_id": 202,
+      "unproven": true,
+      "note": "Paper-only and unproven. Not a live or winning signal, and not a recommendation to trade it."
+    },
+    {
+      "symbol": "HYPE",
+      "type": "fast_move",
+      "entry": 61.8477,
+      "stop": 62.3014,
+      "target": 60.9403,
+      "status": "paper-only",
+      "source": "scanner (alerts.jsonl / scanner.db), paper-only",
+      "as_of": "2026-11-29T02:23:46-06:00",
+      "side": "short",
+      "grade": "A",
+      "why": "fast_move: 5m move +1.55% (5.1x typical 5m ATR); also 15m 2.9x ATR; +1 with 4h EMA200 trend; +1 OI -1.8% over 5m (possible flush/squeeze); +1 very large spike (5.1x); +1 confluence with sr_retest Triage: TAKE(paper) — score 5: fast_move: 5m move +1.55% (5.1x typical 5m ATR); also 15m 2.9x ATR; +1 with 4h EMA200 trend; +1 OI -1.8% over 5m (possible flush/squeeze); +1 very large spike (5.1x); +1",
+      "scanner_id": 190,
+      "unproven": true,
+      "note": "Paper-only and unproven. Not a live or winning signal, and not a recommendation to trade it."
+    },
+    {
+      "symbol": "ZEC",
+      "type": "fast_move",
+      "entry": 698.63,
+      "stop": 705.59,
+      "target": 684.7,
+      "status": "paper-only",
+      "source": "scanner (alerts.jsonl / scanner.db), paper-only",
+      "as_of": "2026-11-29T02:23:46-06:00",
+      "side": "short",
+      "grade": "A",
+      "why": "fast_move: 5m move +2.64% (6.4x typical 5m ATR); also 15m 3.4x ATR; +1 with 4h EMA200 trend; +1 OI -1.8% over 5m (possible flush/squeeze); +1 very large spike (6.4x); +1 confluence with sr_retest Triage: TAKE(paper) — score 5: fast_move: 5m move +2.64% (6.4x typical 5m ATR); also 15m 3.4x ATR; +1 with 4h EMA200 trend; +1 OI -1.8% over 5m (possible flush/squeeze); +1 very large spike (6.4x); +1",
+      "scanner_id": 191,
+      "unproven": true,
+      "note": "Paper-only and unproven. Not a live or winning signal, and not a recommendation to trade it."
+    },
+    {
+      "symbol": "NEAR",
+      "type": "fast_move",
+      "entry": 2.8924,
+      "stop": 2.9119,
+      "target": 2.8535,
+      "status": "paper-only",
+      "source": "scanner (alerts.jsonl / scanner.db), paper-only",
+      "as_of": "2026-11-29T02:23:46-06:00",
+      "side": "short",
+      "grade": "A",
+      "why": "fast_move: 5m move +1.51% (5.4x typical 5m ATR); also 15m 3.4x ATR; +1 with 4h EMA200 trend; +1 OI -1.4% over 5m (possible flush/squeeze); +1 very large spike (5.4x); +1 confluence with ema_pullback Triage: TAKE(paper) — score 5: fast_move: 5m move +1.51% (5.4x typical 5m ATR); also 15m 3.4x ATR; +1 with 4h EMA200 trend; +1 OI -1.4% over 5m (possible flush/squeeze); +1 very large spike (5.4x); +1",
+      "scanner_id": 192,
+      "unproven": true,
+      "note": "Paper-only and unproven. Not a live or winning signal, and not a recommendation to trade it."
+    },
+    {
+      "symbol": "PUMP",
+      "type": "fast_move",
+      "entry": 0.002496,
+      "stop": 0.00251578,
+      "target": 0.00245643,
+      "status": "paper-only",
+      "source": "scanner (alerts.jsonl / scanner.db), paper-only",
+      "as_of": "2026-11-29T02:23:46-06:00",
+      "side": "short",
+      "grade": "A",
+      "why": "fast_move: 5m move +2.60% (8.0x typical 5m ATR); also 15m 5.0x ATR; +1 with 4h EMA200 trend; +1 OI -4.3% over 5m (possible flush/squeeze); +1 very large spike (8.0x) Triage: TAKE(paper) — score 4: fast_move: 5m move +2.60% (8.0x typical 5m ATR); also 15m 5.0x ATR; +1 with 4h EMA200 trend; +1 OI -4.3% over 5m (possible flush/squeeze); +1 very large spike (8.0x)",
+      "scanner_id": 193,
+      "unproven": true,
+      "note": "Paper-only and unproven. Not a live or winning signal, and not a recommendation to trade it."
+    },
+    {
+      "symbol": "BNB",
+      "type": "fast_move",
+      "entry": 546.06,
+      "stop": 547.66,
+      "target": 542.87,
+      "status": "paper-only",
+      "source": "scanner (alerts.jsonl / scanner.db), paper-only",
+      "as_of": "2026-11-29T02:23:46-06:00",
+      "side": "short",
+      "grade": "A",
+      "why": "fast_move: 5m move +0.87% (7.2x typical 5m ATR); also 15m 4.2x ATR; +1 with 4h EMA200 trend; +1 OI -1.1% over 5m (possible flush/squeeze); +1 very large spike (7.2x) Triage: TAKE(paper) — score 4: fast_move: 5m move +0.87% (7.2x typical 5m ATR); also 15m 4.2x ATR; +1 with 4h EMA200 trend; +1 OI -1.1% over 5m (possible flush/squeeze); +1 very large spike (7.2x)",
+      "scanner_id": 194,
+      "unproven": true,
+      "note": "Paper-only and unproven. Not a live or winning signal, and not a recommendation to trade it."
+    },
+    {
+      "symbol": "LINK",
+      "type": "fast_move",
+      "entry": 9.1458,
+      "stop": 9.1947,
+      "target": 9.048,
+      "status": "paper-only",
+      "source": "scanner (alerts.jsonl / scanner.db), paper-only",
+      "as_of": "2026-11-29T02:23:46-06:00",
+      "side": "short",
+      "grade": "A",
+      "why": "fast_move: 5m move +1.33% (6.0x typical 5m ATR); also 15m 3.7x ATR; +1 with 4h EMA200 trend; +1 OI -1.5% over 5m (possible flush/squeeze); +1 very large spike (6.0x) Triage: TAKE(paper) — score 4: fast_move: 5m move +1.33% (6.0x typical 5m ATR); also 15m 3.7x ATR; +1 with 4h EMA200 trend; +1 OI -1.5% over 5m (possible flush/squeeze); +1 very large spike (6.0x)",
+      "scanner_id": 195,
+      "unproven": true,
+      "note": "Paper-only and unproven. Not a live or winning signal, and not a recommendation to trade it."
+    },
+    {
+      "symbol": "AAVE",
+      "type": "fast_move",
+      "entry": 89.734,
+      "stop": 90.2097,
+      "target": 88.7826,
+      "status": "paper-only",
+      "source": "scanner (alerts.jsonl / scanner.db), paper-only",
+      "as_of": "2026-11-29T02:23:46-06:00",
+      "side": "short",
+      "grade": "A",
+      "why": "fast_move: 5m move +1.35% (6.2x typical 5m ATR); also 15m 3.5x ATR; +1 with 4h EMA200 trend; +1 OI -1.4% over 5m (possible flush/squeeze); +1 very large spike (6.2x) Triage: TAKE(paper) — score 4: fast_move: 5m move +1.35% (6.2x typical 5m ATR); also 15m 3.5x ATR; +1 with 4h EMA200 trend; +1 OI -1.4% over 5m (possible flush/squeeze); +1 very large spike (6.2x)",
+      "scanner_id": 196,
+      "unproven": true,
+      "note": "Paper-only and unproven. Not a live or winning signal, and not a recommendation to trade it."
+    }
+  ],
+  "posts": [],
+  "empty": {
+    "headlines": false,
+    "calendar": false,
+    "levels": false,
+    "setups": false,
+    "posts": true,
+    "tape": false
+  },
+  "empty_reasons": {
+    "headlines": null,
+    "calendar": null,
+    "levels": null,
+    "setups": null,
+    "posts": "No posts have been published yet. This archive fills in after a reel or carousel goes live."
+  }
+}

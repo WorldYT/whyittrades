@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why It Trades — news, then the trade</title>
+  <meta name="description" content="Market-moving headlines with what they could move, an economic calendar, Fed odds, and range extremes. For traders. Not financial advice.">
+  <meta name="theme-color" content="#0B0B0B">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./">
+        <img src="assets/logo.svg" alt="" width="44" height="44">
+        <span>
+          <strong>Why It Trades</strong>
+          <em>@whyittrades</em>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="#headlines">Headlines</a>
+        <a href="#fed">Fed odds</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#levels">Levels</a>
+        <a href="#tape">Tape</a>
+        <a href="#archive">Archive</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <p class="eyebrow" id="as-of">Loading sourced data…</p>
+      <h1>News, then the trade.</h1>
+      <p class="lede">What a headline could mean for tickers, sectors, FX, crypto, and futures — labelled as possibilities, not calls. Every figure has a source and a timestamp, or we leave the seat empty.</p>
+      <p class="disclaimer-banner" role="note">Not financial advice. This is market information, not a recommendation to buy or sell anything.</p>
+    </section>
+
+    <section id="headlines" class="wrap">
+      <header class="section-head">
+        <h2>Today’s market-moving headlines</h2>
+        <p>Each card names what it could move. Directions are possibilities, not trade calls.</p>
+      </header>
+      <div id="headlines-list" class="stack"></div>
+    </section>
+
+    <section id="fed" class="wrap">
+      <header class="section-head">
+        <h2>Fed hike / cut odds</h2>
+        <p id="fed-sub">Market-implied probabilities from Kalshi, not our forecast.</p>
+      </header>
+      <div id="fed-panel"></div>
+    </section>
+
+    <section id="calendar" class="wrap">
+      <header class="section-head">
+        <h2>Economic calendar</h2>
+        <p>Times in America/Chicago (CT). Forecasts and priors are shown only when the source printed them.</p>
+      </header>
+      <div id="calendar-panel"></div>
+    </section>
+
+    <div class="wrap split">
+      <section id="levels">
+        <header class="section-head">
+          <h2>Key levels</h2>
+          <p id="levels-sub">Sourced support and resistance only. If we only have session highs and lows, we say so.</p>
+        </header>
+        <div id="levels-panel"></div>
+      </section>
+      <section id="tape">
+        <header class="section-head">
+          <h2>Market tape</h2>
+          <p>Last regular-session closes versus the prior session in the same series.</p>
+        </header>
+        <div id="tape-panel"></div>
+      </section>
+    </div>
+
+    <div class="wrap split">
+      <section id="rates">
+        <header class="section-head">
+          <h2>Treasury curve</h2>
+        </header>
+        <div id="rates-panel"></div>
+      </section>
+      <section id="congress">
+        <header class="section-head">
+          <h2>House transaction reports</h2>
+          <p>Who filed, and when — not what they traded.</p>
+        </header>
+        <div id="congress-panel"></div>
+      </section>
+    </div>
+
+    <section id="earnings" class="wrap">
+      <header class="section-head">
+        <h2>Upcoming earnings</h2>
+      </header>
+      <div id="earnings-panel"></div>
+    </section>
+
+    <section id="setups" class="wrap">
+      <header class="section-head">
+        <h2>Paper research</h2>
+        <p>Unproven scanner ideas, when a short list is exported. Never winning signals, never a recommendation.</p>
+      </header>
+      <div id="setups-panel"></div>
+    </section>
+
+    <section id="archive" class="wrap">
+      <header class="section-head">
+        <h2>Reels and posts</h2>
+        <p>An archive of published @whyittrades videos and carousels.</p>
+      </header>
+      <div id="archive-panel"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="footer-disclaimer"></p>
+      <p class="footer-meta">
+        <a href="https://www.instagram.com/whyittrades/">Instagram @whyittrades</a>
+        · Data is rebuilt from sourced JSON. If a number has no source or timestamp, it is not shown.
+      </p>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
