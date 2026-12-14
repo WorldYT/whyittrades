@@ -1,0 +1,251 @@
+{
+ "generated_at": "2026-12-14T13:45:49-06:00",
+ "generated_at_ct": "Dec 14, 2026, 1:45 PM CT",
+ "snapshot": [
+  {
+   "key": "idx",
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "kind": "index",
+   "price": 7031.06,
+   "prev_close": 7066.1699,
+   "change_pct": -0.5,
+   "as_of": "2026-12-14T13:45:45-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "idx",
+   "name": "Nasdaq",
+   "symbol": "^IXIC",
+   "kind": "index",
+   "price": 23521.719,
+   "prev_close": 23587.9609,
+   "change_pct": -0.28,
+   "as_of": "2026-12-14T13:45:45-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "idx",
+   "name": "Dow",
+   "symbol": "^DJI",
+   "kind": "index",
+   "price": 48728.49,
+   "prev_close": 48993.8789,
+   "change_pct": -0.54,
+   "as_of": "2026-12-14T13:45:45-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "idx",
+   "name": "Russell 2000",
+   "symbol": "^RUT",
+   "kind": "index",
+   "price": 2631.8965,
+   "prev_close": 2646.1599,
+   "change_pct": -0.54,
+   "as_of": "2026-12-14T13:30:40-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "vix",
+   "name": "VIX",
+   "symbol": "^VIX",
+   "kind": "volatility",
+   "price": 23.83,
+   "prev_close": 23.25,
+   "change_pct": 2.49,
+   "as_of": "2026-12-14T13:30:31-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "yield",
+   "name": "10-yr yield",
+   "symbol": "^TNX",
+   "kind": "rate",
+   "price": 4.853,
+   "prev_close": 4.883,
+   "change_pct": -0.61,
+   "as_of": "2026-12-14T13:30:42-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "dxy",
+   "name": "Dollar index",
+   "symbol": "DX-Y.NYB",
+   "kind": "fx",
+   "price": 105.936,
+   "prev_close": 105.51,
+   "change_pct": 0.4,
+   "as_of": "2026-12-14T13:35:37-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "gold",
+   "name": "Gold",
+   "symbol": "GC=F",
+   "kind": "commodity",
+   "price": 3685.1,
+   "prev_close": 3743.7,
+   "change_pct": -1.57,
+   "as_of": "2026-12-14T13:35:44-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "oil",
+   "name": "WTI crude",
+   "symbol": "CL=F",
+   "kind": "commodity",
+   "price": 77.57,
+   "prev_close": 77.2,
+   "change_pct": 0.48,
+   "as_of": "2026-12-14T13:35:34-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "btc",
+   "name": "Bitcoin",
+   "symbol": "BTC-USD",
+   "kind": "crypto",
+   "price": 46779.51,
+   "prev_close": 47585.7734,
+   "change_pct": -1.69,
+   "as_of": "2026-12-14T13:45:40-06:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "key": "eth",
+   "name": "Ether",
+   "symbol": "ETH-USD",
+   "kind": "crypto",
+   "price": 1446.7,
+   "prev_close": 1469.5276,
+   "change_pct": -1.55,
+   "as_of": "2026-12-14T13:45:45-06:00",
+   "source": "Yahoo Finance"
+  }
+ ],
+ "fed_odds": {
+  "title": "Fed decision in Jan 2027?",
+  "sub_title": "On Jan 27, 2027",
+  "event_ticker": "KXFEDDECISION-27JAN",
+  "url": "https://kalshi.com/markets/kxfeddecision/kxfeddecision-27jan",
+  "outcomes": [
+   {
+    "label": "Hike 25bps",
+    "prob": 81.5,
+    "bid": 81.0,
+    "ask": 82.0,
+    "last": 82.0
+   },
+   {
+    "label": "Fed maintains rate",
+    "prob": 19.5,
+    "bid": 19.0,
+    "ask": 20.0,
+    "last": 19.0
+   },
+   {
+    "label": "Hike >25bps",
+    "prob": 1.5,
+    "bid": 1.0,
+    "ask": 2.0,
+    "last": 1.0
+   },
+   {
+    "label": "Cut >25bps",
+    "prob": 0.5,
+    "bid": 0.0,
+    "ask": 1.0,
+    "last": 1.0
+   },
+   {
+    "label": "Cut 25bps",
+    "prob": 0.5,
+    "bid": 0.0,
+    "ask": 1.0,
+    "last": 1.0
+   }
+  ],
+  "fetched_at": "2026-12-14T13:45:47-06:00",
+  "source": "Kalshi public trade API",
+  "polymarket": {
+   "title": "Fed Decision in January?",
+   "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "prob": 79.5
+    },
+    {
+     "label": "No change",
+     "prob": 18.5
+    },
+    {
+     "label": "50+ bps increase",
+     "prob": 1.6
+    },
+    {
+     "label": "50+ bps decrease",
+     "prob": 0.7
+    },
+    {
+     "label": "25 bps decrease",
+     "prob": 0.5
+    }
+   ],
+   "source": "Polymarket Gamma API"
+  }
+ },
+ "calendar": [
+  {
+   "time": "2026-12-15T07:30-06:00",
+   "event": "Core PPI m/m",
+   "impact": "High",
+   "forecast": "0.2%",
+   "prior": "0.3%"
+  },
+  {
+   "time": "2026-12-15T07:30-06:00",
+   "event": "PPI m/m",
+   "impact": "High",
+   "forecast": "-0.2%",
+   "prior": "0.3%"
+  },
+  {
+   "time": "2026-12-16T07:30-06:00",
+   "event": "Core Retail Sales m/m",
+   "impact": "High",
+   "forecast": "-0.1%",
+   "prior": "0.6%"
+  },
+  {
+   "time": "2026-12-16T07:30-06:00",
+   "event": "Retail Sales m/m",
+   "impact": "High",
+   "forecast": "0.0%",
+   "prior": "0.2%"
+  },
+  {
+   "time": "2026-12-17T07:30-06:00",
+   "event": "Philly Fed Manufacturing Index",
+   "impact": "Medium",
+   "forecast": "11.8",
+   "prior": "6.3"
+  },
+  {
+   "time": "2026-12-18T09:00-06:00",
+   "event": "Revised UoM Consumer Sentiment",
+   "impact": "Medium",
+   "forecast": "55.8",
+   "prior": "55.7"
+  },
+  {
+   "time": "2026-12-18T09:00-06:00",
+   "event": "Revised UoM Inflation Expectations",
+   "impact": "Medium",
+   "forecast": null,
+   "prior": "3.5%"
+  }
+ ],
+ "errors": []
+}

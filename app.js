@@ -1,359 +1,152 @@
+(() => {
+"use strict";
+const RAW = "https://raw.githubusercontent.com/WorldYT/whyittrades/main/data/";
 const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const CT = "America/Chicago";
+const fmtT = (d) => new Intl.DateTimeFormat("en-US", { timeZone: CT, hour: "numeric", minute: "2-digit" }).format(d);
+const fmtDT = (d) => new Intl.DateTimeFormat("en-US", { timeZone: CT, month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }).format(d) + " CT";
+const dayKey = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: CT }).format(d);
+const dayLabel = (d) => new Intl.DateTimeFormat("en-US", { timeZone: CT, weekday: "long", month: "short", day: "numeric" }).format(d);
+const ago = (d) => { const m = Math.round((Date.now() - d.getTime()) / 60000); if (m < 1) return "just now"; if (m < 60) return m + " min ago"; const h = Math.round(m / 60); if (h < 48) return h + " h ago"; return Math.round(h / 24) + " d ago"; };
+const pct = (v) => (v > 0 ? "+" : "") + v.toFixed(2) + "%";
+const cls = (v) => (v > 0.005 ? "up" : v < -0.005 ? "down" : "flat");
+const arrow = (v) => (v > 0.005 ? "▲" : v < -0.005 ? "▼" : "•");
+const num = (v, k) => (k === "rate" ? v.toFixed(2) + "%" : k === "commodity" ? "$" + v.toLocaleString("en-US", { maximumFractionDigits: 2 }) : k === "crypto" ? "$" + v.toLocaleString("en-US", { maximumFractionDigits: v < 10 ? 4 : 0 }) : v.toLocaleString("en-US", { maximumFractionDigits: 2 }));
 
-const emptyHTML = (title, reason) =>
-  `<div class="empty"><strong>${esc(title)}</strong>${esc(reason || "No sourced data is on file yet. We do not invent numbers.")}</div>`;
-
-function esc(s) {
-  return String(s ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+async function newest(file) {
+  const tries = [RAW + file + "?t=" + Math.floor(Date.now() / 120000), "data/" + file + "?t=" + Math.floor(Date.now() / 120000)];
+  const out = [];
+  await Promise.all(tries.map(async (u) => { try { const r = await fetch(u, { cache: "no-store" }); if (r.ok) out.push(await r.json()); } catch (e) {} }));
+  out.sort((a, b) => new Date(b.generated_at || 0) - new Date(a.generated_at || 0));
+  return out[0] || null;
 }
 
-function dirClass(d) {
-  const v = (d || "watch").toLowerCase();
-  if (v === "bullish" || v === "up") return "dir-bullish";
-  if (v === "bearish" || v === "down") return "dir-bearish";
-  return "dir-watch";
+const MEANING = [
+  [/core cpi|cpi|ppi|pce|inflation|price index/i, "Inflation prints steer Fed odds. Hotter than forecast could lift hike odds: pressure on growth stocks (QQQ), crypto and gold, support for the dollar. Cooler could do the reverse."],
+  [/retail sales/i, "Consumer-spending gauge. Strong could back the dollar and yields but also keep hike odds high; weak raises growth worries for retail (XRT) and cyclicals."],
+  [/non-farm|nfp|employment change|unemployment rate|average hourly/i, "The big jobs print. Hot jobs and wages could push hike odds up and hit rate-sensitive assets; a miss could lift bonds and gold while worrying equities."],
+  [/jobless claims|jolts|adp/i, "Labor-market read. Low claims = tight labor (hawkish tilt); a jump can signal cooling and ease rate fears."],
+  [/fomc|federal funds|rate decision|fed chair|powell|press conference|dot plot/i, "The Fed itself. Surprises versus market odds move everything: indices, the dollar, gold, BTC. Watch the statement and projections more than the headline rate."],
+  [/pmi|ism|philly|empire|manufacturing|services/i, "Activity gauge: above 50 (or above 0 for regional Fed surveys) = expansion. Prices-paid sub-indexes can matter more than the headline for Fed odds."],
+  [/michigan|consumer sentiment|consumer confidence|inflation expectations/i, "Sentiment plus inflation expectations. Rising expected inflation could add to hike pricing; falling sentiment can weigh on consumer names."],
+  [/gdp/i, "Growth scorecard. A big miss could fuel recession talk (bonds, gold up); a beat supports cyclicals and the dollar."],
+  [/crude oil inventor|eia/i, "Weekly US oil stocks. A bigger draw than forecast could support WTI and energy (XLE); a build could weigh on them."],
+  [/housing|home sales|building permits|housing starts/i, "Rate-sensitive housing data. Weak numbers show higher mortgage rates biting (homebuilders, ITB)."],
+  [/auction|treasury|bond|note/i, "Weak demand at Treasury auctions can push yields up quickly, which tends to pressure equities and crypto."],
+];
+const meaningFor = (name) => (MEANING.find(([re]) => re.test(name)) || [0, "A scheduled US data release. The surprise versus forecast is what moves prices, not the number alone."])[1];
+
+const WHY_KEYS = { oil: /crude|oil|wti|brent|hormuz/i, gold: /gold/i, btc: /bitcoin|btc|crypto/i, eth: /ether|crypto/i, idx: /s&p|nasdaq|stocks|dow|russell/i, dxy: /dollar|dxy/i, vix: /volatil|vix/i };
+
+function renderNotice(live, site) {
+  const box = $("notice"); let h = "";
+  const age = live ? (Date.now() - new Date(live.generated_at)) / 3600000 : 99;
+  if (!live) h += '<div class="warn">Live market data could not load. Showing nothing rather than guessing.</div>';
+  else if (age > 3) h += '<div class="warn">Live data is ' + esc(ago(new Date(live.generated_at))) + ' old, so the automatic refresh is delayed. Numbers below carry their own timestamps.</div>';
+  if (site) { const eage = (Date.now() - new Date(site.export.generated_at)) / 3600000; if (eage > 20) h += '<div class="warn">Headlines and the daily brief were last refreshed ' + esc(site.export.generated_at_ct) + ' (' + esc(ago(new Date(site.export.generated_at))) + ').</div>'; }
+  box.innerHTML = h;
 }
 
-function dirLabel(d) {
-  const v = (d || "watch").toLowerCase();
-  if (v === "bullish" || v === "up") return "possible bullish";
-  if (v === "bearish" || v === "down") return "possible bearish";
-  if (v === "mixed") return "possible mixed";
-  return "watch";
+function renderFresh(live) {
+  const el = $("fresh");
+  if (!live) { el.className = "pill pill-stale"; el.textContent = "Data unavailable"; return; }
+  const d = new Date(live.generated_at), stale = Date.now() - d > 3 * 3600000;
+  el.className = "pill " + (stale ? "pill-stale" : "pill-ok");
+  el.textContent = (stale ? "Delayed · " : "Live · ") + fmtT(d) + " CT";
+  el.title = "Live data generated " + live.generated_at_ct + " (" + ago(d) + ")";
 }
 
-function fmtPct(n, alreadyPct = true) {
-  if (n == null || n === "") return "—";
-  const x = alreadyPct ? Number(n) : Number(n) * 100;
-  if (!Number.isFinite(x)) return "—";
-  const sign = x > 0 ? "+" : "";
-  return `${sign}${x.toFixed(2)}%`;
+function renderTop3(live, site) {
+  const rows = (live?.snapshot || []).filter((r) => !["yield", "vix"].includes(r.key) && typeof r.change_pct === "number");
+  const stories = site?.brief?.stories || [];
+  const grp = (r) => (r.kind === "crypto" ? "crypto" : r.kind === "index" ? "index" : r.key);
+  const seen = new Set(), top = [];
+  rows.slice().sort((a, b) => Math.abs(b.change_pct) - Math.abs(a.change_pct)).forEach((r) => { if (top.length < 3 && !seen.has(grp(r))) { seen.add(grp(r)); top.push(r); } });
+  if (!top.length) { $("top3").innerHTML = '<div class="empty">No live movers right now.</div>'; return; }
+  $("top3").innerHTML = top.map((r) => {
+    const st = stories.find((s) => (WHY_KEYS[r.key] || /$^/).test(s.text));
+    const why = st ? "<b>At brief time:</b> " + esc(st.text) + "<small>Source: " + esc(st.sources || "see brief") + " · from the " + esc(site.brief.posted_at_ct) + " brief</small>" : "Moved " + pct(r.change_pct) + " vs the prior close. No sourced reason on file yet. Check the brief below.";
+    return '<article class="mover"><div class="nm">' + esc(r.name) + '</div><div class="big ' + cls(r.change_pct) + '">' + arrow(r.change_pct) + " " + pct(r.change_pct) + '</div><div class="px">' + esc(num(r.price, r.kind)) + '</div><p class="why">' + why + "</p></article>";
+  }).join("");
 }
 
-function fmtNum(n, digits = 2) {
-  if (n == null || n === "") return "—";
-  const x = Number(n);
-  if (!Number.isFinite(x)) return esc(n);
-  return x.toLocaleString(undefined, { maximumFractionDigits: digits, minimumFractionDigits: 0 });
+function renderSnap(live) {
+  const rows = live?.snapshot || [];
+  if (!rows.length) { $("snap-panel").innerHTML = '<div class="empty">No market data loaded.</div>'; return; }
+  $("snap-sub").textContent = "Change vs prior close (crypto: last 24h). Updated " + live.generated_at_ct + ".";
+  $("snap-panel").innerHTML = "<table><thead><tr><th>Market</th><th>Last</th><th>Change</th><th class=\"hide-sm\">As of</th></tr></thead><tbody>" + rows.map((r) =>
+    "<tr><td>" + esc(r.name) + (r.stale ? ' <span class="stale-tag">stale</span>' : "") + "</td><td>" + esc(num(r.price, r.kind)) + '</td><td class="' + cls(r.change_pct) + '">' + arrow(r.change_pct) + " " + pct(r.change_pct) + '</td><td class="hide-sm">' + esc(fmtDT(new Date(r.as_of))) + "<small>" + esc(r.source) + "</small></td></tr>").join("") + "</tbody></table>";
 }
 
-function formatCalTime(s) {
-  if (!s) return "—";
-  const m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})(?:\s*CT)?/);
-  if (!m) return s;
-  const d = new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:00-06:00`);
-  if (Number.isNaN(d.getTime())) return s;
-  return d.toLocaleString("en-US", {
-    timeZone: "America/Chicago",
-    weekday: "short",
-    month: "short",
-    day: "numeric",
-    hour: "numeric",
-    minute: "2-digit",
-  }) + " CT";
+function bars(outs) {
+  return outs.map((o, i) => '<div class="bar' + (o.prob < 10 ? " low" : "") + '"><div class="lab"><span>' + esc(o.label) + "</span><b>" + o.prob.toFixed(0) + '%</b></div><div class="track"><div class="fill" style="width:' + Math.max(1, Math.min(100, o.prob)) + '%"></div></div></div>').join("");
+}
+function renderFed(live) {
+  const f = live?.fed_odds;
+  if (!f) { $("fed-panel").innerHTML = '<div class="empty">Fed odds are unavailable right now.</div>'; return; }
+  $("fed-sub").textContent = (f.sub_title || "") + " · fetched " + fmtDT(new Date(f.fetched_at)) + ". Market-implied, not our forecast.";
+  const top = f.outcomes[0];
+  const read = "The market leans <b>" + esc(top.label) + "</b> at about " + top.prob.toFixed(0) + "%. Hotter inflation or jobs data could push it higher and pressure growth stocks, crypto and gold; soft data could pull it back. Possibilities, not calls.";
+  let h = '<div class="card odds"><h3>Kalshi · ' + esc(f.title) + '</h3><p class="src"><a href="' + esc(f.url) + '">kalshi.com</a> · bid/ask midpoint</p>' + bars(f.outcomes) + '<p class="read">' + read + "</p></div>";
+  if (f.polymarket) h += '<div class="card odds"><h3>Polymarket · ' + esc(f.polymarket.title) + '</h3><p class="src"><a href="' + esc(f.polymarket.url) + '">polymarket.com</a> · market price</p>' + bars(f.polymarket.outcomes) + '<p class="read">A second, independent market. When Kalshi and Polymarket agree, the pricing is more trustworthy.</p></div>';
+  $("fed-panel").innerHTML = h;
 }
 
-function renderHeadlines(data) {
-  const root = $("headlines-list");
-  const items = data.headlines || [];
-  if (!items.length) {
-    root.innerHTML = emptyHTML("No sourced headlines yet", data.empty_reasons?.headlines);
-    return;
-  }
-  root.innerHTML = items
-    .map((h) => {
-      const title = h.url
-        ? `<h3><a href="${esc(h.url)}" rel="noopener noreferrer">${esc(h.title)}</a></h3>`
-        : `<h3>${esc(h.title)}</h3>`;
-      const when = h.time_ct || h.as_of || h.time || "";
-      const stale = h.stale_feed_note
-        ? ` <span class="badge">as of ${esc(h.as_of || h.time || "")}</span>`
-        : "";
-      const chips = (h.could_move && h.could_move.length
-        ? h.could_move
-        : (h.tickers || []).map((t) => ({ ticker: t, direction: h.possible_direction, note: "Possibility only." }))
-      )
-        .map(
-          (c) =>
-            `<span class="chip" title="${esc(c.note || "Possibility only, not a trade call.")}"><strong>${esc(
-              c.ticker
-            )}</strong> <span class="dir ${dirClass(c.direction)}">${esc(dirLabel(c.direction))}</span></span>`
-        )
-        .join("");
-      return `<article class="card">
-        <div class="meta">${esc(when)} · ${esc(h.source || "Source on file")}${stale}${
-          (h.direction_is_soft || ["bullish","bearish","mixed"].includes((h.possible_direction||"").toLowerCase()))
-            ? ` · <span class="badge possible">${esc(dirLabel(h.possible_direction))}</span>`
-            : ""
-        }</div>
-        ${title}
-        ${h.why ? `<p class="why">${esc(h.why)}</p>` : ""}${
-          h.stale_feed_note ? `<p class="source-line">${esc(h.stale_feed_note)}</p>` : ""
-        }
-        <div class="chips">${chips}</div>
-      </article>`;
-    })
-    .join("");
+function renderCal(live) {
+  const evs = (live?.calendar || []).filter((e) => new Date(e.time) > Date.now() - 3 * 3600000);
+  if (!evs.length) { $("cal-panel").innerHTML = '<div class="empty">No High or Medium impact US events found in the next 7 days. Next week\'s calendar is usually published by Forex Factory late in the week.</div>'; return; }
+  const days = {};
+  evs.forEach((e) => { const d = new Date(e.time); (days[dayKey(d)] ||= { d, items: [] }).items.push(e); });
+  $("cal-panel").innerHTML = Object.values(days).map((g) => '<div class="day"><h3>' + esc(dayLabel(g.d)) + "</h3>" + g.items.map((e) =>
+    '<details class="ev"><summary><span class="t">' + esc(fmtT(new Date(e.time))) + '</span><span class="n">' + esc(e.event) + "<small>" + (e.forecast ? "Forecast " + esc(e.forecast) : "No forecast") + (e.prior ? " · Prior " + esc(e.prior) : "") + '</small></span><span class="imp ' + esc(e.impact) + '">' + esc(e.impact.toUpperCase()) + '</span></summary><div class="mean">' + esc(meaningFor(e.event)) + "<small>General guide, not a prediction. Source: Forex Factory.</small></div></details>").join("") + "</div>").join("");
 }
 
-function renderFed(data) {
-  const panel = $("fed-panel");
-  const fed = data.fed_odds || {};
-  if (fed.empty || !(fed.outcomes || []).length) {
-    panel.innerHTML = emptyHTML("Fed odds unavailable", fed.reason);
-    return;
-  }
-  $("fed-sub").textContent = `${fed.meeting || "Next FOMC"} · market-implied probabilities, not our forecast.`;
-  const max = Math.max(...fed.outcomes.map((o) => Number(o.last ?? o.mid ?? 0)), 0.01);
-  const rows = fed.outcomes
-    .map((o) => {
-      const last = o.last != null ? Number(o.last) : o.mid;
-      const width = Math.max(0, Math.min(100, (Number(last) / 1) * 100));
-      const bidask =
-        o.bid != null && o.ask != null
-          ? `bid/ask ${Math.round(o.bid * 100)}–${Math.round(o.ask * 100)}¢`
-          : "";
-      const lead = last >= 0.5 ? " lead" : "";
-      return `<div class="odd-row${lead}">
-        <div>${esc(o.label)}</div>
-        <div class="bar" aria-hidden="true"><span style="width:${width}%"></span></div>
-        <div class="pct">${Math.round(Number(last) * 100)}% <span style="color:var(--muted)">${esc(bidask)}</span></div>
-      </div>`;
-    })
-    .join("");
-  const src = fed.fetched_at_ct
-    ? `Fetched ${fed.fetched_at_ct} from ${fed.source}.`
-    : `Source: ${fed.source || "Kalshi"}.`;
-  panel.innerHTML = `<div class="card odds">${rows}<p class="source-line">${esc(src)} ${esc(
-    fed.note || ""
-  )} <a href="${esc(fed.url || "https://kalshi.com")}" rel="noopener noreferrer">Kalshi event</a></p></div>`;
+function renderBrief(site) {
+  const b = site?.brief;
+  if (!b) { $("brief-panel").innerHTML = '<div class="empty">No brief published yet.</div>'; return; }
+  $("brief-sub").innerHTML = "From the " + esc(b.posted_at_ct) + " reel" + (b.url ? ' · <a href="' + esc(b.url) + '">watch it</a>' : "") + ". Figures are as of that time; live numbers are above.";
+  const li = b.stories.map((s) => '<li><span class="ic">' + esc(s.icon) + "</span><span>" + esc(s.text) + (s.sources ? '<span class="src">' + esc(s.sources) + "</span>" : "") + "</span></li>").join("");
+  const call = [];
+  if (b.could_move) call.push("<b>What it could move.</b> " + esc(b.could_move.replace(/^what it could move \(possibilities, not calls\):\s*/i, "")));
+  if (b.watch) call.push("<b>Watch.</b> " + esc(b.watch.replace(/^watch:\s*/i, "")));
+  $("brief-panel").innerHTML = '<div class="card brief"><ul>' + li + "</ul>" + (call.length ? '<div class="callout">' + call.join("<br><br>") + "</div>" : "") + "</div>";
 }
 
-function renderCalendar(data) {
-  const panel = $("calendar-panel");
-  const rows = data.calendar || [];
-  if (!rows.length) {
-    panel.innerHTML = emptyHTML("No sourced calendar yet", data.empty_reasons?.calendar);
-    return;
-  }
-  const body = rows
-    .map((r) => {
-      const imp = r.impact ? `<span class="impact-${esc(r.impact)}">${esc(r.impact)}</span>` : "—";
-      return `<tr>
-        <td>${esc(formatCalTime(r.time_ct))}</td>
-        <td>${esc(r.event)}${r.note ? `<div class="meta">${esc(r.note)}</div>` : ""}</td>
-        <td>${imp}</td>
-        <td class="num">${esc(r.forecast || "—")}</td>
-        <td class="num">${esc(r.prior || "—")}</td>
-      </tr>`;
-    })
-    .join("");
-  const src = rows[0]?.source ? `Source: ${rows[0].source}${rows[0].as_of ? " · as of " + rows[0].as_of : ""}. Official FOMC dates come from the Federal Reserve calendar.` : "";
-  panel.innerHTML = `<div class="card" style="padding:0;overflow:auto">
-    <table>
-      <thead><tr><th>Time (CT)</th><th>Event</th><th>Impact</th><th class="num">Forecast</th><th class="num">Prior</th></tr></thead>
-      <tbody>${body}</tbody>
-    </table>
-  </div><p class="source-line">${esc(src)}</p>`;
+function renderMovers(site) {
+  const mv = site?.stock_movers || [], news = site?.news || [];
+  $("movers-panel").innerHTML = mv.length ? '<div class="chips">' + mv.map((m) => { const neg = /\s-\d/.test(m.text); return '<div class="chip"><b class="' + (neg ? "down" : "up") + '">' + esc(m.text.split(" ")[0]) + " " + esc((m.text.match(/[-+][\d.]+%/) || [""])[0]) + "</b><span>" + esc((m.text.match(/last [\d.]+/) || [""])[0]) + " · Yahoo Finance</span></div>"; }).join("") + "</div>" : "";
+  $("news-panel").innerHTML = news.length ? news.map((n) => '<article class="news"><h3>' + (n.url ? '<a href="' + esc(n.url) + '">' + esc(n.title) + "</a>" : esc(n.title)) + '</h3><div class="meta">' + esc(n.source || "") + (n.time ? " · " + esc(fmtDT(new Date(n.time))) : "") + "</div>" + (n.tickers || []).map((t) => '<span class="tk">' + esc(t) + "</span>").join("") + "</article>").join("") : '<div class="empty">No headlines in the latest export.</div>';
 }
 
-function renderLevels(data) {
-  const panel = $("levels-panel");
-  const rows = data.levels || [];
-  if (data.levels_caption) $("levels-sub").textContent = data.levels_caption;
-  if (!rows.length) {
-    panel.innerHTML = emptyHTML("No sourced key levels yet", data.empty_reasons?.levels);
-    return;
-  }
-  const body = rows
-    .map(
-      (r) => `<tr>
-        <td>${esc(r.symbol)}</td>
-        <td class="num">${fmtNum(r.last)}</td>
-        <td class="num">${fmtNum(r.support)}</td>
-        <td class="num">${fmtNum(r.resistance)}</td>
-      </tr>`
-    )
-    .join("");
-  const note = rows[0]?.source ? `${rows[0].source}${rows[0].as_of ? " · as of " + rows[0].as_of : ""}` : "";
-  panel.innerHTML = `<div class="card" style="padding:0;overflow:auto"><table>
-    <thead><tr><th>Symbol</th><th class="num">Last</th><th class="num">Low / support</th><th class="num">High / resistance</th></tr></thead>
-    <tbody>${body}</tbody>
-  </table></div><p class="source-line">${esc(data.levels_caption || "")} ${esc(note)}</p>`;
+function renderLevels(site) {
+  const L = site?.levels || [];
+  $("levels-sub").textContent = site?.levels_caption || "";
+  $("levels-panel").innerHTML = L.length ? "<table><thead><tr><th>Coin</th><th>24h low</th><th>Last</th><th>24h high</th></tr></thead><tbody>" + L.map((l) => {
+    const f = (v) => "$" + Number(v).toLocaleString("en-US", { maximumFractionDigits: v < 1 ? 4 : v < 100 ? 2 : 0 });
+    return "<tr><td>" + esc(l.symbol) + "</td><td>" + f(l.support) + "</td><td>" + (l.last ? f(l.last) : "–") + "</td><td>" + f(l.resistance) + "</td></tr>"; }).join("") + "</tbody></table>" : '<div class="empty">No range data in the latest export.</div>';
 }
 
-function renderTape(data) {
-  const panel = $("tape-panel");
-  const rows = data.tape || [];
-  if (!rows.length) {
-    panel.innerHTML = emptyHTML("No sourced tape yet", "Last closes will appear once a session print is on file.");
-    return;
-  }
-  const body = rows
-    .map((r) => {
-      const cls = r.change_pct > 0 ? "chg-up" : r.change_pct < 0 ? "chg-down" : "";
-      return `<tr>
-        <td>${esc(r.symbol)}</td>
-        <td class="num">${fmtNum(r.last)}</td>
-        <td class="num ${cls}">${fmtPct(r.change_pct)}</td>
-        <td>${esc(r.as_of)}</td>
-      </tr>`;
-    })
-    .join("");
-  panel.innerHTML = `<div class="card" style="padding:0;overflow:auto"><table>
-    <thead><tr><th>Symbol</th><th class="num">Close</th><th class="num">Vs prior session</th><th>As of</th></tr></thead>
-    <tbody>${body}</tbody>
-  </table></div><p class="source-line">${esc(rows[0]?.source || "")} ${esc(rows[0]?.note || "")}</p>`;
+function renderReels(site) {
+  const posts = site?.posts || [];
+  if (!posts.length) { $("reels-panel").innerHTML = '<div class="empty">Nothing published yet.</div>'; return; }
+  const latest = posts.find((p) => p.type === "reel") || posts[0];
+  const code = (latest.url.match(/\/(?:p|reel)\/([\w-]+)/) || [])[1];
+  const rest = posts.filter((p) => p !== latest);
+  const card = (p) => '<a class="post" href="' + esc(p.url) + '"><small>' + esc(p.type) + " · " + esc(p.date) + "</small>" + esc(p.title) + "</a>";
+  $("reels-panel").innerHTML = '<div class="reel-main"><div class="embed" id="embed"><div><p><b>Latest ' + esc(latest.type) + "</b><br>" + esc(latest.title) + '</p><button class="btn" id="play">Play here</button> <a class="btn ghost" href="' + esc(latest.url) + '">Open on Instagram</a></div></div><div class="posts" id="posts-a">' + rest.slice(0, 6).map(card).join("") + "</div></div>" +
+    (rest.length > 6 ? '<details><summary class="btn ghost" style="display:inline-block;margin-bottom:10px">Show ' + (rest.length - 6) + ' older</summary><div class="posts">' + rest.slice(6).map(card).join("") + "</div></details>" : "");
+  const pl = $("play");
+  if (pl && code) pl.addEventListener("click", () => { $("embed").innerHTML = '<iframe src="https://www.instagram.com/' + (latest.type === "reel" ? "reel" : "p") + "/" + esc(code) + '/embed" loading="lazy" allowfullscreen title="Instagram post"></iframe>'; });
 }
 
-function renderRates(data) {
-  const panel = $("rates-panel");
-  const rates = data.rates || {};
-  if (rates.empty || !(rates.items || []).length) {
-    panel.innerHTML = emptyHTML("No Treasury curve yet", rates.reason);
-    return;
-  }
-  const body = rates.items
-    .map((r) => `<tr><td>${esc(r.label)}</td><td class="num">${fmtNum(r.value)}%</td></tr>`)
-    .join("");
-  let extra = "";
-  if (rates.sofr?.rate != null) {
-    extra += ` SOFR ${fmtNum(rates.sofr.rate)}% as of ${rates.sofr.effective_date}.`;
-  }
-  if (rates.effr?.rate != null) {
-    extra += ` Effective fed funds ${fmtNum(rates.effr.rate)}% (target ${fmtNum(rates.effr.target_from)}–${fmtNum(
-      rates.effr.target_to
-    )}%) as of ${rates.effr.effective_date}.`;
-  }
-  panel.innerHTML = `<div class="card" style="padding:0;overflow:auto"><table>
-    <thead><tr><th>Tenor</th><th class="num">Yield</th></tr></thead>
-    <tbody>${body}</tbody>
-  </table></div><p class="source-line">${esc(rates.source || "")}, as of ${esc(rates.as_of)}.${esc(extra)}</p>`;
+async function main() {
+  $("today").textContent = new Intl.DateTimeFormat("en-US", { timeZone: CT, weekday: "long", month: "long", day: "numeric" }).format(new Date());
+  const [live, site] = await Promise.all([newest("live.json"), newest("site.json")]);
+  renderFresh(live); renderNotice(live, site); renderTop3(live, site); renderSnap(live); renderFed(live); renderCal(live);
+  renderBrief(site); renderMovers(site); renderLevels(site); renderReels(site);
+  $("footer-disclaimer").textContent = site?.disclaimer || "Not financial advice. This is market information, not a recommendation to buy or sell anything.";
+  setInterval(async () => { const l = await newest("live.json"); if (l) { renderFresh(l); renderNotice(l, site); renderTop3(l, site); renderSnap(l); renderFed(l); renderCal(l); } }, 300000);
 }
-
-function renderCongress(data) {
-  const panel = $("congress-panel");
-  const c = data.congress || {};
-  const items = c.items || [];
-  if (c.empty || !items.length) {
-    panel.innerHTML = emptyHTML("No recent House filings listed", c.reason);
-    return;
-  }
-  const body = items
-    .slice(0, 12)
-    .map((r) => `<tr><td>${esc(r.filed)}</td><td>${esc(r.name)}</td><td>${esc(r.office || "")}</td></tr>`)
-    .join("");
-  panel.innerHTML = `<div class="card" style="padding:0;overflow:auto"><table>
-    <thead><tr><th>Filed</th><th>Filer</th><th>Office</th></tr></thead>
-    <tbody>${body}</tbody>
-  </table></div><p class="source-line">${esc(c.note || "")} <a href="${esc(c.url)}" rel="noopener noreferrer">House Clerk</a> · as of ${esc(
-    c.as_of || ""
-  )}.</p>`;
-}
-
-function renderEarnings(data) {
-  const panel = $("earnings-panel");
-  const rows = data.earnings || [];
-  if (!rows.length) {
-    panel.innerHTML = emptyHTML("No upcoming earnings on file", "Names appear when the Nasdaq calendar feed has them.");
-    return;
-  }
-  const body = rows
-    .map(
-      (r) => `<tr>
-        <td>${esc(r.date)}</td>
-        <td>${esc(r.symbol)}</td>
-        <td>${esc(r.name || "")}</td>
-        <td>${esc((r.time || "").replace(/^time-/, "").replace(/-/g, " "))}</td>
-        <td class="num">${esc(r.eps_consensus || "—")}</td>
-      </tr>`
-    )
-    .join("");
-  panel.innerHTML = `<div class="card" style="padding:0;overflow:auto"><table>
-    <thead><tr><th>Date</th><th>Ticker</th><th>Name</th><th>Time</th><th class="num">Cons. EPS</th></tr></thead>
-    <tbody>${body}</tbody>
-  </table></div><p class="source-line">${esc(rows[0]?.source || "")} · as of ${esc(rows[0]?.as_of || "")}.</p>`;
-}
-
-function renderSetups(data) {
-  const panel = $("setups-panel");
-  const rows = data.setups || [];
-  if (!rows.length) {
-    panel.innerHTML = emptyHTML("No paper setups to show", data.empty_reasons?.setups);
-    return;
-  }
-  const cards = rows
-    .map((s) => {
-      return `<article class="card setup">
-        <div class="meta"><span class="badge">Paper-only · unproven</span> ${esc(s.as_of || "")} · ${esc(s.type || "")} · ${esc(
-          s.side || ""
-        )} ${s.grade ? "· grade " + esc(s.grade) : ""}</div>
-        <h3>${esc(s.symbol)}</h3>
-        <div class="vals">
-          <div><span>Entry</span>${fmtNum(s.entry, 6)}</div>
-          <div><span>Stop</span>${fmtNum(s.stop, 6)}</div>
-          <div><span>Target</span>${fmtNum(s.target, 6)}</div>
-        </div>
-      </article>`;
-    })
-    .join("");
-  const omitted = data.setups_omitted
-    ? ` ${data.setups_omitted} additional paper takes were held to a short list.`
-    : "";
-  panel.innerHTML = `<div class="paper-banner"><strong>Paper-only and unproven.</strong> These are scanner research ideas, not live or winning signals, and not a recommendation to buy or sell.${esc(
-    omitted
-  )}</div><div class="setup-grid">${cards}</div>`;
-}
-
-function renderArchive(data) {
-  const panel = $("archive-panel");
-  const posts = data.posts || [];
-  if (!posts.length) {
-    panel.innerHTML = emptyHTML("No published posts yet", data.empty_reasons?.posts);
-    return;
-  }
-  panel.innerHTML = posts
-    .map((p) => {
-      const title = p.url ? `<h3><a href="${esc(p.url)}" rel="noopener noreferrer">${esc(p.title)}</a></h3>` : `<h3>${esc(p.title)}</h3>`;
-      return `<article class="card"><div class="meta">${esc(p.date || "")} · ${esc(p.type || "post")}</div>${title}${
-        p.caption ? `<p class="why">${esc(p.caption)}</p>` : ""
-      }</article>`;
-    })
-    .join("");
-}
-
-function render(data) {
-  $("as-of").textContent = `Updated ${data.generated_at_ct || data.generated_at || ""} · America/Chicago`;
-  $("footer-disclaimer").textContent = data.disclaimer || "Not financial advice.";
-  renderHeadlines(data);
-  renderFed(data);
-  renderCalendar(data);
-  renderLevels(data);
-  renderTape(data);
-  renderRates(data);
-  renderCongress(data);
-  renderEarnings(data);
-  renderSetups(data);
-  renderArchive(data);
-}
-
-function fail(err) {
-  $("as-of").textContent = "Data file could not be loaded.";
-  $("headlines-list").innerHTML = emptyHTML(
-    "Could not load site data",
-    "The page is static and reads data/site.json. If this is empty, rebuild the JSON and redeploy."
-  );
-  console.error(err);
-}
-
-fetch("data/site.json", { cache: "no-store" })
-  .then((r) => {
-    if (!r.ok) throw new Error("site.json " + r.status);
-    return r.json();
-  })
-  .then(render)
-  .catch(fail);
+main();
+})();
