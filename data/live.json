@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-14T13:45:49-06:00",
- "generated_at_ct": "Dec 14, 2026, 1:45 PM CT",
+ "generated_at": "2026-12-14T13:46:37-06:00",
+ "generated_at_ct": "Dec 14, 2026, 1:46 PM CT",
  "snapshot": [
   {
    "key": "idx",
    "name": "S&P 500",
    "symbol": "^GSPC",
    "kind": "index",
-   "price": 7031.06,
+   "price": 7029.96,
    "prev_close": 7066.1699,
-   "change_pct": -0.5,
-   "as_of": "2026-12-14T13:45:45-06:00",
+   "change_pct": -0.51,
+   "as_of": "2026-12-14T13:46:31-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -18,10 +18,10 @@
    "name": "Nasdaq",
    "symbol": "^IXIC",
    "kind": "index",
-   "price": 23521.719,
+   "price": 23518.266,
    "prev_close": 23587.9609,
-   "change_pct": -0.28,
-   "as_of": "2026-12-14T13:45:45-06:00",
+   "change_pct": -0.3,
+   "as_of": "2026-12-14T13:46:32-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -29,10 +29,10 @@
    "name": "Dow",
    "symbol": "^DJI",
    "kind": "index",
-   "price": 48728.49,
+   "price": 48717.04,
    "prev_close": 48993.8789,
-   "change_pct": -0.54,
-   "as_of": "2026-12-14T13:45:45-06:00",
+   "change_pct": -0.57,
+   "as_of": "2026-12-14T13:46:31-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -40,10 +40,10 @@
    "name": "Russell 2000",
    "symbol": "^RUT",
    "kind": "index",
-   "price": 2631.8965,
+   "price": 2632.031,
    "prev_close": 2646.1599,
-   "change_pct": -0.54,
-   "as_of": "2026-12-14T13:30:40-06:00",
+   "change_pct": -0.53,
+   "as_of": "2026-12-14T13:31:30-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -51,10 +51,10 @@
    "name": "VIX",
    "symbol": "^VIX",
    "kind": "volatility",
-   "price": 23.83,
+   "price": 23.78,
    "prev_close": 23.25,
-   "change_pct": 2.49,
-   "as_of": "2026-12-14T13:30:31-06:00",
+   "change_pct": 2.28,
+   "as_of": "2026-12-14T13:31:31-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -65,7 +65,7 @@
    "price": 4.853,
    "prev_close": 4.883,
    "change_pct": -0.61,
-   "as_of": "2026-12-14T13:30:42-06:00",
+   "as_of": "2026-12-14T13:31:22-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -76,7 +76,7 @@
    "price": 105.936,
    "prev_close": 105.51,
    "change_pct": 0.4,
-   "as_of": "2026-12-14T13:35:37-06:00",
+   "as_of": "2026-12-14T13:36:29-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -84,10 +84,10 @@
    "name": "Gold",
    "symbol": "GC=F",
    "kind": "commodity",
-   "price": 3685.1,
+   "price": 3685.4,
    "prev_close": 3743.7,
-   "change_pct": -1.57,
-   "as_of": "2026-12-14T13:35:44-06:00",
+   "change_pct": -1.56,
+   "as_of": "2026-12-14T13:36:26-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -98,7 +98,7 @@
    "price": 77.57,
    "prev_close": 77.2,
    "change_pct": 0.48,
-   "as_of": "2026-12-14T13:35:34-06:00",
+   "as_of": "2026-12-14T13:36:32-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -106,10 +106,10 @@
    "name": "Bitcoin",
    "symbol": "BTC-USD",
    "kind": "crypto",
-   "price": 46779.51,
+   "price": 46737.55,
    "prev_close": 47585.7734,
-   "change_pct": -1.69,
-   "as_of": "2026-12-14T13:45:40-06:00",
+   "change_pct": -1.78,
+   "as_of": "2026-12-14T13:46:30-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -117,10 +117,10 @@
    "name": "Ether",
    "symbol": "ETH-USD",
    "kind": "crypto",
-   "price": 1446.7,
+   "price": 1445.75,
    "prev_close": 1469.5276,
-   "change_pct": -1.55,
-   "as_of": "2026-12-14T13:45:45-06:00",
+   "change_pct": -1.62,
+   "as_of": "2026-12-14T13:46:28-06:00",
    "source": "Yahoo Finance"
   }
  ],
@@ -166,7 +166,7 @@
     "last": 1.0
    }
   ],
-  "fetched_at": "2026-12-14T13:45:47-06:00",
+  "fetched_at": "2026-12-14T13:46:35-06:00",
   "source": "Kalshi public trade API",
   "polymarket": {
    "title": "Fed Decision in January?",
