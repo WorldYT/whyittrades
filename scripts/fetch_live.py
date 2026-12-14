@@ -189,6 +189,77 @@ def calendar():
     out.sort(key=lambda r: r["time"])
     return out
 
+
+SECTORS = [("Tech","XLK"),("Energy","XLE"),("Financials","XLF"),("Health care","XLV"),("Cons. disc.","XLY"),("Cons. staples","XLP"),
+           ("Industrials","XLI"),("Utilities","XLU"),("Materials","XLB"),("Real estate","XLRE"),("Comm. svcs","XLC")]
+
+def sectors(prev):
+    old = {r["symbol"]: r for r in prev.get("sectors", [])}
+    out = []
+    for name, sym in SECTORS:
+        try:
+            y = yahoo(sym)
+            out.append({"name": name, "symbol": sym, "change_pct": y["change_pct"], "price": y["price"], "as_of": y["as_of"]})
+        except Exception:
+            if sym in old: out.append(dict(old[sym], stale=True))
+    return out
+
+def series(sym, rng, iv):
+    q = urllib.parse.quote(sym)
+    for host in ("query1", "query2"):
+        try:
+            j = get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{q}?range={rng}&interval={iv}", tries=1)
+            res = j["chart"]["result"][0]
+            pts = [[t, c] for t, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]) if c is not None]
+            dp = 4 if (pts and pts[-1][1] < 10) else 2
+            return [[t, round(c, dp)] for t, c in pts]
+        except Exception:
+            pass
+    return None
+
+def charts(prev_charts):
+    out = {"generated_at": now_ct().isoformat(timespec="seconds"), "series": {}}
+    old = (prev_charts or {}).get("series", {})
+    for name, sym, kind, key in SYMS:
+        entry = {}
+        for tf, rng, iv in (("1D", "1d", "15m"), ("5D", "5d", "60m"), ("1M", "1mo", "1d")):
+            s = series(sym, rng, iv)
+            if s is None and sym in old and tf in old[sym]:
+                s = old[sym][tf]
+            if s: entry[tf] = s
+        if entry: out["series"][sym] = entry
+    return out
+
+def fed_history(fed):
+    """Daily Kalshi bid/ask midpoint for the two leading outcomes, last 30 days."""
+    if not fed: return None
+    base = "https://api.elections.kalshi.com/trade-api/v2"
+    tk = fed["event_ticker"]
+    try:
+        ev = get(f"{base}/events/{tk}?with_nested_markets=true")["event"]
+    except Exception:
+        return None
+    lab2t = {(m.get("yes_sub_title") or m.get("subtitle")): m["ticker"] for m in ev["markets"]}
+    end = int(time.time()); res = {}
+    for o in fed["outcomes"][:2]:
+        t = lab2t.get(o["label"])
+        if not t: continue
+        try:
+            c = get(f"{base}/series/KXFEDDECISION/markets/{t}/candlesticks?start_ts={end-30*86400}&end_ts={end}&period_interval=1440")["candlesticks"]
+        except Exception:
+            continue
+        pts = []
+        for k in c:
+            try:
+                b = float(k["yes_bid"]["close_dollars"]); a = float(k["yes_ask"]["close_dollars"])
+                p = float(k["price"].get("close_dollars") or 0)
+                mid = (a + b) / 2 if a > 0 else p
+                pts.append([k["end_period_ts"], round(mid * 100, 1)])
+            except Exception:
+                continue
+        if pts: res[o["label"]] = pts
+    return res or None
+
 def main():
     prev = load_prev()
     snap, errs = snapshot(prev)
@@ -198,9 +269,17 @@ def main():
     cal = calendar()
     if not cal and prev.get("calendar"):
         cal = prev["calendar"]; errs.append("calendar: kept previous")
+    sec = sectors(prev)
+    try:
+        prev_charts = json.load(open(os.path.join(os.path.dirname(OUT), "charts.json")))
+    except Exception:
+        prev_charts = None
+    ch = charts(prev_charts)
+    ch["fed_history"] = fed_history(fed) or (prev_charts or {}).get("fed_history")
+    json.dump(ch, open(os.path.join(os.path.dirname(OUT), "charts.json"), "w"), separators=(",", ":"))
     n = now_ct()
     out = {"generated_at": n.isoformat(timespec="seconds"), "generated_at_ct": n.strftime("%b %-d, %Y, %-I:%M %p CT"),
-           "snapshot": snap, "fed_odds": fed, "calendar": cal, "errors": errs}
+           "snapshot": snap, "sectors": sec, "fed_odds": fed, "calendar": cal, "errors": errs}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(out, open(OUT, "w"), indent=1)
     print(f"snapshot {len(snap)}/{len(SYMS)} calendar {len(cal)} fed {'ok' if fed else 'none'} errors {len(errs)}")

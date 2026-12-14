@@ -19,14 +19,15 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g-gold" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F5B700" stop-opacity=".55"/><stop offset="1" stop-color="#F5B700" stop-opacity="0"/></linearGradient></defs></svg>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-row">
     <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="40" height="40"><span><strong>Why It Trades</strong><em>@whyittrades</em></span></a>
-    <span id="fresh" class="pill pill-wait" role="status">Loading…</span>
+    <span class="hright"><a id="support-btn" class="coffee" href="#support" target="_blank" rel="noopener" hidden title="Support Why It Trades"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.8 1 .8 1.6 0 2.8M12 2.5c-.8 1 .8 1.6 0 2.8"/></svg><span>Coffee</span></a><span id="fresh" class="pill pill-wait" role="status">Loading…</span></span>
   </div>
   <nav class="wrap nav" aria-label="Sections">
-    <a href="#snapshot">Snapshot</a><a href="#fed">Fed odds</a><a href="#calendar">Calendar</a><a href="#brief">Today's brief</a><a href="#movers">Movers</a><a href="#reels">Reels</a>
+    <a href="#snapshot">Snapshot</a><a href="#charts">Charts</a><a href="#heat">Heatmap</a><a href="#fed">Fed odds</a><a href="#calendar">Calendar</a><a href="#brief">Brief</a><a href="#movers">Movers</a><a href="#reels">Reels</a>
   </nav>
 </header>
 <main id="main">
@@ -36,27 +37,42 @@
     <p class="lede">Today's biggest moves, what's priced for the Fed, and what's on the calendar this week. Every number has a source and a timestamp.</p>
     <div id="notice"></div>
     <h2 class="mini">Today's 3 biggest movers</h2>
-    <div id="top3" class="top3"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+    <div id="top3" class="top3 reveal"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
   </section>
 
   <section id="snapshot" class="wrap">
     <header class="section-head"><h2>Market snapshot</h2><p id="snap-sub">vs prior close</p></header>
-    <div id="snap-panel" class="card table-card"></div>
+    <div id="snap-panel" class="card table-card reveal"></div>
+  </section>
+
+  <section id="charts" class="wrap">
+    <header class="section-head"><h2>Interactive chart</h2><p>Pick a market and a range. Drag or tap the chart to read exact prices. Times in CT.</p></header>
+    <div class="card chart-card reveal" id="chart-card">
+      <div class="tabs scroll" id="chart-tabs"></div>
+      <div class="chart-top"><div id="chart-head"></div><div class="tabs" id="tf"></div></div>
+      <div id="chart-area" class="chart-area"></div>
+      <p class="fine">Source: Yahoo Finance via an automatic refresh about every 30 minutes. Delayed quotes, for information only.</p>
+    </div>
+  </section>
+
+  <section id="heat" class="wrap">
+    <header class="section-head"><h2>Market heatmap</h2><p id="heat-sub"></p></header>
+    <div class="reveal"><h3 class="mini">Markets</h3><div id="heat-markets" class="heat"></div><h3 class="mini">S&amp;P 500 sectors</h3><div id="heat-sectors" class="heat"></div></div>
   </section>
 
   <section id="fed" class="wrap">
     <header class="section-head"><h2>Next Fed decision: what the market is pricing</h2><p id="fed-sub"></p></header>
-    <div id="fed-panel" class="grid2"></div>
+    <div id="fed-panel" class="grid2 reveal"></div>
   </section>
 
   <section id="calendar" class="wrap">
     <header class="section-head"><h2>Economic calendar · next 7 days</h2><p>US High and Medium impact only. Times in Central (CT). Tap an event for what it could mean.</p></header>
-    <div id="cal-panel"></div>
+    <div id="cal-panel" class="reveal"></div>
   </section>
 
   <section id="brief" class="wrap">
     <header class="section-head"><h2>Today's brief</h2><p id="brief-sub"></p></header>
-    <div id="brief-panel"></div>
+    <div id="brief-panel" class="reveal"></div>
   </section>
 
   <section id="movers" class="wrap">
@@ -67,12 +83,20 @@
 
   <section id="levels" class="wrap">
     <header class="section-head"><h2>Crypto 24-hour range</h2><p id="levels-sub"></p></header>
-    <div id="levels-panel" class="card table-card"></div>
+    <div id="levels-panel" class="card reveal"></div>
   </section>
 
   <section id="reels" class="wrap">
     <header class="section-head"><h2>Latest reels &amp; carousels</h2><p>Published on <a href="https://www.instagram.com/whyittrades/">@whyittrades</a>.</p></header>
     <div id="reels-panel"></div>
+  </section>
+
+  <section id="support" class="wrap" hidden>
+    <div class="support card reveal">
+      <div class="sup-ic"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.8 1 .8 1.6 0 2.8M12 2.5c-.8 1 .8 1.6 0 2.8"/></svg></div>
+      <div><h2>Support Why It Trades</h2><p>If this saved you a bad trade, fuel the next one. Every coffee funds more free daily market briefs.</p></div>
+      <a id="support-link" class="btn" href="#" target="_blank" rel="noopener">Buy me a coffee</a>
+    </div>
   </section>
 </main>
 <footer class="site-footer"><div class="wrap">

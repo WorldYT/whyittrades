@@ -6,4 +6,4 @@ set -euo pipefail
 cd "$(dirname "$0")"
 python3 scripts/fetch_live.py
 python3 scripts/build_site.py
-echo "Publish these (live subfolder): index.html styles.css app.js 404.html assets/* data/site.json data/live.json data/posts.json"
+echo "Publish these (live subfolder): index.html styles.css app.js 404.html assets/* data/site.json data/live.json data/charts.json data/posts.json"
