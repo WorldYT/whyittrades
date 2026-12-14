@@ -60,7 +60,7 @@ function lineChart(el, pts, o = {}) {
   const fmtY = o.fmtY || ((v) => v.toLocaleString("en-US", { maximumFractionDigits: hi - lo < 5 ? 2 : 0 }));
   let grid = "";
   for (let i = 0; i < 4; i++) { const v = lo + ((hi - lo) * i) / 3, y = Y(v); grid += '<line x1="' + pad.l + '" x2="' + (w - pad.r) + '" y1="' + y + '" y2="' + y + '" class="grid"/><text x="' + (w - pad.r + 6) + '" y="' + (y + 4) + '" class="ax">' + esc(fmtY(v)) + "</text>"; }
-  const tl = (t) => (o.dateOnly ? fmtD(new Date(t * 1000)) : fmtT(new Date(t * 1000)));
+  const tl = (t) => (o.dateOnly || o.axisDate ? fmtD(new Date(t * 1000)) : fmtT(new Date(t * 1000)));
   const len = Math.ceil(pts.length * 1.6 + w * 2);
   el.innerHTML = '<svg viewBox="0 0 ' + w + " " + h + '" width="100%" height="' + h + '" role="img" aria-label="' + esc(o.label || "chart") + '">' + grid +
     '<text x="' + pad.l + '" y="' + (h - 6) + '" class="ax">' + esc(tl(xs[0])) + '</text><text x="' + (w - pad.r) + '" y="' + (h - 6) + '" text-anchor="end" class="ax">' + esc(tl(xs[xs.length - 1])) + "</text>" +
@@ -155,7 +155,7 @@ function drawChart() {
   if (s && s.length > 1) { if (selTF !== "1D") chg = ((s[s.length - 1][1] - s[0][1]) / s[0][1]) * 100; if (selTF !== "1D") last = s[s.length - 1][1]; }
   $("chart-head").innerHTML = "<div><b>" + esc(row.name) + '</b> <span class="mute">' + esc(selTF) + '</span></div><div class="cbig">' + esc(num(last, row.kind)) + ' <span class="' + cls(chg) + '">' + arrow(chg) + " " + pct(chg) + "</span></div>";
   const k = row.kind;
-  lineChart($("chart-area"), s, { dateOnly: selTF === "1M", label: row.name + " " + selTF, fmtY: (v) => num(v, k).replace(/\.\d+/, (m) => (Math.abs(v) < 100 ? m : "")), fmtTip: (v) => num(v, k) });
+  lineChart($("chart-area"), s, { dateOnly: selTF === "1M", axisDate: selTF === "5D", label: row.name + " " + selTF, fmtY: (v) => num(v, k).replace(/\.\d+/, (m) => (Math.abs(v) < 100 ? m : "")), fmtTip: (v) => num(v, k) });
 }
 function renderHeat() {
   const tile = (name, sub, c, big) => { const a = Math.min(0.85, 0.18 + Math.abs(c) * 0.28), col = c >= 0 ? "127,200,160" : "224,122,114"; return '<div class="tile" style="background:rgba(' + col + "," + a.toFixed(2) + ");flex:" + (1 + Math.min(4, Math.abs(c)) * (big ? 1.2 : 0.8)) + ' 1 ' + (big ? 120 : 96) + 'px" tabindex="0" title="' + esc(name + " " + pct(c)) + '"><b>' + esc(name) + "</b><span>" + pct(c) + "</span><small>" + esc(sub) + "</small></div>"; };
