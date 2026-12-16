@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T21:49:25-06:00",
- "generated_at_ct": "Dec 15, 2026, 9:49 PM CT",
+ "generated_at": "2026-12-16T09:30:14-06:00",
+ "generated_at_ct": "Dec 16, 2026, 9:30 AM CT",
  "export": {
-  "generated_at": "2026-12-15T21:49:25-06:00",
-  "generated_at_ct": "Dec 15, 2026, 9:49 PM CT",
+  "generated_at": "2026-12-16T09:30:14-06:00",
+  "generated_at_ct": "Dec 16, 2026, 9:30 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -19,11 +19,6 @@
    },
    {
     "icon": "▼",
-    "text": "Bitcoin -2.1% to $44,738.52 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▼",
     "text": "Dow -1.62% to 47,713.51 versus the prior close",
     "sources": "Yahoo Finance"
    },
@@ -33,8 +28,13 @@
     "sources": "Yahoo Finance"
    },
    {
+    "icon": "▼",
+    "text": "S&P 500 -1.3% to 6,893.46 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
     "icon": "%",
-    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 78.5%; Fed maintains rate 20.5%",
+    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 78.5%; Fed maintains rate 19.5%",
     "sources": "Kalshi public trade API"
    },
    {
@@ -44,44 +44,44 @@
    },
    {
     "icon": "“",
-    "text": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-    "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+    "text": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
+    "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
     "sources": "CNBC"
    },
    {
     "icon": "“",
-    "text": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
-    "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
-    "sources": "Yahoo Finance"
+    "text": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+    "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+    "sources": "CNBC"
    },
    {
     "icon": "“",
-    "text": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-    "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says-5088807",
-    "sources": "Reuters via Investing.com"
+    "text": "Wall Street's December nightmare: What investors should do next",
+    "url": "https://finance.yahoo.com/video/wall-streets-december-nightmare-what-investors-should-do-next-152325158.html?.tsrc=rss",
+    "sources": "Yahoo Finance"
    }
   ],
-  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is -0.87% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together. 10-yr yield is -0.41% versus the prior close (Yahoo Finance). Possibility, not a call.",
+  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is -0.87% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is -0.41% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 78.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "Next on the US calendar: Core Retail Sales m/m (High impact, Forex Factory). Forecast -0.1%. Prior 0.6%.",
-  "posted_at": "2026-12-15T21:49:25-06:00",
-  "posted_at_ct": "Dec 15, 2026, 9:49 PM CT",
+  "posted_at": "2026-12-16T09:30:14-06:00",
+  "posted_at_ct": "Dec 16, 2026, 9:30 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
   {
-   "ticker": "NVDA",
-   "text": "NVDA -3.56% (last 119.22)",
+   "ticker": "AAPL",
+   "text": "AAPL -0.55% (last 325.88)",
    "source": "Yahoo Finance",
-   "as_of": "2026-12-15T15:00:00-06:00",
+   "as_of": "2026-12-16T09:30:15-06:00",
    "direction": "down"
   },
   {
-   "ticker": "TSM",
-   "text": "TSM -1.79% (last 317.41)",
+   "ticker": "NVDA",
+   "text": "NVDA +0.83% (last 120.21)",
    "source": "Yahoo Finance",
-   "as_of": "2026-12-15T15:00:03-06:00",
-   "direction": "down"
+   "as_of": "2026-12-16T09:30:13-06:00",
+   "direction": "up"
   },
   {
    "ticker": "XLE",
@@ -128,117 +128,12 @@
  ],
  "news": [
   {
-   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-   "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "source": "CNBC",
-   "time": "2026-12-15T21:40:23-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
-   "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "2026-12-15T21:37:16-06:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "direction": "mixed",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": -0.87,
-     "price": 23106.428,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-15T16:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-   "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says-5088807",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-15T21:36:18-06:00",
-   "tickers": [
-    "TSM"
-   ],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": -0.87,
-     "price": 23106.428,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-15T16:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
-   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
-   "source": "Investing.com",
-   "time": "2026-12-15T21:33:12-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
-   "related": [
-    {
-     "name": "10-yr yield",
-     "symbol": "^TNX",
-     "change_pct": -0.41,
-     "price": 4.839,
-     "kind": "rate",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-15T13:59:54-06:00"
-    },
-    {
-     "name": "Gold",
-     "symbol": "GC=F",
-     "change_pct": -0.88,
-     "price": 3705.3,
-     "kind": "commodity",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-15T21:38:22-06:00"
-    }
-   ]
-  },
-  {
-   "title": "S&P 500 Is 48 Points From a Red Year 2 Months After Record High",
-   "url": "https://beincrypto.com/sp-500-first-red-year-2022/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "source": "beincrypto.com",
-   "time": "2026-12-15T21:30:00-06:00",
-   "tickers": [],
-   "direction": "up",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+   "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
    "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
    "source": "CNBC",
-   "time": "2026-12-15T21:25:47-06:00",
+   "time": "2026-12-16T09:30:03-06:00",
    "tickers": [],
-   "direction": "mixed",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-15T21:18:34-06:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "direction": "down",
+   "direction": "up",
    "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
    "related": [
     {
@@ -253,10 +148,60 @@
    ]
   },
   {
-   "title": "‘I Still See Problems With the Index Itself,’ Bank of America’s Savita Subramanian Just Warned. Here’s What Wall Street’s Lowest Target Means for a 66-Year-Old’s $900,000 Index Fund",
-   "url": "https://247wallst.com/investing/2026/12/15/i-still-see-problems-with-the-index-itself-bank-of-americas-savita-subramanian-just-warned-heres-what-wall-streets-lowest-target-means-for-a-66-year-olds-900000-index-fund/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2026-12-15T21:13:00-06:00",
+   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+   "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+   "source": "CNBC",
+   "time": "2026-12-16T09:27:07-06:00",
+   "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Wall Street's December nightmare: What investors should do next",
+   "url": "https://finance.yahoo.com/video/wall-streets-december-nightmare-what-investors-should-do-next-152325158.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-16T09:23:25-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "SEALSQ stock drops 25% after $150M share offering at $3.00",
+   "url": "https://www.investing.com/news/stock-market-news/sealsq-stock-drops-25-after-150m-share-offering-at-300-5090477",
+   "source": "Investing.com",
+   "time": "2026-12-16T09:21:31-06:00",
+   "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "source": "CNBC",
+   "time": "2026-12-16T09:20:25-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": -0.87,
+     "price": 23106.428,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T16:15:59-06:00"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI said to face bank resistance when seeking more credit",
+   "url": "https://www.investing.com/news/stock-market-news/openai-said-to-face-bank-resistance-when-seeking-more-credit-5090471",
+   "source": "Investing.com",
+   "time": "2026-12-16T09:16:04-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
@@ -273,12 +218,12 @@
    ]
   },
   {
-   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-   "source": "CNBC",
-   "time": "2026-12-15T20:54:29-06:00",
+   "title": "Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring.",
+   "url": "https://www.ibtimes.com/micron-apple-memory-deal-us-production-3810950?.tsrc=rss",
+   "source": "ibtimes.com",
+   "time": "2026-12-16T09:14:43-06:00",
    "tickers": [
-    "NVDA"
+    "AAPL"
    ],
    "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
@@ -295,14 +240,56 @@
    ]
   },
   {
-   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "source": "CNBC",
-   "time": "2026-12-15T19:30:39-06:00",
+   "title": "Marvell Rises 5% as Chip Stocks Rally on Report of Trump’s Willingness to Export More Chips to China",
+   "url": "https://www.tikr.com/blog/marvell-rises-5-as-chip-stocks-rally-on-report-of-trumps-willingness-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261216-r8q7rp26&.tsrc=rss",
+   "source": "tikr.com",
+   "time": "2026-12-16T09:13:32-06:00",
    "tickers": [],
-   "direction": "down",
+   "direction": "up",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": -0.87,
+     "price": 23106.428,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T16:15:59-06:00"
+    }
+   ]
+  },
+  {
+   "title": "Why is Lam Research stock surging today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-surging-today-93CH-5090468",
+   "source": "Investing.com",
+   "time": "2026-12-16T09:12:56-06:00",
+   "tickers": [],
+   "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
+  },
+  {
+   "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+   "url": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
+   "source": "CNBC",
+   "time": "2026-12-16T08:51:22-06:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": -0.87,
+     "price": 23106.428,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T16:15:59-06:00"
+    }
+   ]
   },
   {
    "title": "Federal Reserve issues FOMC statement",
@@ -325,11 +312,11 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -0.88,
-     "price": 3705.3,
+     "change_pct": -1.03,
+     "price": 3699.7,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-15T21:38:22-06:00"
+     "as_of": "2026-12-16T01:09:50-06:00"
     }
    ]
   },
@@ -354,62 +341,62 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -0.88,
-     "price": 3705.3,
+     "change_pct": -1.03,
+     "price": 3699.7,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-15T21:38:22-06:00"
+     "as_of": "2026-12-16T01:09:50-06:00"
     }
    ]
   }
  ],
- "news_fetched_at": "2026-12-15T21:49:25-06:00",
- "news_fetched_at_ct": "Dec 15, 2026, 9:49 PM CT",
+ "news_fetched_at": "2026-12-16T09:30:14-06:00",
+ "news_fetched_at_ct": "Dec 16, 2026, 9:30 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 43628.88,
+   "support": 43735.09,
    "resistance": 46130.48,
-   "last": 44745.1,
+   "last": 44002.65,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-15T21:48:29-06:00",
+   "as_of": "2026-12-16T01:19:58-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
    "support": 1350.19,
    "resistance": 1421.82,
-   "last": 1399.84,
+   "last": 1386.73,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-15T21:48:30-06:00",
+   "as_of": "2026-12-16T01:19:58-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 54.62,
+   "support": 54.66,
    "resistance": 56.64,
-   "last": 55.82,
+   "last": 55.01,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-15T21:48:30-06:00",
+   "as_of": "2026-12-16T01:19:58-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
    "support": 0.7313,
    "resistance": 0.7612,
-   "last": 0.7439,
+   "last": 0.7354,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-15T21:48:30-06:00",
+   "as_of": "2026-12-16T01:19:58-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04391,
+   "support": 0.04366,
    "resistance": 0.04594,
-   "last": 0.04479,
+   "last": 0.04387,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-15T21:48:30-06:00",
+   "as_of": "2026-12-16T01:19:58-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
