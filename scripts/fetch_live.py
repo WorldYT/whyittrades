@@ -260,6 +260,26 @@ def fed_history(fed):
         if pts: res[o["label"]] = pts
     return res or None
 
+RANGES = [("BTC", "BTC-USD"), ("ETH", "ETH-USD"), ("SOL", "SOL-USD"), ("XRP", "XRP-USD"), ("DOGE", "DOGE-USD")]
+
+def ranges(prev):
+    """Coinbase 24h high/low. Kept off the brief; the page draws them as a range."""
+    old = {r["symbol"]: r for r in prev.get("ranges") or prev.get("levels") or [] if r.get("symbol")}
+    out = []
+    for sym, prod in RANGES:
+        try:
+            s = get(f"https://api.exchange.coinbase.com/products/{prod}/stats")
+            hi, lo, last = float(s["high"]), float(s["low"]), float(s["last"])
+            if hi <= lo:
+                raise ValueError("empty range")
+            out.append({"symbol": sym, "support": lo, "resistance": hi, "last": last,
+                        "source": "Coinbase Exchange", "as_of": now_ct().isoformat(timespec="seconds"),
+                        "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."})
+        except Exception:
+            if sym in old:
+                out.append(dict(old[sym], stale=True))
+    return out
+
 def main():
     prev = load_prev()
     snap, errs = snapshot(prev)
@@ -270,6 +290,7 @@ def main():
     if not cal and prev.get("calendar"):
         cal = prev["calendar"]; errs.append("calendar: kept previous")
     sec = sectors(prev)
+    rng = ranges(prev)
     try:
         prev_charts = json.load(open(os.path.join(os.path.dirname(OUT), "charts.json")))
     except Exception:
@@ -279,7 +300,7 @@ def main():
     json.dump(ch, open(os.path.join(os.path.dirname(OUT), "charts.json"), "w"), separators=(",", ":"))
     n = now_ct()
     out = {"generated_at": n.isoformat(timespec="seconds"), "generated_at_ct": n.strftime("%b %-d, %Y, %-I:%M %p CT"),
-           "snapshot": snap, "sectors": sec, "fed_odds": fed, "calendar": cal, "errors": errs}
+           "snapshot": snap, "sectors": sec, "ranges": rng, "fed_odds": fed, "calendar": cal, "errors": errs}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(out, open(OUT, "w"), indent=1)
     print(f"snapshot {len(snap)}/{len(SYMS)} calendar {len(cal)} fed {'ok' if fed else 'none'} errors {len(errs)}")

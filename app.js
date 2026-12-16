@@ -1,8 +1,12 @@
 (() => {
 "use strict";
 // ---- Config -------------------------------------------------------------
-// Tip / "buy me a coffee" link. While this is empty the header button and the Support section stay hidden.
+// Leave a string empty to hide that block. Only https links are shown.
+// NEWSLETTER_URL may also be a mailto: link. Nothing here is collected on this site.
 const SUPPORT_URL = "";
+const NEWSLETTER_URL = "";
+const AFFILIATE_URL = "";
+const AFFILIATE_LABEL = "";
 // -------------------------------------------------------------------------
 const RAW = "https://raw.githubusercontent.com/WorldYT/whyittrades/main/data/";
 const $ = (id) => document.getElementById(id);
@@ -81,9 +85,10 @@ function lineChart(el, pts, o = {}) {
   svg.addEventListener("pointermove", move); svg.addEventListener("pointerdown", move);
   svg.addEventListener("pointerleave", () => { xh.style.display = "none"; tip.style.display = "none"; });
 }
+function probDec(p) { return Math.abs(p - Math.round(p)) < 0.05 ? 0 : 1; }
 function donut(p, label) {
-  const r = 52, c = 2 * Math.PI * r;
-  return '<div class="donut"><svg viewBox="0 0 130 130" width="130" height="130" role="img" aria-label="' + esc(label) + " " + p.toFixed(0) + ' percent"><circle cx="65" cy="65" r="' + r + '" class="d-bg"/><circle cx="65" cy="65" r="' + r + '" class="d-fg" transform="rotate(-90 65 65)" stroke-dasharray="' + c + '" stroke-dashoffset="' + (RM ? c * (1 - p / 100) : c) + '" data-to="' + c * (1 - p / 100) + '"/></svg><div class="d-in">' + cu(p, 0, { suf: "%" }) + "<small>" + esc(label) + "</small></div></div>";
+  const r = 52, c = 2 * Math.PI * r, dec = probDec(p);
+  return '<div class="donut"><svg viewBox="0 0 130 130" width="130" height="130" role="img" aria-label="' + esc(label) + " " + p.toFixed(dec) + ' percent"><circle cx="65" cy="65" r="' + r + '" class="d-bg"/><circle cx="65" cy="65" r="' + r + '" class="d-fg" transform="rotate(-90 65 65)" stroke-dasharray="' + c + '" stroke-dashoffset="' + (RM ? c * (1 - p / 100) : c) + '" data-to="' + c * (1 - p / 100) + '"/></svg><div class="d-in">' + cu(p, dec, { suf: "%" }) + "<small>" + esc(label) + "</small></div></div>";
 }
 function animateDonuts(root) { root.querySelectorAll(".d-fg").forEach((c) => { c.style.transition = "stroke-dashoffset 1.1s cubic-bezier(.2,.8,.2,1)"; setTimeout(() => (c.style.strokeDashoffset = c.dataset.to), 80); }); }
 
@@ -112,7 +117,8 @@ function renderNotice() {
   const age = LIVE ? (Date.now() - new Date(LIVE.generated_at)) / 3600000 : 99;
   if (!LIVE) h += '<div class="warn">Live market data could not load. Showing nothing rather than guessing.</div>';
   else if (age > 3) h += '<div class="warn">Live data is ' + esc(ago(new Date(LIVE.generated_at))) + " old, so the automatic refresh is delayed. Numbers below carry their own timestamps.</div>";
-  if (SITE) { const ea = (Date.now() - new Date(SITE.export.generated_at)) / 3600000; if (ea > 20) h += '<div class="warn">Headlines and the daily brief were last refreshed ' + esc(SITE.export.generated_at_ct) + " (" + esc(ago(new Date(SITE.export.generated_at))) + ").</div>"; }
+  if (SITE?.headlines_stale && SITE.news_fetched_at) h += '<div class="warn">Headline feeds did not respond. Showing the last good copy from ' + esc(SITE.news_fetched_at_ct || fmtDT(new Date(SITE.news_fetched_at))) + ".</div>";
+  else if (SITE?.export?.generated_at) { const ea = (Date.now() - new Date(SITE.export.generated_at)) / 3600000; if (ea > 18) h += '<div class="warn">Headlines and the daily brief were last refreshed ' + esc(SITE.export.generated_at_ct) + " (" + esc(ago(new Date(SITE.export.generated_at))) + ").</div>"; }
   $("notice").innerHTML = h;
 }
 function renderFresh() {
@@ -120,6 +126,16 @@ function renderFresh() {
   if (!LIVE) { el.className = "pill pill-stale"; el.textContent = "Data unavailable"; return; }
   const d = new Date(LIVE.generated_at), st = Date.now() - d > 3 * 3600000;
   el.className = "pill " + (st ? "pill-stale" : "pill-ok"); el.textContent = (st ? "Delayed · " : "Live · ") + fmtT(d) + " CT"; el.title = "Live data generated " + LIVE.generated_at_ct + " (" + ago(d) + ")";
+}
+function renderTicker() {
+  const rows = (LIVE?.snapshot || []).filter((r) => typeof r.change_pct === "number" && typeof r.price === "number");
+  const bar = $("ticker");
+  if (!bar) return;
+  if (!rows.length) { bar.hidden = true; return; }
+  const item = (r) => '<span><b>' + esc(r.name) + '</b> <span class="' + cls(r.change_pct) + '">' + arrow(r.change_pct) + " " + pct(r.change_pct) + "</span> " + esc(num(r.price, r.kind)) + "</span>";
+  const once = rows.map(item).join("");
+  $("ticker-track").innerHTML = once + once;
+  bar.hidden = false;
 }
 function renderTop3() {
   const rows = (LIVE?.snapshot || []).filter((r) => !["yield", "vix"].includes(r.key) && typeof r.change_pct === "number");
@@ -166,19 +182,19 @@ function renderHeat() {
   const best = s[0], worst = s[s.length - 1];
   $("heat-sub").textContent = s.length ? "Strongest sector: " + best.name + " " + pct(best.change_pct) + ". Weakest: " + worst.name + " " + pct(worst.change_pct) + ". Sectors are the S&P 500 sector ETFs, vs prior close." : "Colored by % change vs prior close.";
 }
-function bars(outs) { return outs.map((o) => '<div class="bar' + (o.prob < 10 ? " low" : "") + '"><div class="lab"><span>' + esc(o.label) + "</span><b>" + o.prob.toFixed(0) + '%</b></div><div class="track"><div class="fill" style="width:' + Math.max(1, Math.min(100, o.prob)) + '%"></div></div></div>').join(""); }
+function bars(outs) { return outs.map((o) => '<div class="bar' + (o.prob < 10 ? " low" : "") + '"><div class="lab"><span>' + esc(o.label) + "</span><b>" + o.prob.toFixed(probDec(o.prob)) + '%</b></div><div class="track"><div class="fill" style="width:' + Math.max(1, Math.min(100, o.prob)) + '%"></div></div></div>').join(""); }
 function renderFed() {
   const f = LIVE?.fed_odds;
   if (!f) { $("fed-panel").innerHTML = '<div class="empty">Fed odds are unavailable right now.</div>'; return; }
   $("fed-sub").textContent = (f.sub_title || "") + " · fetched " + fmtDT(new Date(f.fetched_at)) + ". Market-implied, not our forecast.";
   const top = f.outcomes[0];
-  let h = '<div class="card odds"><h3>Kalshi · ' + esc(f.title) + '</h3><p class="src"><a href="' + esc(f.url) + '">kalshi.com</a> · bid/ask midpoint</p><div class="oddsrow">' + donut(top.prob, top.label) + "<div>" + bars(f.outcomes.slice(0, 3)) + '</div></div><div class="hist" id="fed-hist"></div><p class="read">The market leans <b>' + esc(top.label) + "</b> at about " + top.prob.toFixed(0) + "%. Hotter inflation or jobs data could push it higher and pressure growth stocks, crypto and gold; soft data could pull it back. Possibilities, not calls.</p></div>";
+  let h = '<div class="card odds"><h3>Kalshi · ' + esc(f.title) + '</h3><p class="src"><a href="' + esc(f.url) + '">kalshi.com</a> · bid/ask midpoint</p><div class="oddsrow">' + donut(top.prob, top.label) + "<div>" + bars(f.outcomes.slice(0, 3)) + '</div></div><div class="hist" id="fed-hist"></div><p class="read">The market leans <b>' + esc(top.label) + "</b> at " + top.prob.toFixed(probDec(top.prob)) + "%. Hotter inflation or jobs data could push it higher and pressure growth stocks, crypto and gold; soft data could pull it back. Possibilities, not calls.</p></div>";
   if (f.polymarket) { const pt = f.polymarket.outcomes[0]; h += '<div class="card odds"><h3>Polymarket · ' + esc(f.polymarket.title) + '</h3><p class="src"><a href="' + esc(f.polymarket.url) + '">polymarket.com</a> · market price</p><div class="oddsrow">' + donut(pt.prob, pt.label) + "<div>" + bars(f.polymarket.outcomes.slice(0, 3)) + '</div></div><p class="read">A second, independent market. When Kalshi and Polymarket agree, the pricing is more trustworthy.</p></div>'; }
   $("fed-panel").innerHTML = h;
   const fh = CH?.fed_history, keys = fh ? Object.keys(fh) : [];
   if (keys.length && fh[keys[0]].length > 2) {
     const el = $("fed-hist"); el.innerHTML = '<div class="hist-h"><b>30-day odds history</b><span><i class="lg g"></i>' + esc(keys[0]) + (keys[1] ? ' <i class="lg s"></i>' + esc(keys[1]) : "") + '</span></div><div id="fed-hist-c"></div>';
-    lineChart($("fed-hist-c"), fh[keys[0]], { h: 150, dateOnly: true, lo: 0, hi: 100, second: keys[1] ? fh[keys[1]] : null, label: "Kalshi odds history", fmtY: (v) => Math.round(v) + "%", fmtTip: (v) => v.toFixed(0) + "% " + keys[0] });
+    lineChart($("fed-hist-c"), fh[keys[0]], { h: 150, dateOnly: true, lo: 0, hi: 100, second: keys[1] ? fh[keys[1]] : null, label: "Kalshi odds history", fmtY: (v) => Math.round(v) + "%", fmtTip: (v) => v.toFixed(1) + "% " + keys[0] });
   }
   animateDonuts($("fed-panel"));
 }
@@ -204,25 +220,46 @@ function drawDay(g) {
 function renderBrief() {
   const b = SITE?.brief;
   if (!b) { $("brief-panel").innerHTML = '<div class="empty">No brief published yet.</div>'; return; }
-  $("brief-sub").innerHTML = "From the " + esc(b.posted_at_ct) + " reel" + (b.url ? ' · <a href="' + esc(b.url) + '">watch it</a>' : "") + ". Figures are as of that time; live numbers are above.";
-  const li = b.stories.map((s) => '<li><span class="ic">' + esc(s.icon) + "</span><span>" + esc(s.text) + (s.sources ? '<span class="src">' + esc(s.sources) + "</span>" : "") + "</span></li>").join("");
+  const sub = b.kind === "template"
+    ? "Templated at " + esc(b.posted_at_ct) + " from the live quotes and the headline titles. Every figure is copied from those sources."
+    : "From the " + esc(b.posted_at_ct) + " reel. Figures are as of that time; live numbers are above.";
+  $("brief-sub").innerHTML = sub + (b.url ? ' · <a href="' + esc(b.url) + '">latest reel</a>' : "");
+  const li = b.stories.map((s) => {
+    const body = s.url ? '<a href="' + esc(s.url) + '">' + esc(s.text) + "</a>" : esc(s.text);
+    return '<li><span class="ic">' + esc(s.icon) + "</span><span>" + body + (s.sources ? '<span class="src">' + esc(s.sources) + "</span>" : "") + "</span></li>";
+  }).join("");
   const call = [];
   if (b.could_move) call.push("<b>What it could move.</b> " + esc(b.could_move.replace(/^what it could move \(possibilities, not calls\):\s*/i, "")));
   if (b.watch) call.push("<b>Watch.</b> " + esc(b.watch.replace(/^watch:\s*/i, "")));
   $("brief-panel").innerHTML = '<div class="card brief"><ul>' + li + "</ul>" + (call.length ? '<div class="callout">' + call.join("<br><br>") + "</div>" : "") + "</div>";
 }
+const DIR_LABEL = { up: "up-leaning", down: "down-leaning", mixed: "mixed", unclear: "unclear" };
 function renderMovers() {
   const mv = SITE?.stock_movers || [], news = SITE?.news || [];
-  $("movers-panel").innerHTML = mv.length ? '<div class="chips">' + mv.map((m) => { const neg = /\s-\d/.test(m.text); return '<div class="chip"><b class="' + (neg ? "down" : "up") + '">' + esc(m.text.split(" ")[0]) + " " + esc((m.text.match(/[-+][\d.]+%/) || [""])[0]) + "</b><span>" + esc((m.text.match(/last [\d.]+/) || [""])[0]) + " · Yahoo Finance</span></div>"; }).join("") + "</div>" : "";
-  $("news-panel").innerHTML = news.length ? news.map((n) => '<article class="news"><h3>' + (n.url ? '<a href="' + esc(n.url) + '">' + esc(n.title) + "</a>" : esc(n.title)) + '</h3><div class="meta">' + esc(n.source || "") + (n.time ? " · " + esc(fmtDT(new Date(n.time))) : "") + "</div>" + (n.tickers || []).map((t) => '<span class="tk">' + esc(t) + "</span>").join("") + "</article>").join("") : '<div class="empty">No headlines in the latest export.</div>';
+  const sub = $("news-sub");
+  if (sub && SITE?.news_fetched_at_ct) sub.textContent = "Titles quoted " + (SITE.headlines_stale ? "from the last good fetch at " : "at ") + SITE.news_fetched_at_ct + ". Open a card for a keyword note. It is a possibility, not a call, and it does not add a number.";
+  $("movers-panel").innerHTML = mv.length ? '<h3 class="mini">Quoted moves</h3><div class="chips">' + mv.map((m) => {
+    const dir = m.direction || (/\s-\d/.test(m.text) ? "down" : "up");
+    const clsName = dir === "down" ? "down" : dir === "up" ? "up" : "flat";
+    return '<div class="chip"><b class="' + clsName + '">' + esc(m.text.split(" ")[0]) + " " + esc((m.text.match(/[-+][\d.]+%/) || [""])[0]) + "</b><span>" + esc((m.text.match(/last [\d.,]+/) || [""])[0]) + " · " + esc(m.source || "Yahoo Finance") + "</span></div>";
+  }).join("") + "</div>" : "";
+  $("news-panel").innerHTML = news.length ? news.map((n) => {
+    const dir = DIR_LABEL[n.direction] ? n.direction : "unclear";
+    const when = n.time ? " · " + esc(fmtDT(new Date(n.time))) : "";
+    const rel = (n.related || []).map((r) => "<b>" + esc(r.name) + " " + pct(r.change_pct) + " · " + esc(r.source || "") + "</b>").join("");
+    return '<article class="hcard"><h3>' + (n.url ? '<a href="' + esc(n.url) + '">' + esc(n.title) + "</a>" : esc(n.title)) + '</h3><div class="hmeta"><span>' + esc(n.source || "") + when + '</span><span class="dir ' + esc(dir) + '" title="From words in the title. Not a call.">' + esc(DIR_LABEL[dir]) + "</span>" + (n.tickers || []).map((t) => '<span class="tk">' + esc(t) + "</span>").join("") + '</div><details><summary>What this could mean for trades</summary><div class="mean">' + esc(n.why || "No keyword note on this headline.") + (rel ? '<div class="rel">' + rel + "</div>" : "") + "<small>The note is a template. The quote beside it, when shown, is the live change for that market.</small></div></details></article>";
+  }).join("") : '<div class="empty">No headlines from the feeds yet.</div>';
 }
 function renderLevels() {
-  const L = SITE?.levels || []; $("levels-sub").textContent = (SITE?.levels_caption || "") + " The gold marker is the last price inside the range.";
+  const L = (LIVE?.ranges && LIVE.ranges.length ? LIVE.ranges : SITE?.levels) || [];
+  $("levels-sub").textContent = (SITE?.levels_caption || "Session high and low from the exchange, not tested support or resistance.") + " The gold marker is the last price inside the range.";
   const f = (v) => "$" + Number(v).toLocaleString("en-US", { maximumFractionDigits: v < 1 ? 4 : v < 100 ? 2 : 0 });
   $("levels-panel").innerHTML = L.length ? '<div class="rng">' + L.map((l) => { const p = l.last ? Math.max(0, Math.min(100, ((l.last - l.support) / (l.resistance - l.support || 1)) * 100)) : 50; return '<div class="rrow"><b>' + esc(l.symbol) + '</b><div class="rbar"><span class="lo">' + f(l.support) + '</span><div class="rt"><i style="left:' + p.toFixed(1) + '%"></i></div><span class="hi">' + f(l.resistance) + "</span></div></div>"; }).join("") + "</div>" : '<div class="empty">No range data in the latest export.</div>';
 }
 function renderReels() {
   const posts = SITE?.posts || [];
+  const note = document.querySelector("#reels .section-head p");
+  if (note && SITE?.reels_source) note.innerHTML = 'Published on <a href="https://www.instagram.com/whyittrades/">@whyittrades</a>. List: ' + esc(SITE.reels_source) + ".";
   if (!posts.length) { $("reels-panel").innerHTML = '<div class="empty">Nothing published yet.</div>'; return; }
   const latest = posts.find((p) => p.type === "reel") || posts[0], code = (latest.url.match(/\/(?:p|reel)\/([\w-]+)/) || [])[1], rest = posts.filter((p) => p !== latest);
   const card = (p) => '<a class="post" href="' + esc(p.url) + '"><small>' + esc(p.type) + " · " + esc(p.date) + "</small>" + esc(p.title) + "</a>";
@@ -236,8 +273,26 @@ function setupSupport() {
   if (!on) { b.hidden = true; s.hidden = true; document.querySelectorAll(".nav-support").forEach((x) => (x.hidden = true)); return; }
   b.href = url; b.hidden = false; s.hidden = false; $("support-link").href = url;
 }
+function setupLinks() {
+  setupSupport();
+  const news = (NEWSLETTER_URL || "").trim();
+  const newsOn = /^(https:\/\/|mailto:)/i.test(news);
+  const ns = $("newsletter");
+  if (ns) {
+    if (newsOn) { ns.hidden = false; $("newsletter-link").href = news; }
+    else ns.hidden = true;
+  }
+  const aff = (AFFILIATE_URL || "").trim();
+  const slot = $("affiliate");
+  if (slot) {
+    if (/^https:\/\//i.test(aff)) {
+      slot.hidden = false;
+      slot.innerHTML = 'Partner: <a rel="sponsored noopener noreferrer" target="_blank" href="' + esc(aff) + '">' + esc((AFFILIATE_LABEL || "").trim() || "Partner link") + "</a>";
+    } else slot.hidden = true;
+  }
+}
 function renderAll() {
-  renderFresh(); renderNotice(); renderTop3(); renderSnap(); drawChart(); renderHeat(); renderFed(); renderCal();
+  renderFresh(); renderNotice(); renderTicker(); renderTop3(); renderSnap(); drawChart(); renderHeat(); renderFed(); renderCal();
 }
 document.addEventListener("click", (e) => {
   const k = e.target.closest("[data-k]"); if (k) { selKey = k.dataset.k; drawChart(); document.querySelectorAll("tr.clk").forEach((x) => x.classList.toggle("sel", x.dataset.key === selKey)); return; }
@@ -248,7 +303,13 @@ let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTime
 
 async function main() {
   $("today").textContent = new Intl.DateTimeFormat("en-US", { timeZone: CT, weekday: "long", month: "long", day: "numeric" }).format(new Date());
-  setupSupport();
+  setupLinks();
+  const pause = $("ticker-pause");
+  if (pause) pause.addEventListener("click", () => {
+    const on = $("ticker").classList.toggle("paused");
+    pause.setAttribute("aria-pressed", on ? "true" : "false");
+    pause.textContent = on ? "Play" : "Pause";
+  });
   [LIVE, SITE, CH] = await Promise.all([newest("live.json"), newest("site.json"), newest("charts.json")]);
   renderAll(); renderBrief(); renderMovers(); renderLevels(); renderReels();
   $("footer-disclaimer").textContent = SITE?.disclaimer || "Not financial advice. This is market information, not a recommendation to buy or sell anything.";

@@ -1,0 +1,35 @@
+name: Refresh headlines and brief
+on:
+  schedule:
+    # Six times a day, offset from the half-hour market refresh. Times are UTC.
+    - cron: "20 0,4,8,12,16,20 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refresh-editorial
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the brief builder rejects unsourced numbers
+        run: python3 scripts/test_editorial.py
+      - name: Headlines from public RSS, templated brief, reels list
+        run: python3 scripts/fetch_editorial.py
+      - name: Commit if changed
+        run: |
+          git config user.name "why-it-trades-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/site.json data/posts.json
+          if git diff --cached --quiet; then
+            echo "No editorial changes"
+            exit 0
+          fi
+          git commit -m "Refresh headlines and brief"
+          git pull --rebase origin main
+          git push

@@ -1,313 +1,476 @@
 {
- "generated_at": "2026-12-14T14:05:58-06:00",
- "generated_at_ct": "Dec 14, 2026, 2:05 PM CT",
+ "generated_at": "2026-12-15T21:49:25-06:00",
+ "generated_at_ct": "Dec 15, 2026, 9:49 PM CT",
  "export": {
-  "generated_at": "2026-12-14T06:32:31-06:00",
-  "generated_at_ct": "Dec 14, 2026, 6:32 AM CT",
-  "source": "trading-bot daily export (refreshes ~6:30 AM and ~4:30 PM CT)"
+  "generated_at": "2026-12-15T21:49:25-06:00",
+  "generated_at_ct": "Dec 15, 2026, 9:49 PM CT",
+  "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
  "brief": {
-  "item": "20261214-0710-digest",
-  "headline": "Oil is bouncing off four-month lows and Fed hike odds just hit 80% \ud83d\udcca Everything that moved markets in the last 24 hours:",
+  "item": "auto-brief",
+  "kind": "template",
+  "headline": "VIX +3.21% to 25.4. Kalshi Hike 25bps 78.5%.",
   "stories": [
    {
-    "icon": "\ud83d\udee2\ufe0f",
-    "text": "WTI crude +0.8% to $77.84 at 10:19 AM CT after Friday's 5.8% drop to $77.20; Brent $85.27",
-    "sources": "Yahoo Finance, CNBC"
-   },
-   {
-    "icon": "\u26a0\ufe0f",
-    "text": "Iran claims five tankers hit mines in the Strait of Hormuz; U.S. Central Command disputes it. At least 66 vessels have been hit since October, per the IMO",
-    "sources": "CNBC"
-   },
-   {
-    "icon": "\ud83c\uddec\ud83c\udde7",
-    "text": "Bank of England set to raise rates again (Reuters). Bank Rate is 4%; next decision Thu Dec 17",
-    "sources": "Bank of England"
-   },
-   {
-    "icon": "\ud83e\udd47",
-    "text": "Gold futures -1.3% to $3,696.30 at 10:19 AM CT as rising oil stokes rate hike fears",
-    "sources": "Yahoo Finance, Reuters"
-   },
-   {
-    "icon": "\ud83c\udfdb\ufe0f",
-    "text": "Kalshi, Jan 2027 Fed decision (10:19 AM CT): hike 25bp 80%, up from 59% on Nov 14; hold 19%",
-    "sources": "Kalshi"
-   },
-   {
-    "icon": "\ud83d\udcc8",
-    "text": "Stocks vs Friday at 10:19 AM CT: S&P 500 +0.5% to 7,098.89, Nasdaq Composite +0.8%",
+    "icon": "▲",
+    "text": "VIX +3.21% to 25.4 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
-    "icon": "\ud83d\udfe9",
-    "text": "Klay Group says Nvidia should cut its 75% 2027 growth target to 55-60% to help chip stocks find a floor; NVDA closed Friday at $127.53",
-    "sources": "CNBC, Yahoo Finance"
+    "icon": "▼",
+    "text": "Bitcoin -2.1% to $44,738.52 versus the prior close",
+    "sources": "Yahoo Finance"
    },
    {
-    "icon": "\u20bf",
-    "text": "Bitcoin -1.0% in 24h to $47,177, Ether -0.3% to $1,464 at 10:19 AM CT",
-    "sources": "Coinbase"
+    "icon": "▼",
+    "text": "Dow -1.62% to 47,713.51 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▼",
+    "text": "Russell 2000 -1.34% to 2,585.55 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "%",
+    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 78.5%; Fed maintains rate 20.5%",
+    "sources": "Kalshi public trade API"
+   },
+   {
+    "icon": "%",
+    "text": "Polymarket, Fed Decision in January?: 25 bps increase 77.5%",
+    "sources": "Polymarket Gamma API"
+   },
+   {
+    "icon": "“",
+    "text": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+    "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+    "sources": "CNBC"
+   },
+   {
+    "icon": "“",
+    "text": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
+    "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "“",
+    "text": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+    "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says-5088807",
+    "sources": "Reuters via Investing.com"
    }
   ],
-  "could_move": "What it could move (possibilities, not calls): if oil keeps climbing, $XLE could get support while $JETS could feel pressure. A hot inflation print could lift Fed hike odds and pressure $QQQ, $COIN and $MSTR.",
-  "watch": "Watch: PPI tomorrow (Tue Dec 15) at 7:30 AM CT, core forecast 0.2% vs 0.3% prior (ForexFactory), then the Bank of England decision Thu Dec 17.",
-  "posted_at": "2026-12-14T10:47:35.503140-06:00",
-  "posted_at_ct": "Dec 14, 2026, 10:47 AM CT",
-  "url": "https://www.instagram.com/reel/Dg753QyhL0g/"
+  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is -0.87% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together. 10-yr yield is -0.41% versus the prior close (Yahoo Finance). Possibility, not a call.",
+  "watch": "Next on the US calendar: Core Retail Sales m/m (High impact, Forex Factory). Forecast -0.1%. Prior 0.6%.",
+  "posted_at": "2026-12-15T21:49:25-06:00",
+  "posted_at_ct": "Dec 15, 2026, 9:49 PM CT",
+  "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
+  "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
   {
-   "ticker": "IREN",
-   "text": "IREN -12.2% (last 12.06)",
-   "source": "Yahoo Finance (intel datacenter watch)",
-   "as_of": "2026-12-14T06:22:41-06:00",
+   "ticker": "NVDA",
+   "text": "NVDA -3.56% (last 119.22)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-15T15:00:00-06:00",
    "direction": "down"
   },
   {
-   "ticker": "APLD",
-   "text": "APLD -8.4% (last 10.665)",
-   "source": "Yahoo Finance (intel datacenter watch)",
-   "as_of": "2026-12-14T06:22:41-06:00",
+   "ticker": "TSM",
+   "text": "TSM -1.79% (last 317.41)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-15T15:00:03-06:00",
    "direction": "down"
   },
   {
-   "ticker": "NBIS",
-   "text": "NBIS -6.6% (last 84.29)",
-   "source": "Yahoo Finance (intel datacenter watch)",
-   "as_of": "2026-12-14T06:22:38-06:00",
+   "ticker": "XLE",
+   "text": "XLE -2.26% (last 56.96)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-15T15:00:00-06:00",
    "direction": "down"
   },
   {
-   "ticker": "CRWV",
-   "text": "CRWV -7.2% (last 40.75)",
-   "source": "Yahoo Finance (intel datacenter watch)",
-   "as_of": "2026-12-14T06:22:38-06:00",
+   "ticker": "XLB",
+   "text": "XLB -2.24% (last 48)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-15T15:00:00-06:00",
+   "direction": "down"
+  },
+  {
+   "ticker": "XLI",
+   "text": "XLI -1.83% (last 159.19)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-15T15:00:00-06:00",
+   "direction": "down"
+  },
+  {
+   "ticker": "XLF",
+   "text": "XLF -1.58% (last 52.81)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-15T15:00:00-06:00",
+   "direction": "down"
+  },
+  {
+   "ticker": "XLY",
+   "text": "XLY -1.53% (last 113.66)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-15T15:00:00-06:00",
+   "direction": "down"
+  },
+  {
+   "ticker": "XLV",
+   "text": "XLV -1.41% (last 175.89)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-15T15:00:00-06:00",
    "direction": "down"
   }
  ],
  "news": [
   {
-   "title": "Is Constellation Energy Riskier Than It Looks?",
-   "tickers": [
-    "CEG"
-   ],
-   "source": "Yahoo Finance",
-   "url": "https://www.trefis.com/stock/ceg/articles/634474/is-constellation-energy-riskier-than-it-looks/2026-12-14?.tsrc=rss",
-   "time": "2026-12-14T05:30:48-06:00",
-   "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
-   "direction": "unclear"
+   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+   "source": "CNBC",
+   "time": "2026-12-15T21:40:23-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
   },
   {
-   "title": "SpaceX\u2019s Edge Is How Fast It Can \u201cBring Power Online.\u201d Jefferies Sees 21% of AI Capacity Outside China in 2027",
-   "tickers": [
-    "IREN"
-   ],
+   "title": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
+   "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
    "source": "Yahoo Finance",
-   "url": "https://www.tikr.com/blog/spacexs-edge-is-how-fast-it-can-bring-power-online-jefferies-sees-21-of-ai-capacity-outside-china-in-2027?ref=yahoofinance&tlnk=yf-261214-vmp3mgp7&.tsrc=rss",
-   "time": "2026-12-14T05:05:23-06:00",
-   "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
-   "direction": "unclear"
+   "time": "2026-12-15T21:37:16-06:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "mixed",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": -0.87,
+     "price": 23106.428,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T16:15:59-06:00"
+    }
+   ]
   },
   {
-   "title": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
+   "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+   "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says-5088807",
+   "source": "Reuters via Investing.com",
+   "time": "2026-12-15T21:36:18-06:00",
    "tickers": [
-    "IREN",
-    "NBIS",
-    "CRWV"
+    "TSM"
    ],
-   "source": "Yahoo Finance",
-   "url": "https://www.tikr.com/blog/coreweave-iren-and-nebius-slump-after-nvidia-flags-neocloud-funding-delays-time-to-buy?ref=yahoofinance&tlnk=yf-261213-chm4fj3p&.tsrc=rss",
-   "time": "2026-12-13T22:15:14-06:00",
-   "why": "Down-leaning wording matched: construction delay, delays, slump. Collector tag: delay / guidance language.",
-   "direction": "down"
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": -0.87,
+     "price": 23106.428,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T16:15:59-06:00"
+    }
+   ]
   },
   {
-   "title": "AI\u2019s Leverage Sits \u201cOutside of the Banking System This Time,\u201d per Danny Moses. That Spares JPMorgan, Not CoreWeave",
-   "tickers": [
-    "CRWV"
-   ],
-   "source": "Yahoo Finance",
-   "url": "https://www.tikr.com/blog/ais-leverage-sits-outside-of-the-banking-system-this-time-per-danny-moses-that-spares-jpmorgan-not-coreweave?ref=yahoofinance&tlnk=yf-261213-jv4gc37f&.tsrc=rss",
-   "time": "2026-12-13T08:50:51-06:00",
-   "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
-   "direction": "unclear"
+   "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
+   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
+   "source": "Investing.com",
+   "time": "2026-12-15T21:33:12-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": -0.41,
+     "price": 4.839,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T13:59:54-06:00"
+    },
+    {
+     "name": "Gold",
+     "symbol": "GC=F",
+     "change_pct": -0.88,
+     "price": 3705.3,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T21:38:22-06:00"
+    }
+   ]
   },
   {
-   "title": "Digital Realty Trust Sees Double-Digit FFO Growth Beyond 2027 as Data Center Demand Surges",
-   "tickers": [
-    "DLR",
-    "EQIX"
-   ],
-   "source": "Yahoo Finance",
-   "url": "https://www.marketbeat.com/instant-alerts/event-digital-realty-trust-sees-double-digit-ffo-growth-beyond-2027-as-data-center-demand-surges-2026-12-13/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "time": "2026-12-13T07:12:11-06:00",
-   "why": "Up-leaning wording matched: surges. Collector tag: data-center mention.",
-   "direction": "up"
+   "title": "S&P 500 Is 48 Points From a Red Year 2 Months After Record High",
+   "url": "https://beincrypto.com/sp-500-first-red-year-2022/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "source": "beincrypto.com",
+   "time": "2026-12-15T21:30:00-06:00",
+   "tickers": [],
+   "direction": "up",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
   },
   {
-   "title": "OpenAI partner aims to buck data centre slump with first UK site",
-   "tickers": [
-    "EQIX"
-   ],
-   "source": "Yahoo Finance",
-   "url": "https://uk.finance.yahoo.com/news/openai-partner-aims-buck-data-063000589.html?.tsrc=rss",
-   "time": "2026-12-13T00:30:00-06:00",
-   "why": "Down-leaning wording matched: slump. Collector tag: data-center mention.",
-   "direction": "down"
+   "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+   "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+   "source": "CNBC",
+   "time": "2026-12-15T21:25:47-06:00",
+   "tickers": [],
+   "direction": "mixed",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
   },
   {
-   "title": "Equinix Targets AI Networking Growth With Fabric One Launch",
+   "title": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+   "source": "Reuters via Investing.com",
+   "time": "2026-12-15T21:18:34-06:00",
    "tickers": [
-    "EQIX"
+    "NVDA"
    ],
-   "source": "Yahoo Finance",
-   "url": "https://www.marketbeat.com/instant-alerts/event-equinix-targets-ai-networking-growth-with-fabric-one-launch-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "time": "2026-12-12T20:12:09-06:00",
-   "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
-   "direction": "unclear"
+   "direction": "down",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": -0.87,
+     "price": 23106.428,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T16:15:59-06:00"
+    }
+   ]
   },
   {
-   "title": "\u201cNo More Jensen Put\u201d for AI. Put Differently: Neoclouds Just Lost Their Safety Net",
-   "tickers": [
-    "NBIS"
-   ],
-   "source": "Yahoo Finance",
-   "url": "https://www.tikr.com/blog/no-more-jensen-put-for-ai-put-differently-neoclouds-just-lost-their-safety-net?ref=yahoofinance&tlnk=yf-261212-7qxq6733&.tsrc=rss",
-   "time": "2026-12-12T14:36:19-06:00",
-   "why": "Down-leaning wording matched: delays. Collector tag: data-center delay language.",
-   "direction": "down"
+   "title": "‘I Still See Problems With the Index Itself,’ Bank of America’s Savita Subramanian Just Warned. Here’s What Wall Street’s Lowest Target Means for a 66-Year-Old’s $900,000 Index Fund",
+   "url": "https://247wallst.com/investing/2026/12/15/i-still-see-problems-with-the-index-itself-bank-of-americas-savita-subramanian-just-warned-heres-what-wall-streets-lowest-target-means-for-a-66-year-olds-900000-index-fund/?.tsrc=rss",
+   "source": "247wallst.com",
+   "time": "2026-12-15T21:13:00-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": -0.41,
+     "price": 4.839,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T13:59:54-06:00"
+    }
+   ]
   },
   {
-   "title": "3 Defensive Growth Stocks for Investors Looking Past AI Hype",
+   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "source": "CNBC",
+   "time": "2026-12-15T20:54:29-06:00",
    "tickers": [
-    "GEV"
+    "NVDA"
    ],
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-defensive-growth-stocks-investors-200936961.html?.tsrc=rss",
-   "time": "2026-12-12T14:09:36-06:00",
-   "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
-   "direction": "unclear"
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": -0.87,
+     "price": 23106.428,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T16:15:59-06:00"
+    }
+   ]
   },
   {
-   "title": "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027.",
-   "tickers": [
-    "DLR",
-    "EQIX"
-   ],
-   "source": "Yahoo Finance",
-   "url": "https://www.fool.com/investing/2026/12/12/forget-1-tech-yields-4-stocks-quietly-collecting-ai-rent-from-data-centers-in-2027/?.tsrc=rss",
-   "time": "2026-12-12T12:24:02-06:00",
-   "why": "No clear directional wording was matched, so direction is unclear. Collector tag: data-center mention.",
-   "direction": "unclear"
+   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+   "source": "CNBC",
+   "time": "2026-12-15T19:30:39-06:00",
+   "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "Federal Reserve",
+   "time": "2026-12-09T13:00:00-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": -0.41,
+     "price": 4.839,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T13:59:54-06:00"
+    },
+    {
+     "name": "Gold",
+     "symbol": "GC=F",
+     "change_pct": -0.88,
+     "price": 3705.3,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T21:38:22-06:00"
+    }
+   ]
+  },
+  {
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "source": "Federal Reserve",
+   "time": "2026-12-09T13:00:00-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": -0.41,
+     "price": 4.839,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T13:59:54-06:00"
+    },
+    {
+     "name": "Gold",
+     "symbol": "GC=F",
+     "change_pct": -0.88,
+     "price": 3705.3,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-15T21:38:22-06:00"
+    }
+   ]
   }
  ],
+ "news_fetched_at": "2026-12-15T21:49:25-06:00",
+ "news_fetched_at_ct": "Dec 15, 2026, 9:49 PM CT",
+ "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 46666.0,
-   "resistance": 48150.4,
-   "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
-   "source": "OKX (intel crypto_pos snapshot)",
-   "as_of": "2026-12-14T05:52:47-06:00",
-   "last": 46900.4
+   "support": 43628.88,
+   "resistance": 46130.48,
+   "last": 44745.1,
+   "source": "Coinbase Exchange",
+   "as_of": "2026-12-15T21:48:29-06:00",
+   "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1446.48,
-   "resistance": 1489.94,
-   "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
-   "source": "OKX (intel crypto_pos snapshot)",
-   "as_of": "2026-12-14T05:52:47-06:00",
-   "last": 1453.99
+   "support": 1350.19,
+   "resistance": 1421.82,
+   "last": 1399.84,
+   "source": "Coinbase Exchange",
+   "as_of": "2026-12-15T21:48:30-06:00",
+   "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 56.79,
-   "resistance": 58.27,
-   "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
-   "source": "OKX (intel crypto_pos snapshot)",
-   "as_of": "2026-12-14T05:52:47-06:00",
-   "last": 57.25
+   "support": 54.62,
+   "resistance": 56.64,
+   "last": 55.82,
+   "source": "Coinbase Exchange",
+   "as_of": "2026-12-15T21:48:30-06:00",
+   "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7722,
-   "resistance": 0.7932,
-   "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
-   "source": "OKX (intel crypto_pos snapshot)",
-   "as_of": "2026-12-14T05:52:47-06:00",
-   "last": 0.7758
+   "support": 0.7313,
+   "resistance": 0.7612,
+   "last": 0.7439,
+   "source": "Coinbase Exchange",
+   "as_of": "2026-12-15T21:48:30-06:00",
+   "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04714,
-   "resistance": 0.04848,
-   "note": "OKX 24-hour low / 24-hour high from the latest intel crypto_pos snapshot. These are the last 24 hours' range extremes, not tested support or resistance.",
-   "source": "OKX (intel crypto_pos snapshot)",
-   "as_of": "2026-12-14T05:52:47-06:00",
-   "last": 0.04732
+   "support": 0.04391,
+   "resistance": 0.04594,
+   "last": 0.04479,
+   "source": "Coinbase Exchange",
+   "as_of": "2026-12-15T21:48:30-06:00",
+   "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
- "levels_caption": "Recent 24-hour range extremes as labelled by the source (OKX), not backtested support or resistance.",
+ "levels_caption": "Range extremes from Coinbase Exchange stats (session high and low), not tested support or resistance.",
+ "reels_source": "data/posts.json (Instagram public profile did not respond)",
  "posts": [
   {
-   "title": "Oil is bouncing off four-month lows and Fed hike odds just hit 80% \ud83d\udcca Everything that moved markets in the last 24 hours:",
+   "title": "Oil is bouncing off four-month lows and Fed hike odds just hit 80% 📊 Everything that moved markets in the last 24 hours:",
    "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
    "date": "Dec 14, 2026",
    "ts": "2026-12-14T10:47:35.503140-06:00",
    "type": "reel",
-   "caption": "Oil is bouncing off four-month lows and Fed hike odds just hit 80% \ud83d\udcca Everything that moved markets in the last 24 hours:"
+   "caption": "Oil is bouncing off four-month lows and Fed hike odds just hit 80% 📊 Everything that moved markets in the last 24 hours:"
   },
   {
-   "title": "The week ahead in markets, in one swipe \ud83d\udcc5",
+   "title": "The week ahead in markets, in one swipe 📅",
    "url": "https://www.instagram.com/p/Dg5DKi2kYji/",
    "date": "Dec 13, 2026",
    "ts": "2026-12-13T14:06:32.007403+00:00",
    "type": "carousel",
-   "caption": "The week ahead in markets, in one swipe \ud83d\udcc5"
+   "caption": "The week ahead in markets, in one swipe 📅"
   },
   {
-   "title": "The S&P 500 just had its worst day in nearly three weeks, and oil is sliding on Iran de-escalation hopes \ud83d\udcca Everything that moved markets in the last 24 hours:",
+   "title": "The S&P 500 just had its worst day in nearly three weeks, and oil is sliding on Iran de-escalation hopes 📊 Everything that moved markets in the last 24 hours:",
    "url": "https://www.instagram.com/reel/Dg0PKyqRvQY/",
    "date": "Dec 11, 2026",
    "ts": "2026-12-11T11:17:38.579394-06:00",
    "type": "reel",
-   "caption": "The S&P 500 just had its worst day in nearly three weeks, and oil is sliding on Iran de-escalation hopes \ud83d\udcca Everything that moved markets in the last 24 hours:"
+   "caption": "The S&P 500 just had its worst day in nearly three weeks, and oil is sliding on Iran de-escalation hopes 📊 Everything that moved markets in the last 24 hours:"
   },
   {
-   "title": "Core inflation came in cooler than expected, one day after the Fed hiked and penciled in two more \ud83d\udcca Everything that moved markets in the last 24 hours:",
+   "title": "Core inflation came in cooler than expected, one day after the Fed hiked and penciled in two more 📊 Everything that moved markets in the last 24 hours:",
    "url": "https://www.instagram.com/reel/DgxiZHwsS_I/",
    "date": "Dec 10, 2026",
    "ts": "2026-12-10T10:05:54.558719-06:00",
    "type": "reel",
-   "caption": "Core inflation came in cooler than expected, one day after the Fed hiked and penciled in two more \ud83d\udcca Everything that moved markets in the last 24 hours:"
+   "caption": "Core inflation came in cooler than expected, one day after the Fed hiked and penciled in two more 📊 Everything that moved markets in the last 24 hours:"
   },
   {
-   "title": "Bitcoin just crashed to $41,679 \ud83d\udcc9 Crypto trades all weekend, stocks don't. Here's what it could hit in your trades Monday:",
+   "title": "Bitcoin just crashed to $41,679 📉 Crypto trades all weekend, stocks don't. Here's what it could hit in your trades Monday:",
    "url": "https://www.instagram.com/reel/DgjKlA8hCFx/",
    "date": "Dec 4, 2026",
    "ts": "2026-12-04T20:07:08.827247-06:00",
    "type": "reel",
-   "caption": "Bitcoin just crashed to $41,679 \ud83d\udcc9 Crypto trades all weekend, stocks don't. Here's what it could hit in your trades Monday:"
+   "caption": "Bitcoin just crashed to $41,679 📉 Crypto trades all weekend, stocks don't. Here's what it could hit in your trades Monday:"
   },
   {
-   "title": "The Nasdaq fell 2.4% as the AI trade cracked, and the Fed meets in five days \ud83d\udcc9 Everything that moved markets in the last 24 hours:",
+   "title": "The Nasdaq fell 2.4% as the AI trade cracked, and the Fed meets in five days 📉 Everything that moved markets in the last 24 hours:",
    "url": "https://www.instagram.com/reel/Dgiuq9mBxgu/",
    "date": "Dec 4, 2026",
    "ts": "2026-12-04T16:03:25.387471-06:00",
    "type": "reel",
-   "caption": "The Nasdaq fell 2.4% as the AI trade cracked, and the Fed meets in five days \ud83d\udcc9 Everything that moved markets in the last 24 hours:"
+   "caption": "The Nasdaq fell 2.4% as the AI trade cracked, and the Fed meets in five days 📉 Everything that moved markets in the last 24 hours:"
   },
   {
-   "title": "Nvidia is down 8% on a report it will miss its SEC filing deadline \ud83d\udcc9 Here's what it could hit in your trades:",
+   "title": "Nvidia is down 8% on a report it will miss its SEC filing deadline 📉 Here's what it could hit in your trades:",
    "url": "https://www.instagram.com/reel/DgiSWIuyLpI/",
    "date": "Dec 4, 2026",
    "ts": "2026-12-04T11:57:08.751220-06:00",
    "type": "reel",
-   "caption": "Nvidia is down 8% on a report it will miss its SEC filing deadline \ud83d\udcc9 Here's what it could hit in your trades:"
+   "caption": "Nvidia is down 8% on a report it will miss its SEC filing deadline 📉 Here's what it could hit in your trades:"
   },
   {
    "title": "20261204-0711-digest",
@@ -365,5 +528,8 @@
    "ts": "2026-11-29T07:10:56.171431-06:00",
    "type": "reel"
   }
+ ],
+ "errors": [
+  "instagram: HTTPError"
  ]
 }
