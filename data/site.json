@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T23:28:44-06:00",
- "generated_at_ct": "Dec 18, 2026, 11:28 PM CT",
+ "generated_at": "2026-12-19T08:20:48-06:00",
+ "generated_at_ct": "Dec 19, 2026, 8:20 AM CT",
  "export": {
-  "generated_at": "2026-12-18T23:28:44-06:00",
-  "generated_at_ct": "Dec 18, 2026, 11:28 PM CT",
+  "generated_at": "2026-12-19T08:20:48-06:00",
+  "generated_at_ct": "Dec 19, 2026, 8:20 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -19,12 +19,12 @@
    },
    {
     "icon": "▲",
-    "text": "Ether +8.39% to $1,555.71 versus the prior close",
+    "text": "Ether +3.35% to $1,565.47 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▲",
-    "text": "Bitcoin +4.82% to $46,930.54 versus the prior close",
+    "text": "Bitcoin +2.77% to $46,970.41 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -44,27 +44,27 @@
    },
    {
     "icon": "“",
-    "text": "3 Monster Stocks to Hold for the Next 20 Years",
-    "url": "https://www.fool.com/investing/2026/12/18/3-monster-stocks-to-hold-for-the-next-20-years/?.tsrc=rss",
+    "text": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
+    "url": "https://www.fool.com/investing/2026/12/19/what-usd6500-investment-anthropic-stock-worth-over-18-months-wall-street/?.tsrc=rss",
     "sources": "fool.com"
    },
    {
     "icon": "“",
-    "text": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-    "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+    "text": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+    "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
     "sources": "CNBC"
    },
    {
     "icon": "“",
-    "text": "A 63-Year-Old Retiree Put $90,000 Into Newmont, Agnico Eagle and Royal Gold for Income. Three Years Later Her Gold Stocks Pay $2,259 a Year and Have More Than Doubled",
-    "url": "https://247wallst.com/personal-finance/2026/12/18/a-63-year-old-retiree-put-90000-into-newmont-agnico-eagle-and-royal-gold-for-income-three-years-later-her-gold-stocks-pay-2259-a-year-and-have-more-than-doubled/?.tsrc=rss",
-    "sources": "247wallst.com"
+    "text": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners’ GPUs. That’s a Squeeze on CoreWeave and Nebius",
+    "url": "https://www.tikr.com/blog/nvidia-reportedly-wants-the-first-5-an-hour-from-cloud-partners-gpus-thats-a-squeeze-on-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261219-54gf7p2w&.tsrc=rss",
+    "sources": "tikr.com"
    }
   ],
-  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +1.92% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together. 10-yr yield is +0.16% versus the prior close (Yahoo Finance). Possibility, not a call.",
+  "could_move": "The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is +0.16% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +1.92% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 81.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2026-12-18T23:28:44-06:00",
-  "posted_at_ct": "Dec 18, 2026, 11:28 PM CT",
+  "posted_at": "2026-12-19T08:20:48-06:00",
+  "posted_at_ct": "Dec 19, 2026, 8:20 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
@@ -74,6 +74,13 @@
    "text": "NVDA +2.5% (last 141.22)",
    "source": "Yahoo Finance",
    "as_of": "2026-12-18T15:00:01-06:00",
+   "direction": "up"
+  },
+  {
+   "ticker": "CRWV",
+   "text": "CRWV +7.56% (last 55.51)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-18T15:00:00-06:00",
    "direction": "up"
   },
   {
@@ -117,54 +124,47 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-18T15:00:00-06:00",
    "direction": "up"
-  },
-  {
-   "ticker": "XLP",
-   "text": "XLP +1.27% (last 89.14)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-18T15:00:00-06:00",
-   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "3 Monster Stocks to Hold for the Next 20 Years",
-   "url": "https://www.fool.com/investing/2026/12/18/3-monster-stocks-to-hold-for-the-next-20-years/?.tsrc=rss",
+   "title": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
+   "url": "https://www.fool.com/investing/2026/12/19/what-usd6500-investment-anthropic-stock-worth-over-18-months-wall-street/?.tsrc=rss",
    "source": "fool.com",
-   "time": "2026-12-18T22:50:01-06:00",
+   "time": "2026-12-19T07:50:01-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+   "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
    "source": "CNBC",
-   "time": "2026-12-18T22:28:46-06:00",
+   "time": "2026-12-19T07:37:15-06:00",
    "tickers": [],
    "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
+   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 0.16,
+     "price": 4.979,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-18T13:59:54-06:00"
+    }
+   ]
   },
   {
-   "title": "A 63-Year-Old Retiree Put $90,000 Into Newmont, Agnico Eagle and Royal Gold for Income. Three Years Later Her Gold Stocks Pay $2,259 a Year and Have More Than Doubled",
-   "url": "https://247wallst.com/personal-finance/2026/12/18/a-63-year-old-retiree-put-90000-into-newmont-agnico-eagle-and-royal-gold-for-income-three-years-later-her-gold-stocks-pay-2259-a-year-and-have-more-than-doubled/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2026-12-18T22:21:00-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
-   "url": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla?.tsrc=rss",
-   "source": "thestreet.com",
-   "time": "2026-12-18T22:17:00-06:00",
+   "title": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners’ GPUs. That’s a Squeeze on CoreWeave and Nebius",
+   "url": "https://www.tikr.com/blog/nvidia-reportedly-wants-the-first-5-an-hour-from-cloud-partners-gpus-thats-a-squeeze-on-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261219-54gf7p2w&.tsrc=rss",
+   "source": "tikr.com",
+   "time": "2026-12-19T07:36:25-06:00",
    "tickers": [
     "NVDA",
-    "TSLA"
+    "CRWV"
    ],
    "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
@@ -181,44 +181,94 @@
    ]
   },
   {
-   "title": "Stocks close higher for third day but Micron weighs on chip rally",
-   "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-18T18:30:21-06:00",
-   "tickers": [],
-   "direction": "up",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": 1.92,
-     "price": 24888.18,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-18T16:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification",
-   "url": "https://www.investing.com/news/stock-market-news/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification-5095897",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-18T18:00:22-06:00",
-   "tickers": [],
-   "direction": "down",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "SEC scraps decades-old stock trading rule in major market overhaul",
-   "url": "https://www.investing.com/news/stock-market-news/sec-scraps-decadesold-stock-trading-rule-in-major-market-overhaul-5095940",
-   "source": "Investing.com",
-   "time": "2026-12-18T17:58:22-06:00",
+   "title": "3 Dividend Stocks to Buy in 2027 and Hold Until 2032 (or Later)",
+   "url": "https://www.fool.com/investing/2026/12/19/3-dividend-stocks-to-buy-in-2027-and-hold-until-2032-or-later/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-19T07:20:02-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
+  },
+  {
+   "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
+   "url": "https://www.fool.com/investing/2026/12/19/should-buy-bitcoin-while-under-usd50-000-answer-might-shock-you/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-19T07:20:02-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
+   "related": [
+    {
+     "name": "Bitcoin",
+     "symbol": "BTC-USD",
+     "change_pct": 2.77,
+     "price": 46970.41,
+     "kind": "crypto",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-19T04:15:36-06:00"
+    },
+    {
+     "name": "Ether",
+     "symbol": "ETH-USD",
+     "change_pct": 3.35,
+     "price": 1565.47,
+     "kind": "crypto",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-19T04:15:36-06:00"
+    }
+   ]
+  },
+  {
+   "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
+   "url": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
+   "source": "Investing.com",
+   "time": "2026-12-19T01:49:18-06:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "source": "CNBC",
+   "time": "2026-12-18T22:28:46-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+   "url": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
+   "source": "CNBC",
+   "time": "2026-12-18T18:10:18-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 0.16,
+     "price": 4.979,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-18T13:59:54-06:00"
+    },
+    {
+     "name": "Gold",
+     "symbol": "GC=F",
+     "change_pct": -1.52,
+     "price": 3677.9,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-18T15:59:56-06:00"
+    }
+   ]
   },
   {
    "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
@@ -237,16 +287,6 @@
    "time": "2026-12-18T16:43:03-06:00",
    "tickers": [],
    "direction": "down",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-   "source": "CNBC",
-   "time": "2026-12-18T16:13:40-06:00",
-   "tickers": [],
-   "direction": "up",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
@@ -271,8 +311,8 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -1.59,
-     "price": 3675.1,
+     "change_pct": -1.52,
+     "price": 3677.9,
      "kind": "commodity",
      "source": "Yahoo Finance",
      "as_of": "2026-12-18T15:59:56-06:00"
@@ -300,8 +340,8 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -1.59,
-     "price": 3675.1,
+     "change_pct": -1.52,
+     "price": 3677.9,
      "kind": "commodity",
      "source": "Yahoo Finance",
      "as_of": "2026-12-18T15:59:56-06:00"
@@ -309,53 +349,53 @@
    ]
   }
  ],
- "news_fetched_at": "2026-12-18T23:28:44-06:00",
- "news_fetched_at_ct": "Dec 18, 2026, 11:28 PM CT",
+ "news_fetched_at": "2026-12-19T08:20:48-06:00",
+ "news_fetched_at_ct": "Dec 19, 2026, 8:20 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
    "support": 43773.67,
-   "resistance": 47240.18,
-   "last": 46923.49,
+   "resistance": 47437.54,
+   "last": 46975.87,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-18T22:28:17-06:00",
+   "as_of": "2026-12-19T04:15:48-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
    "support": 1417.64,
-   "resistance": 1572.87,
-   "last": 1555.71,
+   "resistance": 1588.6,
+   "last": 1565.05,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-18T22:28:17-06:00",
+   "as_of": "2026-12-19T04:15:48-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
    "support": 54.61,
-   "resistance": 59.93,
-   "last": 59.75,
+   "resistance": 60.61,
+   "last": 60.05,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-18T22:28:17-06:00",
+   "as_of": "2026-12-19T04:15:48-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
    "support": 0.7474,
-   "resistance": 0.7951,
-   "last": 0.7916,
+   "resistance": 0.8022,
+   "last": 0.7968,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-18T22:28:17-06:00",
+   "as_of": "2026-12-19T04:15:48-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
    "support": 0.04525,
-   "resistance": 0.04993,
-   "last": 0.04947,
+   "resistance": 0.05037,
+   "last": 0.05004,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-18T22:28:17-06:00",
+   "as_of": "2026-12-19T04:15:48-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
