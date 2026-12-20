@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T23:18:39-06:00",
- "generated_at_ct": "Dec 19, 2026, 11:18 PM CT",
+ "generated_at": "2026-12-20T08:39:30-06:00",
+ "generated_at_ct": "Dec 20, 2026, 8:39 AM CT",
  "export": {
-  "generated_at": "2026-12-19T23:18:39-06:00",
-  "generated_at_ct": "Dec 19, 2026, 11:18 PM CT",
+  "generated_at": "2026-12-20T08:39:30-06:00",
+  "generated_at_ct": "Dec 20, 2026, 8:39 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -19,17 +19,17 @@
    },
    {
     "icon": "▲",
-    "text": "Ether +3.22% to $1,563.58 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▲",
-    "text": "Bitcoin +2.74% to $46,956.11 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▲",
     "text": "Nasdaq +1.92% to 24,888.18 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▼",
+    "text": "Ether -1.56% to $1,538.92 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▼",
+    "text": "Gold -1.52% to $3,677.9 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -39,41 +39,48 @@
    },
    {
     "icon": "%",
-    "text": "Polymarket, Fed Decision in January?: 25 bps increase 82.5%",
+    "text": "Polymarket, Fed Decision in January?: 25 bps increase 84.5%",
     "sources": "Polymarket Gamma API"
    },
    {
     "icon": "“",
-    "text": "Her Late Husband Paid $23,305 for Five Gold Bars in 2005. The 74-Year-Old Widow Found Them in His Safe Deposit Box Worth $184,527, and the Gain From His Lifetime Will Never Be Taxed",
-    "url": "https://247wallst.com/personal-finance/2026/12/19/her-late-husband-paid-23305-for-five-gold-bars-in-2005-the-74-year-old-widow-found-them-in-his-safe-deposit-box-worth-184527-and-the-gain-from-his-lifetime-will-never-be-taxed/?.tsrc=rss",
+    "text": "Is Wall Street too bullish for 2027?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-too-bullish-2027-143142299.html?.tsrc=rss",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "“",
+    "text": "Jake Paul thought Bitcoin was the safest asset, then he sold it all",
+    "url": "https://www.thestreet.com/crypto/markets/jake-paul-thought-bitcoin-was-the-safest-asset-then-he-sold-it-all?.tsrc=rss",
+    "sources": "thestreet.com"
+   },
+   {
+    "icon": "“",
+    "text": "CoreWeave Stock Is Up 40% in 4 Days. Short Sellers Are Still Circling",
+    "url": "https://247wallst.com/investing/2026/12/20/coreweave-stock-is-up-40-in-4-days-short-sellers-are-still-circling/?.tsrc=rss",
     "sources": "247wallst.com"
-   },
-   {
-    "icon": "“",
-    "text": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
-    "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-investors-record-worst-30-day-returns-since-2011/cNdBnBHRadB?.tsrc=rss",
-    "sources": "stocktwits.com"
-   },
-   {
-    "icon": "“",
-    "text": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
-    "url": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
-    "sources": "Investing.com"
    }
   ],
-  "could_move": "The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is +2.74% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +1.92% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 84.5%. A data surprise could change that price. Possibility, not a call.",
-  "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2026-12-19T23:18:39-06:00",
-  "posted_at_ct": "Dec 19, 2026, 11:18 PM CT",
+  "could_move": "The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is -1.29% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way. WTI crude is -1.01% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 84.5%. A data surprise could change that price. Possibility, not a call.",
+  "watch": "Next on the US calendar: CB Consumer Confidence (Medium impact, Forex Factory). Forecast 101.6. Prior 103.3.",
+  "posted_at": "2026-12-20T08:39:30-06:00",
+  "posted_at_ct": "Dec 20, 2026, 8:39 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
   {
-   "ticker": "NVDA",
-   "text": "NVDA +2.5% (last 141.22)",
+   "ticker": "CRWV",
+   "text": "CRWV +7.56% (last 55.51)",
    "source": "Yahoo Finance",
-   "as_of": "2026-12-18T15:00:01-06:00",
+   "as_of": "2026-12-18T15:00:00-06:00",
+   "direction": "up"
+  },
+  {
+   "ticker": "TSLA",
+   "text": "TSLA +4.6% (last 393.33)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-18T15:00:00-06:00",
    "direction": "up"
   },
   {
@@ -117,52 +124,119 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-18T15:00:00-06:00",
    "direction": "up"
-  },
-  {
-   "ticker": "XLF",
-   "text": "XLF +1.22% (last 54.91)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-18T15:00:00-06:00",
-   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "Her Late Husband Paid $23,305 for Five Gold Bars in 2005. The 74-Year-Old Widow Found Them in His Safe Deposit Box Worth $184,527, and the Gain From His Lifetime Will Never Be Taxed",
-   "url": "https://247wallst.com/personal-finance/2026/12/19/her-late-husband-paid-23305-for-five-gold-bars-in-2005-the-74-year-old-widow-found-them-in-his-safe-deposit-box-worth-184527-and-the-gain-from-his-lifetime-will-never-be-taxed/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2026-12-19T22:23:00-06:00",
+   "title": "Is Wall Street too bullish for 2027?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-too-bullish-2027-143142299.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-20T08:31:42-06:00",
    "tickers": [],
    "direction": "up",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
-   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-investors-record-worst-30-day-returns-since-2011/cNdBnBHRadB?.tsrc=rss",
-   "source": "stocktwits.com",
-   "time": "2026-12-19T21:20:16-06:00",
+   "title": "Jake Paul thought Bitcoin was the safest asset, then he sold it all",
+   "url": "https://www.thestreet.com/crypto/markets/jake-paul-thought-bitcoin-was-the-safest-asset-then-he-sold-it-all?.tsrc=rss",
+   "source": "thestreet.com",
+   "time": "2026-12-20T08:25:05-06:00",
    "tickers": [],
-   "direction": "mixed",
+   "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
    "related": [
     {
      "name": "Bitcoin",
      "symbol": "BTC-USD",
-     "change_pct": 2.74,
-     "price": 46956.11,
+     "change_pct": -1.29,
+     "price": 46441.95,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-19T19:44:06-06:00"
+     "as_of": "2026-12-20T08:10:12-06:00"
     },
     {
      "name": "Ether",
      "symbol": "ETH-USD",
-     "change_pct": 3.22,
-     "price": 1563.58,
+     "change_pct": -1.56,
+     "price": 1538.92,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-19T19:44:07-06:00"
+     "as_of": "2026-12-20T08:10:02-06:00"
+    }
+   ]
+  },
+  {
+   "title": "CoreWeave Stock Is Up 40% in 4 Days. Short Sellers Are Still Circling",
+   "url": "https://247wallst.com/investing/2026/12/20/coreweave-stock-is-up-40-in-4-days-short-sellers-are-still-circling/?.tsrc=rss",
+   "source": "247wallst.com",
+   "time": "2026-12-20T08:22:37-06:00",
+   "tickers": [
+    "CRWV"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-due-after.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-20T08:12:51-06:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Running shoes are booming. Wall Street isn't sold",
+   "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+   "source": "CNBC",
+   "time": "2026-12-20T07:00:01-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+   "source": "CNBC",
+   "time": "2026-12-20T06:45:45-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%",
+   "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
+   "source": "Investing.com",
+   "time": "2026-12-20T06:45:04-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "source": "CNBC",
+   "time": "2026-12-20T06:33:47-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way.",
+   "related": [
+    {
+     "name": "WTI crude",
+     "symbol": "CL=F",
+     "change_pct": -1.01,
+     "price": 80.69,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-18T15:59:53-06:00"
     }
    ]
   },
@@ -177,94 +251,12 @@
    "related": []
   },
   {
-   "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
-   "url": "https://www.fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-19T20:50:01-06:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": 1.92,
-     "price": 24888.18,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-18T16:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
-   "url": "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
-   "source": "Investing.com",
-   "time": "2026-12-19T19:45:52-06:00",
-   "tickers": [],
-   "direction": "down",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Japan moves to revive options market as single-stock trading nearly doubles",
-   "url": "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680",
-   "source": "Investing.com",
-   "time": "2026-12-19T18:56:30-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
    "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
    "source": "CNBC",
    "time": "2026-12-19T12:19:58-06:00",
    "tickers": [],
    "direction": "up",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
-   "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-   "source": "CNBC",
-   "time": "2026-12-19T08:17:14-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
-   "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
-   "source": "CNBC",
-   "time": "2026-12-19T07:37:15-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
-   "related": [
-    {
-     "name": "10-yr yield",
-     "symbol": "^TNX",
-     "change_pct": 0.16,
-     "price": 4.979,
-     "kind": "rate",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-18T13:59:54-06:00"
-    }
-   ]
-  },
-  {
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "source": "CNBC",
-   "time": "2026-12-18T22:28:46-06:00",
-   "tickers": [],
-   "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
@@ -327,53 +319,53 @@
    ]
   }
  ],
- "news_fetched_at": "2026-12-19T23:18:39-06:00",
- "news_fetched_at_ct": "Dec 19, 2026, 11:18 PM CT",
+ "news_fetched_at": "2026-12-20T08:39:30-06:00",
+ "news_fetched_at_ct": "Dec 20, 2026, 8:39 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 46618.84,
-   "resistance": 47437.54,
-   "last": 46965.84,
+   "support": 45900.0,
+   "resistance": 47433.3,
+   "last": 46439.61,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T19:44:14-06:00",
+   "as_of": "2026-12-20T08:10:19-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1535.0,
-   "resistance": 1588.6,
-   "last": 1563.59,
+   "support": 1516.0,
+   "resistance": 1582.1,
+   "last": 1539.43,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T19:44:14-06:00",
+   "as_of": "2026-12-20T08:10:19-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 59.19,
-   "resistance": 60.67,
-   "last": 60.0,
+   "support": 58.83,
+   "resistance": 61.53,
+   "last": 60.33,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T19:44:14-06:00",
+   "as_of": "2026-12-20T08:10:19-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7853,
-   "resistance": 0.8022,
-   "last": 0.7888,
+   "support": 0.7737,
+   "resistance": 0.8011,
+   "last": 0.7847,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T19:44:14-06:00",
+   "as_of": "2026-12-20T08:10:19-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04911,
-   "resistance": 0.05057,
-   "last": 0.04978,
+   "support": 0.04891,
+   "resistance": 0.05112,
+   "last": 0.04994,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T19:44:14-06:00",
+   "as_of": "2026-12-20T08:10:19-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
