@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T14:10:40-06:00",
- "generated_at_ct": "Dec 20, 2026, 2:10 PM CT",
+ "generated_at": "2026-12-20T17:41:26-06:00",
+ "generated_at_ct": "Dec 20, 2026, 5:41 PM CT",
  "export": {
-  "generated_at": "2026-12-20T14:10:40-06:00",
-  "generated_at_ct": "Dec 20, 2026, 2:10 PM CT",
+  "generated_at": "2026-12-20T17:41:26-06:00",
+  "generated_at_ct": "Dec 20, 2026, 5:41 PM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -24,51 +24,58 @@
    },
    {
     "icon": "▼",
+    "text": "Ether -1.61% to $1,538.19 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▼",
     "text": "Gold -1.52% to $3,677.9 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
-    "icon": "▲",
-    "text": "S&P 500 +1.46% to 7,301.33 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
     "icon": "%",
-    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 84.5%; Fed maintains rate 16.5%",
+    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 84.5%; Fed maintains rate 14.5%",
     "sources": "Kalshi public trade API"
    },
    {
     "icon": "%",
-    "text": "Polymarket, Fed Decision in January?: 25 bps increase 84.5%",
+    "text": "Polymarket, Fed Decision in January?: 25 bps increase 85.5%",
     "sources": "Polymarket Gamma API"
    },
    {
     "icon": "“",
-    "text": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "text": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+    "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
     "sources": "CNBC"
    },
    {
     "icon": "“",
-    "text": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
-    "url": "https://www.fool.com/investing/2026/12/20/2-space-stocks-that-have-lost-more-than-half-their-value-since-may-i-think-both-are-worth-owning-through-2030/?.tsrc=rss",
+    "text": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027",
+    "url": "https://www.fool.com/investing/2026/12/20/the-nasdaq-is-in-correction-territory-here-are-2-top-growth-stocks-to-buy-hand-over-fist-before-they-skyrocket-in-2027/?.tsrc=rss",
     "sources": "fool.com"
    },
    {
     "icon": "“",
-    "text": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
-    "url": "https://www.tikr.com/blog/opinion-the-market-is-pricing-in-an-av-apocalypse-for-uber-that-isnt-coming-per-scott-galloway?ref=yahoofinance&tlnk=yf-261220-rqvrv74j&.tsrc=rss",
-    "sources": "tikr.com"
+    "text": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+    "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html?.tsrc=rss",
+    "sources": "Yahoo Finance"
    }
   ],
-  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +1.92% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way. WTI crude is -1.01% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 84.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +1.92% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together. 10-yr yield is +0.16% versus the prior close (Yahoo Finance). Possibility, not a call.",
   "watch": "Next on the US calendar: CB Consumer Confidence (Medium impact, Forex Factory). Forecast 101.6. Prior 103.3.",
-  "posted_at": "2026-12-20T14:10:40-06:00",
-  "posted_at_ct": "Dec 20, 2026, 2:10 PM CT",
+  "posted_at": "2026-12-20T17:41:26-06:00",
+  "posted_at_ct": "Dec 20, 2026, 5:41 PM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
+  {
+   "ticker": "TSLA",
+   "text": "TSLA +4.6% (last 393.33)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-18T15:00:00-06:00",
+   "direction": "up"
+  },
   {
    "ticker": "NVDA",
    "text": "NVDA +2.5% (last 141.22)",
@@ -117,16 +124,103 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-18T15:00:00-06:00",
    "direction": "up"
-  },
-  {
-   "ticker": "XLF",
-   "text": "XLF +1.22% (last 54.91)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-18T15:00:00-06:00",
-   "direction": "up"
   }
  ],
  "news": [
+  {
+   "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+   "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "source": "CNBC",
+   "time": "2026-12-20T17:38:17-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027",
+   "url": "https://www.fool.com/investing/2026/12/20/the-nasdaq-is-in-correction-territory-here-are-2-top-growth-stocks-to-buy-hand-over-fist-before-they-skyrocket-in-2027/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-20T17:29:02-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 1.92,
+     "price": 24888.18,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-18T16:15:59-06:00"
+    }
+   ]
+  },
+  {
+   "title": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-20T17:07:12-06:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "up",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
+   "url": "https://www.fool.com/investing/2026/12/20/if-another-stock-market-crash-arrives-history-says-what-the-first-year-after-the-bottom-looks-like/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-20T17:03:02-06:00",
+   "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+   "url": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
+   "source": "Reuters via Investing.com",
+   "time": "2026-12-20T17:00:22-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+   "source": "Reuters via Investing.com",
+   "time": "2026-12-20T16:36:24-06:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 1.92,
+     "price": 24888.18,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-18T16:15:59-06:00"
+    }
+   ]
+  },
+  {
+   "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+   "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+   "source": "Investing.com",
+   "time": "2026-12-20T15:20:03-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
   {
    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
@@ -150,90 +244,6 @@
    ]
   },
   {
-   "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
-   "url": "https://www.fool.com/investing/2026/12/20/2-space-stocks-that-have-lost-more-than-half-their-value-since-may-i-think-both-are-worth-owning-through-2030/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-20T13:43:01-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
-   "url": "https://www.tikr.com/blog/opinion-the-market-is-pricing-in-an-av-apocalypse-for-uber-that-isnt-coming-per-scott-galloway?ref=yahoofinance&tlnk=yf-261220-rqvrv74j&.tsrc=rss",
-   "source": "tikr.com",
-   "time": "2026-12-20T13:20:59-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
-   "url": "https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-20T13:05:01-06:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": 1.92,
-     "price": 24888.18,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-18T16:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Nvidia to help develop research centre with Israel’s Sheba medical center",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-20T12:36:25-06:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": 1.92,
-     "price": 24888.18,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-18T16:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Investing.com’s stocks to watch in the week ahead: December 21–25, 2026",
-   "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
-   "source": "Investing.com",
-   "time": "2026-12-20T09:48:08-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Is Wall Street too bullish for 2027?",
-   "url": "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
-   "source": "Investing.com",
-   "time": "2026-12-20T08:01:42-06:00",
-   "tickers": [],
-   "direction": "up",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
    "title": "Running shoes are booming. Wall Street isn't sold",
    "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
    "source": "CNBC",
@@ -252,26 +262,6 @@
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
-  },
-  {
-   "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "source": "CNBC",
-   "time": "2026-12-20T06:33:47-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way.",
-   "related": [
-    {
-     "name": "WTI crude",
-     "symbol": "CL=F",
-     "change_pct": -1.01,
-     "price": 80.69,
-     "kind": "commodity",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-18T15:59:53-06:00"
-    }
-   ]
   },
   {
    "title": "Federal Reserve issues FOMC statement",
@@ -332,53 +322,53 @@
    ]
   }
  ],
- "news_fetched_at": "2026-12-20T14:10:40-06:00",
- "news_fetched_at_ct": "Dec 20, 2026, 2:10 PM CT",
+ "news_fetched_at": "2026-12-20T17:41:26-06:00",
+ "news_fetched_at_ct": "Dec 20, 2026, 5:41 PM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
    "support": 45900.0,
    "resistance": 47383.04,
-   "last": 46722.1,
+   "last": 46350.5,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T12:43:59-06:00",
+   "as_of": "2026-12-20T16:12:12-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
    "support": 1516.0,
    "resistance": 1582.1,
-   "last": 1544.14,
+   "last": 1537.35,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T12:43:59-06:00",
+   "as_of": "2026-12-20T16:12:12-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
    "support": 58.83,
    "resistance": 61.53,
-   "last": 59.98,
+   "last": 59.47,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T12:43:59-06:00",
+   "as_of": "2026-12-20T16:12:12-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
    "support": 0.7737,
    "resistance": 0.8011,
-   "last": 0.7859,
+   "last": 0.7779,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T12:43:59-06:00",
+   "as_of": "2026-12-20T16:12:12-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
    "support": 0.04857,
    "resistance": 0.05112,
-   "last": 0.04951,
+   "last": 0.04879,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T12:43:59-06:00",
+   "as_of": "2026-12-20T16:12:12-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
