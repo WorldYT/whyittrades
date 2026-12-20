@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T16:51:15-06:00",
- "generated_at_ct": "Dec 19, 2026, 4:51 PM CT",
+ "generated_at": "2026-12-19T19:44:16-06:00",
+ "generated_at_ct": "Dec 19, 2026, 7:44 PM CT",
  "snapshot": [
   {
    "key": "idx",
@@ -106,10 +106,10 @@
    "name": "Bitcoin",
    "symbol": "BTC-USD",
    "kind": "crypto",
-   "price": 47182.5,
+   "price": 46956.11,
    "prev_close": 45702.8281,
-   "change_pct": 3.24,
-   "as_of": "2026-12-19T16:51:05-06:00",
+   "change_pct": 2.74,
+   "as_of": "2026-12-19T19:44:06-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -117,10 +117,10 @@
    "name": "Ether",
    "symbol": "ETH-USD",
    "kind": "crypto",
-   "price": 1561.1,
+   "price": 1563.58,
    "prev_close": 1514.7931,
-   "change_pct": 3.06,
-   "as_of": "2026-12-19T16:51:04-06:00",
+   "change_pct": 3.22,
+   "as_of": "2026-12-19T19:44:07-06:00",
    "source": "Yahoo Finance"
   }
  ],
@@ -206,47 +206,47 @@
  "ranges": [
   {
    "symbol": "BTC",
-   "support": 45561.68,
+   "support": 46618.84,
    "resistance": 47437.54,
-   "last": 47168.11,
+   "last": 46965.84,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T16:51:13-06:00",
+   "as_of": "2026-12-19T19:44:14-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1512.48,
+   "support": 1535.0,
    "resistance": 1588.6,
-   "last": 1560.9,
+   "last": 1563.59,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T16:51:13-06:00",
+   "as_of": "2026-12-19T19:44:14-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 57.49,
+   "support": 59.19,
    "resistance": 60.67,
-   "last": 60.23,
+   "last": 60.0,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T16:51:13-06:00",
+   "as_of": "2026-12-19T19:44:14-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7679,
+   "support": 0.7853,
    "resistance": 0.8022,
-   "last": 0.7952,
+   "last": 0.7888,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T16:51:13-06:00",
+   "as_of": "2026-12-19T19:44:14-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.0477,
+   "support": 0.04911,
    "resistance": 0.05057,
-   "last": 0.05019,
+   "last": 0.04978,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-19T16:51:13-06:00",
+   "as_of": "2026-12-19T19:44:14-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
@@ -258,9 +258,9 @@
   "outcomes": [
    {
     "label": "Hike 25bps",
-    "prob": 83.5,
-    "bid": 83.0,
-    "ask": 84.0,
+    "prob": 84.5,
+    "bid": 84.0,
+    "ask": 85.0,
     "last": 84.0
    },
    {
@@ -292,7 +292,7 @@
     "last": 1.0
    }
   ],
-  "fetched_at": "2026-12-19T16:51:10-06:00",
+  "fetched_at": "2026-12-19T19:44:11-06:00",
   "source": "Kalshi public trade API",
   "polymarket": {
    "title": "Fed Decision in January?",
