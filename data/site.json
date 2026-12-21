@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T17:41:26-06:00",
- "generated_at_ct": "Dec 20, 2026, 5:41 PM CT",
+ "generated_at": "2026-12-20T23:54:22-06:00",
+ "generated_at_ct": "Dec 20, 2026, 11:54 PM CT",
  "export": {
-  "generated_at": "2026-12-20T17:41:26-06:00",
-  "generated_at_ct": "Dec 20, 2026, 5:41 PM CT",
+  "generated_at": "2026-12-20T23:54:22-06:00",
+  "generated_at_ct": "Dec 20, 2026, 11:54 PM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -18,64 +18,57 @@
     "sources": "Yahoo Finance"
    },
    {
+    "icon": "▼",
+    "text": "Ether -2.99% to $1,516.66 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▼",
+    "text": "Bitcoin -2.42% to $45,909.91 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
     "icon": "▲",
     "text": "Nasdaq +1.92% to 24,888.18 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
-    "icon": "▼",
-    "text": "Ether -1.61% to $1,538.19 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▼",
-    "text": "Gold -1.52% to $3,677.9 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
     "icon": "%",
-    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 84.5%; Fed maintains rate 14.5%",
+    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 84.5%; Fed maintains rate 15.5%",
     "sources": "Kalshi public trade API"
    },
    {
     "icon": "%",
-    "text": "Polymarket, Fed Decision in January?: 25 bps increase 85.5%",
+    "text": "Polymarket, Fed Decision in January?: 25 bps increase 84.5%",
     "sources": "Polymarket Gamma API"
    },
    {
     "icon": "“",
-    "text": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-    "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-    "sources": "CNBC"
+    "text": "Why is Kia stock surging today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-kia-stock-surging-today-93CH-5097483",
+    "sources": "Investing.com"
    },
    {
     "icon": "“",
-    "text": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027",
-    "url": "https://www.fool.com/investing/2026/12/20/the-nasdaq-is-in-correction-territory-here-are-2-top-growth-stocks-to-buy-hand-over-fist-before-they-skyrocket-in-2027/?.tsrc=rss",
-    "sources": "fool.com"
+    "text": "Why is Hyundai Motor stock surging today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-hyundai-motor-stock-surging-today-93CH-5097481",
+    "sources": "Investing.com"
    },
    {
     "icon": "“",
-    "text": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-    "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html?.tsrc=rss",
-    "sources": "Yahoo Finance"
+    "text": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%",
+    "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469",
+    "sources": "Investing.com"
    }
   ],
   "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +1.92% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together. 10-yr yield is +0.16% versus the prior close (Yahoo Finance). Possibility, not a call.",
   "watch": "Next on the US calendar: CB Consumer Confidence (Medium impact, Forex Factory). Forecast 101.6. Prior 103.3.",
-  "posted_at": "2026-12-20T17:41:26-06:00",
-  "posted_at_ct": "Dec 20, 2026, 5:41 PM CT",
+  "posted_at": "2026-12-20T23:54:22-06:00",
+  "posted_at_ct": "Dec 20, 2026, 11:54 PM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
-  {
-   "ticker": "TSLA",
-   "text": "TSLA +4.6% (last 393.33)",
-   "source": "Yahoo Finance",
-   "as_of": "2026-12-18T15:00:00-06:00",
-   "direction": "up"
-  },
   {
    "ticker": "NVDA",
    "text": "NVDA +2.5% (last 141.22)",
@@ -124,76 +117,61 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-18T15:00:00-06:00",
    "direction": "up"
+  },
+  {
+   "ticker": "XLF",
+   "text": "XLF +1.22% (last 54.91)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-18T15:00:00-06:00",
+   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-   "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "2026-12-20T17:38:17-06:00",
+   "title": "Why is Kia stock surging today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-kia-stock-surging-today-93CH-5097483",
+   "source": "Investing.com",
+   "time": "2026-12-20T23:42:53-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027",
-   "url": "https://www.fool.com/investing/2026/12/20/the-nasdaq-is-in-correction-territory-here-are-2-top-growth-stocks-to-buy-hand-over-fist-before-they-skyrocket-in-2027/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-20T17:29:02-06:00",
+   "title": "Why is Hyundai Motor stock surging today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-hyundai-motor-stock-surging-today-93CH-5097481",
+   "source": "Investing.com",
+   "time": "2026-12-20T23:41:47-06:00",
    "tickers": [],
    "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": 1.92,
-     "price": 24888.18,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-18T16:15:59-06:00"
-    }
-   ]
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
   },
   {
-   "title": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-   "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html?.tsrc=rss",
+   "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%",
+   "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469",
+   "source": "Investing.com",
+   "time": "2026-12-20T23:30:04-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-stocks-052055213.html?.tsrc=rss",
    "source": "Yahoo Finance",
-   "time": "2026-12-20T17:07:12-06:00",
-   "tickers": [
-    "TSLA"
-   ],
+   "time": "2026-12-20T23:20:55-06:00",
+   "tickers": [],
    "direction": "up",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
-   "url": "https://www.fool.com/investing/2026/12/20/if-another-stock-market-crash-arrives-history-says-what-the-first-year-after-the-bottom-looks-like/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-20T17:03:02-06:00",
-   "tickers": [],
-   "direction": "down",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
-   "url": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-20T17:00:22-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "US Senate passes export-control legislation amid Nvidia concerns",
-   "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-20T16:36:24-06:00",
+   "title": "Nvidia stock faces an $80 billion question",
+   "url": "https://www.thestreet.com/investing/stocks/nvidia-stock-faces-an-80-billion-question?.tsrc=rss",
+   "source": "thestreet.com",
+   "time": "2026-12-20T23:03:00-06:00",
    "tickers": [
     "NVDA"
    ],
@@ -212,10 +190,52 @@
    ]
   },
   {
-   "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-   "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
-   "source": "Investing.com",
-   "time": "2026-12-20T15:20:03-06:00",
+   "title": "Home Depot Stock in 2030: The Bull, Base, and Bear Cases",
+   "url": "https://www.fool.com/investing/2026/12/20/home-depot-stock-in-2030-the-bull-base-and-bear-cases/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-20T22:50:02-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+   "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "source": "CNBC",
+   "time": "2026-12-20T21:46:08-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "source": "CNBC",
+   "time": "2026-12-20T21:38:01-06:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 1.92,
+     "price": 24888.18,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-18T16:15:59-06:00"
+    }
+   ]
+  },
+  {
+   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "source": "CNBC",
+   "time": "2026-12-20T17:45:53-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
@@ -244,26 +264,6 @@
    ]
   },
   {
-   "title": "Running shoes are booming. Wall Street isn't sold",
-   "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-   "source": "CNBC",
-   "time": "2026-12-20T07:00:01-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-   "source": "CNBC",
-   "time": "2026-12-20T06:45:45-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
    "title": "Federal Reserve issues FOMC statement",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "source": "Federal Reserve",
@@ -284,11 +284,11 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -1.52,
-     "price": 3677.9,
+     "change_pct": 0.3,
+     "price": 3689.0,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-18T15:59:56-06:00"
+     "as_of": "2026-12-20T19:19:27-06:00"
     }
    ]
   },
@@ -313,62 +313,62 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -1.52,
-     "price": 3677.9,
+     "change_pct": 0.3,
+     "price": 3689.0,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-18T15:59:56-06:00"
+     "as_of": "2026-12-20T19:19:27-06:00"
     }
    ]
   }
  ],
- "news_fetched_at": "2026-12-20T17:41:26-06:00",
- "news_fetched_at_ct": "Dec 20, 2026, 5:41 PM CT",
+ "news_fetched_at": "2026-12-20T23:54:22-06:00",
+ "news_fetched_at_ct": "Dec 20, 2026, 11:54 PM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 45900.0,
+   "support": 45672.07,
    "resistance": 47383.04,
-   "last": 46350.5,
+   "last": 45915.54,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T16:12:12-06:00",
+   "as_of": "2026-12-20T19:29:45-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1516.0,
+   "support": 1510.18,
    "resistance": 1582.1,
-   "last": 1537.35,
+   "last": 1517.2,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T16:12:12-06:00",
+   "as_of": "2026-12-20T19:29:45-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 58.83,
+   "support": 58.27,
    "resistance": 61.53,
-   "last": 59.47,
+   "last": 58.68,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T16:12:12-06:00",
+   "as_of": "2026-12-20T19:29:45-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7737,
+   "support": 0.7662,
    "resistance": 0.8011,
-   "last": 0.7779,
+   "last": 0.7679,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T16:12:12-06:00",
+   "as_of": "2026-12-20T19:29:45-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04857,
+   "support": 0.04786,
    "resistance": 0.05112,
-   "last": 0.04879,
+   "last": 0.04811,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-20T16:12:12-06:00",
+   "as_of": "2026-12-20T19:29:45-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
