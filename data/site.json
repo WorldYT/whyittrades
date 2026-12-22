@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-21T20:13:05-06:00",
- "generated_at_ct": "Dec 21, 2026, 8:13 PM CT",
+ "generated_at": "2026-12-22T05:47:46-06:00",
+ "generated_at_ct": "Dec 22, 2026, 5:47 AM CT",
  "export": {
-  "generated_at": "2026-12-21T20:13:05-06:00",
-  "generated_at_ct": "Dec 21, 2026, 8:13 PM CT",
+  "generated_at": "2026-12-22T05:47:46-06:00",
+  "generated_at_ct": "Dec 22, 2026, 5:47 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
  "brief": {
   "item": "auto-brief",
   "kind": "template",
-  "headline": "Ether -3.75% to $1,482.42. Kalshi Hike 25bps 84.5%.",
+  "headline": "Ether -5.6% to $1,453.91. Kalshi Hike 25bps 83.5%.",
   "stories": [
    {
     "icon": "▼",
-    "text": "Ether -3.75% to $1,482.42 versus the prior close",
+    "text": "Ether -5.6% to $1,453.91 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▼",
-    "text": "Bitcoin -3.15% to $44,943.38 versus the prior close",
+    "text": "Bitcoin -3.44% to $44,812.24 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -29,12 +29,12 @@
    },
    {
     "icon": "▼",
-    "text": "Gold -1.08% to $3,638.3 versus the prior close",
+    "text": "Gold -0.7% to $3,610.5 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "%",
-    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 84.5%; Fed maintains rate 15.5%",
+    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 83.5%; Fed maintains rate 15.5%",
     "sources": "Kalshi public trade API"
    },
    {
@@ -44,38 +44,31 @@
    },
    {
     "icon": "“",
-    "text": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
-    "url": "https://finance.yahoo.com/energy/articles/oil-holds-gains-middle-east-020611161.html?.tsrc=rss",
+    "text": "BofA’s 2026 Santa Rally playbook: Signals and S&P 500 levels to watch",
+    "url": "https://www.investing.com/news/stock-market-news/bofas-2026-santa-rally-playbook-signals-and-sp-500-levels-to-watch-5099978",
+    "sources": "Investing.com"
+   },
+   {
+    "icon": "“",
+    "text": "NorthWest Intersects 77.9 Metres of 0.25% Copper and 0.23 G/T Gold (0.50% Cueq) from 71.0 Metres at Kwanika North Pit Extension",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/northwest-intersects-77-9-metres-113000273.html?.tsrc=rss",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "“",
-    "text": "Here's What I'm Doing to Prepare for the Next Bear Market",
-    "url": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/?.tsrc=rss",
-    "sources": "fool.com"
-   },
-   {
-    "icon": "“",
-    "text": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
-    "url": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
-    "sources": "fool.com"
+    "text": "Wayfinder Metals Outlines 2027 Exploration Strategy for La Curva Gold-Silver Project in Argentina's Deseado Massif",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/wayfinder-metals-outlines-2027-exploration-113000160.html?.tsrc=rss",
+    "sources": "Yahoo Finance"
    }
   ],
-  "could_move": "The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way. WTI crude is +0.73% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is -3.15% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 84.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is -3.44% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.52% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 83.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "Next on the US calendar: CB Consumer Confidence (Medium impact, Forex Factory). Forecast 101.6. Prior 103.3.",
-  "posted_at": "2026-12-21T20:13:05-06:00",
-  "posted_at_ct": "Dec 21, 2026, 8:13 PM CT",
+  "posted_at": "2026-12-22T05:47:46-06:00",
+  "posted_at_ct": "Dec 22, 2026, 5:47 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
-  {
-   "ticker": "GOOGL",
-   "text": "GOOGL +2.72% (last 290.16)",
-   "source": "Yahoo Finance",
-   "as_of": "2026-12-21T15:00:01-06:00",
-   "direction": "up"
-  },
   {
    "ticker": "XLP",
    "text": "XLP -2.11% (last 87.26)",
@@ -124,127 +117,161 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-21T15:00:00-06:00",
    "direction": "down"
+  },
+  {
+   "ticker": "XLK",
+   "text": "XLK +0.19% (last 168.59)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-21T15:00:00-06:00",
+   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
-   "url": "https://finance.yahoo.com/energy/articles/oil-holds-gains-middle-east-020611161.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "2026-12-21T20:06:11-06:00",
+   "title": "BofA’s 2026 Santa Rally playbook: Signals and S&P 500 levels to watch",
+   "url": "https://www.investing.com/news/stock-market-news/bofas-2026-santa-rally-playbook-signals-and-sp-500-levels-to-watch-5099978",
+   "source": "Investing.com",
+   "time": "2026-12-22T05:35:44-06:00",
    "tickers": [],
    "direction": "up",
-   "why": "Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way.",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "NorthWest Intersects 77.9 Metres of 0.25% Copper and 0.23 G/T Gold (0.50% Cueq) from 71.0 Metres at Kwanika North Pit Extension",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/northwest-intersects-77-9-metres-113000273.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-22T05:30:00-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Wayfinder Metals Outlines 2027 Exploration Strategy for La Curva Gold-Silver Project in Argentina's Deseado Massif",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/wayfinder-metals-outlines-2027-exploration-113000160.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-22T05:30:00-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Bitmine's Tom Lee Says the Crypto Market Sell-Off Is \"Largely Behind Us.\" Here's Why He's Right.",
+   "url": "https://www.fool.com/investing/2026/12/22/bitmine-s-tom-lee-says-the-crypto-market-sell-off-is-largely-behind-us-here-s-why-he-s-right/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-22T05:26:01-06:00",
+   "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
    "related": [
     {
-     "name": "WTI crude",
-     "symbol": "CL=F",
-     "change_pct": 0.73,
-     "price": 81.84,
-     "kind": "commodity",
+     "name": "Bitcoin",
+     "symbol": "BTC-USD",
+     "change_pct": -3.44,
+     "price": 44812.24,
+     "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-21T18:02:08-06:00"
+     "as_of": "2026-12-22T00:57:07-06:00"
+    },
+    {
+     "name": "Ether",
+     "symbol": "ETH-USD",
+     "change_pct": -5.6,
+     "price": 1453.91,
+     "kind": "crypto",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-22T00:57:10-06:00"
     }
    ]
   },
   {
-   "title": "Here's What I'm Doing to Prepare for the Next Bear Market",
-   "url": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-21T19:43:02-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
-   "url": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-21T19:43:02-06:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
-   "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "2026-12-21T19:37:18-06:00",
-   "tickers": [],
-   "direction": "up",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Alkane Resources targets next phase of gold growth after transformational year - ICYMI",
-   "url": "https://www.proactiveinvestors.com/companies/news/1103940/alkane-resources-targets-next-phase-of-gold-growth-after-transformational-year-icymi-1103940.html?.tsrc=rss",
-   "source": "proactiveinvestors.com",
-   "time": "2026-12-21T19:37:00-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "source": "CNBC",
-   "time": "2026-12-21T19:14:14-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "source": "CNBC",
-   "time": "2026-12-21T19:08:17-06:00",
+   "title": "Why is FMC stock sliding today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-fmc-stock-sliding-today-93CH-5099965",
+   "source": "Investing.com",
+   "time": "2026-12-22T05:24:35-06:00",
    "tickers": [],
    "direction": "down",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Crypto exchange Binance reports $3 billion profit in 2025",
-   "url": "https://www.investing.com/news/stock-market-news/crypto-exchange-binance-reports-3-billion-profit-in-2025-5099233",
+   "title": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
+   "url": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
    "source": "Reuters via Investing.com",
-   "time": "2026-12-21T18:42:21-06:00",
+   "time": "2026-12-22T05:12:52-06:00",
    "tickers": [],
    "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
    "related": [
     {
-     "name": "Bitcoin",
-     "symbol": "BTC-USD",
-     "change_pct": -3.15,
-     "price": 44943.38,
-     "kind": "crypto",
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 0.52,
+     "price": 25017.283,
+     "kind": "index",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-21T18:12:31-06:00"
-    },
-    {
-     "name": "Ether",
-     "symbol": "ETH-USD",
-     "change_pct": -3.75,
-     "price": 1482.42,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-21T18:12:27-06:00"
+     "as_of": "2026-12-21T16:15:59-06:00"
     }
    ]
   },
   {
-   "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
-   "source": "Investing.com",
-   "time": "2026-12-21T18:08:56-06:00",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "source": "CNBC",
+   "time": "2026-12-22T05:09:38-06:00",
    "tickers": [],
-   "direction": "up",
+   "direction": "down",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 0.52,
+     "price": 25017.283,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-21T16:15:59-06:00"
+    }
+   ]
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "source": "CNBC",
+   "time": "2026-12-22T02:42:47-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions inflation. A surprise versus the forecast can move Fed odds, and with them growth stocks, the dollar, gold and crypto.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 0.62,
+     "price": 5.01,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-21T13:59:52-06:00"
+    },
+    {
+     "name": "Gold",
+     "symbol": "GC=F",
+     "change_pct": -0.7,
+     "price": 3610.5,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-22T00:47:10-06:00"
+    }
+   ]
+  },
+  {
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC",
+   "time": "2026-12-21T23:53:00-06:00",
+   "tickers": [],
+   "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
@@ -252,7 +279,7 @@
    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
    "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
    "source": "CNBC",
-   "time": "2026-12-21T17:37:11-06:00",
+   "time": "2026-12-21T20:53:49-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
@@ -279,11 +306,11 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -1.08,
-     "price": 3638.3,
+     "change_pct": -0.7,
+     "price": 3610.5,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-21T18:02:33-06:00"
+     "as_of": "2026-12-22T00:47:10-06:00"
     }
    ]
   },
@@ -308,62 +335,62 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -1.08,
-     "price": 3638.3,
+     "change_pct": -0.7,
+     "price": 3610.5,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-21T18:02:33-06:00"
+     "as_of": "2026-12-22T00:47:10-06:00"
     }
    ]
   }
  ],
- "news_fetched_at": "2026-12-21T20:13:05-06:00",
- "news_fetched_at_ct": "Dec 21, 2026, 8:13 PM CT",
+ "news_fetched_at": "2026-12-22T05:47:46-06:00",
+ "news_fetched_at_ct": "Dec 22, 2026, 5:47 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
    "support": 44424.52,
-   "resistance": 46186.46,
-   "last": 44943.34,
+   "resistance": 46045.95,
+   "last": 44828.71,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-21T18:12:39-06:00",
+   "as_of": "2026-12-22T00:57:17-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1457.0,
-   "resistance": 1525.12,
-   "last": 1482.42,
+   "support": 1447.69,
+   "resistance": 1523.54,
+   "last": 1454.49,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-21T18:12:40-06:00",
+   "as_of": "2026-12-22T00:57:17-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 56.55,
-   "resistance": 59.47,
-   "last": 58.0,
+   "support": 56.53,
+   "resistance": 59.22,
+   "last": 56.72,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-21T18:12:40-06:00",
+   "as_of": "2026-12-22T00:57:17-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7431,
-   "resistance": 0.7725,
-   "last": 0.753,
+   "support": 0.7371,
+   "resistance": 0.7709,
+   "last": 0.7384,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-21T18:12:40-06:00",
+   "as_of": "2026-12-22T00:57:17-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.0469,
+   "support": 0.04671,
    "resistance": 0.04868,
-   "last": 0.04761,
+   "last": 0.04684,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-21T18:12:40-06:00",
+   "as_of": "2026-12-22T00:57:17-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
