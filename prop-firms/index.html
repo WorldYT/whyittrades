@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prop Firm Edge — Why It Trades</title>
+<meta name="description" content="Prop firm news, published deals by trader type, and rule comparisons. Affiliate links labeled. Not financial advice.">
+<meta name="theme-color" content="#080A0F">
+<link rel="canonical" href="https://worldyt.github.io/whyittrades/prop-firms/">
+<meta property="og:title" content="Prop Firm Edge — Why It Trades">
+<meta property="og:url" content="https://worldyt.github.io/whyittrades/prop-firms/">
+<meta property="og:image" content="https://worldyt.github.io/whyittrades/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css?v=5">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="desk-bar"><div class="wrap">
+  <a href="../">Why It Trades</a><span class="muted">Macro • Stocks • Crypto</span>
+  <span class="sep">↔</span>
+  <a data-pfn href="#" hidden>Prop Firm News</a><span class="muted">Prop Firms • Deals • Eval Quiz</span>
+</div></div>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../"><img src="../assets/logo.svg" alt="" width="28" height="28"><span><strong>Why It Trades</strong><em>@whyittrades</em></span></a>
+    <nav class="nav" aria-label="Primary">
+      <a data-nav="markets" href="../">Markets</a>
+      <a data-nav="prop" href="./">Prop Firm Edge</a>
+      <a data-nav="quiz" href="../quiz/">Trader Quiz</a>
+      <a data-nav="method" href="../methodology/">Methodology</a>
+    </nav>
+    <div class="hright">
+      <a class="social" id="ig-link" href="https://www.instagram.com/whyittrades/">Instagram</a>
+      <span id="fresh" class="fresh" role="status"><span class="dot"></span>Loading…</span>
+    </div>
+  </div>
+</header>
+<div class="tape" id="tape" hidden>
+  <div class="tape-label">Tape</div>
+  <div class="tape-view"><div class="tape-track" id="tape-track" aria-hidden="true"></div></div>
+  <button type="button" class="tape-pause" id="tape-pause" aria-pressed="false">Pause</button>
+</div>
+<main id="main" class="wrap" style="padding:32px 0">
+  <p class="kicker">Prop Firm Edge</p>
+  <h1>Deals, rules, then the firm page.</h1>
+  <p class="lede">A news rail and a sortable table of published plans. Unknown figures stay blank. Affiliate links appear only after a program is approved, and they are labeled.</p>
+  <div class="hub">
+    <section>
+      <h2>Firm updates</h2>
+      <p class="fine" id="news-meta"></p>
+      <div class="filters">
+        <label>Firm <select id="firm-filter"></select></label>
+        <label>Topic <select id="topic-filter"><option value="">All topics</option><option value="rules">Rules</option><option value="payouts">Payouts</option><option value="pricing">Pricing</option><option value="platforms">Platforms</option><option value="legal">Legal</option></select></label>
+      </div>
+      <div id="news-feed"></div>
+    </section>
+    <section>
+      <h2>Best deals by trader type</h2>
+      <div class="tabs" id="type-tabs" role="tablist"></div>
+      <p class="fine" id="deals-meta"></p>
+      <div id="deals-table"></div>
+      <h3 style="margin-top:28px">Firm comparison</h3>
+      <div id="matrix"></div>
+    </section>
+  </div>
+  <section class="section">
+    <h2>Disclosure</h2>
+    <p>Some links are affiliate links. We may earn a commission at no extra cost to you. Rankings follow the published criteria on our <a href="../methodology/">Methodology</a> page, not commission. Until a program is approved, every row links to the firm's official page.</p>
+    <p><a data-pfn href="#" hidden>Prop firm news by Prop Firm News →</a></p>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="footer-links"><a href="../methodology/">Methodology</a><a href="../quiz/">Trader quiz</a><a href="https://www.tradingview.com/" target="_blank" rel="noopener">Charts by TradingView</a></div>
+  <p>Not financial advice. Prop firm evaluations are simulated. Check the firm's current rules before you pay.</p>
+</div></footer>
+<script src="../js/config.js"></script>
+<script src="../js/shared.js"></script>
+<script src="../js/prop.js"></script>
+</body>
+</html>

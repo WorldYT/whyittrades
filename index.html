@@ -5,122 +5,146 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Why It Trades — market news, then the trade</title>
 <meta name="description" content="Live market snapshot, Fed hike/cut odds, the 7-day economic calendar and what each headline could move. For traders. Not financial advice.">
-<meta name="theme-color" content="#0B0B0B">
+<meta name="theme-color" content="#080A0F">
 <link rel="canonical" href="https://worldyt.github.io/whyittrades/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Why It Trades">
 <meta property="og:title" content="Why It Trades — market news, then the trade">
 <meta property="og:description" content="Live snapshot, Fed odds, 7-day calendar and what headlines could move. Info only, not advice.">
 <meta property="og:url" content="https://worldyt.github.io/whyittrades/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://worldyt.github.io/whyittrades/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/logo.svg">
-<style>@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}</style>
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="preload" href="assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=5">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Why It Trades","url":"https://worldyt.github.io/whyittrades/","publisher":{"@type":"Organization","name":"Why It Trades","url":"https://worldyt.github.io/whyittrades/"}}</script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g-gold" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F5B700" stop-opacity=".55"/><stop offset="1" stop-color="#F5B700" stop-opacity="0"/></linearGradient></defs></svg>
 <a class="skip" href="#main">Skip to content</a>
+<div class="desk-bar"><div class="wrap">
+  <a href="./" aria-current="page">Why It Trades</a><span class="muted">Macro • Stocks • Crypto</span>
+  <span class="sep">↔</span>
+  <a data-pfn href="#" hidden>Prop Firm News</a><span class="muted">Prop Firms • Deals • Eval Quiz</span>
+  <span class="desk-meta">Sister desks</span>
+</div></div>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="40" height="40"><span><strong>Why It Trades</strong><em>@whyittrades</em></span></a>
-    <span class="hright"><a id="support-btn" class="coffee" href="#support" target="_blank" rel="noopener" hidden title="Support Why It Trades"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.8 1 .8 1.6 0 2.8M12 2.5c-.8 1 .8 1.6 0 2.8"/></svg><span>Coffee</span></a><span id="fresh" class="pill pill-wait" role="status">Loading…</span></span>
+    <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="28" height="28"><span><strong>Why It Trades</strong><em>@whyittrades</em></span></a>
+    <nav class="nav" aria-label="Primary">
+      <a data-nav="markets" href="./">Markets</a>
+      <a data-nav="prop" href="prop-firms/">Prop Firm Edge</a>
+      <a data-nav="quiz" href="quiz/">Trader Quiz</a>
+      <a data-nav="method" href="methodology/">Methodology</a>
+    </nav>
+    <div class="hright">
+      <a class="social" id="ig-link" href="https://www.instagram.com/whyittrades/">Instagram</a>
+      <a class="social" data-yt href="#" hidden>YouTube</a>
+      <span id="fresh" class="fresh" role="status"><span class="dot"></span>Loading…</span>
+    </div>
   </div>
-  <nav class="wrap nav" aria-label="Sections">
-    <a href="#snapshot">Snapshot</a><a href="#charts">Charts</a><a href="#heat">Heatmap</a><a href="#fed">Fed odds</a><a href="#calendar">Calendar</a><a href="#brief">Brief</a><a href="#headlines">Headlines</a><a href="#reels">Reels</a>
-  </nav>
 </header>
-<div class="ticker" id="ticker" hidden>
-  <div class="ticker-label">Live</div>
-  <div class="ticker-viewport"><div class="ticker-track" id="ticker-track" aria-hidden="true"></div></div>
-  <button type="button" class="ticker-pause" id="ticker-pause" aria-pressed="false">Pause</button>
+<div class="tape" id="tape" hidden>
+  <div class="tape-label">Tape</div>
+  <div class="tape-view"><div class="tape-track" id="tape-track" aria-hidden="true"></div></div>
+  <button type="button" class="tape-pause" id="tape-pause" aria-pressed="false">Pause</button>
 </div>
 <main id="main">
   <section class="hero wrap">
-    <p class="eyebrow">Markets · <span id="today"></span></p>
+    <p class="kicker">Markets · <span id="today"></span></p>
     <h1>News, then the trade.</h1>
-    <p class="lede">Today's biggest moves, what's priced for the Fed, and what's on the calendar this week. Every number has a source and a timestamp.</p>
+    <p class="lede">Today's biggest moves, what's priced for the Fed, and what could move markets next. Every number has a source and a timestamp.</p>
     <div id="notice"></div>
-    <h2 class="mini">Today's 3 biggest movers</h2>
-    <div id="top3" class="top3 reveal"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+    <div id="lead"></div>
   </section>
 
-  <section id="snapshot" class="wrap">
-    <header class="section-head"><h2>Market snapshot</h2><p id="snap-sub">vs prior close</p></header>
-    <div id="snap-panel" class="card table-card reveal"></div>
-  </section>
-
-  <section id="charts" class="wrap">
-    <header class="section-head"><h2>Interactive chart</h2><p>Pick a market and a range. Drag or tap the chart to read exact prices. Times in CT.</p></header>
-    <div class="card chart-card reveal" id="chart-card">
-      <div class="tabs scroll" id="chart-tabs"></div>
-      <div class="chart-top"><div id="chart-head"></div><div class="tabs" id="tf"></div></div>
-      <div id="chart-area" class="chart-area"></div>
-      <p class="fine">Source: Yahoo Finance via an automatic refresh about every 30 minutes. Delayed quotes, for information only.</p>
-    </div>
-  </section>
-
-  <section id="heat" class="wrap">
-    <header class="section-head"><h2>Market heatmap</h2><p id="heat-sub"></p></header>
-    <div class="reveal"><h3 class="mini">Markets</h3><div id="heat-markets" class="heat"></div><h3 class="mini">S&amp;P 500 sectors</h3><div id="heat-sectors" class="heat"></div></div>
-  </section>
-
-  <section id="fed" class="wrap">
-    <header class="section-head"><h2>Next Fed decision: what the market is pricing</h2><p id="fed-sub"></p></header>
-    <div id="fed-panel" class="grid2 reveal"></div>
-  </section>
-
-  <section id="calendar" class="wrap">
-    <header class="section-head"><h2>Economic calendar · next 7 days</h2><p>US High and Medium impact only. Times in Central (CT). Tap an event for what it could mean.</p></header>
-    <div id="cal-panel" class="reveal"></div>
-  </section>
-
-  <section id="brief" class="wrap">
-    <header class="section-head"><h2>Today's brief</h2><p id="brief-sub"></p></header>
-    <div id="brief-panel" class="reveal"></div>
-  </section>
-
-  <section id="headlines" class="wrap">
-    <header class="section-head"><h2>What this headline could mean</h2><p id="news-sub">Titles are quoted from the feed and linked to the source. Open a card for a keyword note. It is a possibility, not a call, and it does not add a number.</p></header>
-    <div id="movers-panel"></div>
-    <div id="news-panel" class="stack"></div>
-  </section>
-
-  <section id="levels" class="wrap">
-    <header class="section-head"><h2>Crypto 24-hour range</h2><p id="levels-sub"></p></header>
-    <div id="levels-panel" class="card reveal"></div>
-  </section>
-
-  <section id="reels" class="wrap">
-    <header class="section-head"><h2>Latest reels &amp; carousels</h2><p>Published on <a href="https://www.instagram.com/whyittrades/">@whyittrades</a>.</p></header>
-    <div id="reels-panel"></div>
-  </section>
-
-  <section id="newsletter" class="wrap" hidden>
-    <div class="newslet card">
-      <div>
-        <p class="eyebrow">Newsletter</p>
-        <h2>Get the brief</h2>
-        <p>The signup link is the one you set in the page config. This site does not collect or store email addresses.</p>
+  <section class="section wrap" id="terminal">
+    <div class="section-head"><div><h2>Live market catalyst terminal</h2><p id="watch-sub">Watchlist, chart, and the next Fed decision.</p></div></div>
+    <div class="grid12">
+      <div class="span3"><h3>Watchlist</h3><div id="watch" class="watch"></div></div>
+      <div class="span6">
+        <div class="chart-shell" id="chart-card">
+          <div class="tabs" id="chart-tabs" role="tablist"></div>
+          <div class="chart-top"><div id="chart-head"></div><div class="tabs" id="tf"></div></div>
+          <div style="position:relative"><div id="chart-area"></div><div class="chart-tip" id="chart-tip" hidden></div></div>
+          <p class="fine" id="chart-src" style="padding:8px 12px"></p>
+          <p class="fine" style="padding:0 12px 10px">Charts by <a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView</a>. Crosshair: drag, or focus the chart and use arrow keys.</p>
+          <div class="sr-only" id="chart-table"></div>
+        </div>
       </div>
-      <a id="newsletter-link" class="btn" href="#" target="_blank" rel="noopener">Subscribe</a>
+      <div class="span3">
+        <h3>Next Fed decision</h3>
+        <p class="fine" id="fed-sub"></p>
+        <div id="fed-panel"></div>
+      </div>
     </div>
   </section>
 
-  <section id="support" class="wrap" hidden>
-    <div class="support card reveal">
-      <div class="sup-ic"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.8 1 .8 1.6 0 2.8M12 2.5c-.8 1 .8 1.6 0 2.8"/></svg></div>
-      <div><h2>Support Why It Trades</h2><p>If this saved you a bad trade, fuel the next one. Every coffee funds more free daily market briefs.</p></div>
-      <a id="support-link" class="btn" href="#" target="_blank" rel="noopener">Buy me a coffee</a>
+  <section class="section wrap" id="heat">
+    <div class="grid12">
+      <div class="span6">
+        <div class="section-head"><div><h2>Sector heatmap</h2><p id="heat-sub"></p></div>
+          <div class="tabs"><button class="tab on" type="button" data-heat="equal">Equal</button><button class="tab" type="button" data-heat="chg">By |%|</button></div>
+        </div>
+        <div class="treemap" id="treemap"></div>
+        <div class="barlist" id="heat-bars"></div>
+      </div>
+      <div class="span6">
+        <div class="section-head"><div><h2>Economic calendar · 7 days</h2><p>US High and Medium impact. Times in CT. Countdown ticks every second.</p></div></div>
+        <div id="cal-panel"></div>
+      </div>
     </div>
+  </section>
+
+  <section class="section wrap" id="catalysts-sec">
+    <div class="section-head"><div><h2>What could move markets today</h2><p>Rule-based from today's and tomorrow's high-impact calendar rows plus the largest snapshot moves. No extra figures.</p></div></div>
+    <div id="catalysts"></div>
+  </section>
+
+  <section class="section wrap" id="brief">
+    <div class="section-head"><div><h2>Today's brief</h2><p id="brief-sub"></p></div></div>
+    <div id="brief-panel"></div>
+  </section>
+
+  <section class="section wrap">
+    <div class="grid12">
+      <div class="span7" id="headlines">
+        <div class="section-head"><div><h2>Headlines</h2><p id="news-sub"></p></div></div>
+        <div id="news-panel"></div>
+      </div>
+      <div class="span5" id="reels">
+        <div class="section-head"><div><h2>Latest reels</h2><p>Published on <a href="https://www.instagram.com/whyittrades/">@whyittrades</a>.</p></div></div>
+        <div id="reels-panel"></div>
+        <h3 style="margin-top:24px">Crypto 24-hour range</h3>
+        <p class="fine" id="levels-sub"></p>
+        <div id="levels-panel"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head"><div><h2>Prop Firm Edge</h2><p>Latest firm updates from the shared file, plus the trader-type quiz.</p></div></div>
+    <div id="prop-teaser"></div>
   </section>
 </main>
 <footer class="site-footer"><div class="wrap">
+  <div class="footer-links">
+    <a href="methodology/">Methodology</a>
+    <a href="methodology/#affiliates">Affiliate disclosure</a>
+    <a href="https://www.tradingview.com/" target="_blank" rel="noopener">Charts by TradingView</a>
+    <a data-pfn href="#" hidden>Prop firm news by Prop Firm News</a>
+    <a href="https://www.instagram.com/whyittrades/">Instagram @whyittrades</a>
+  </div>
   <p id="footer-disclaimer"></p>
-  <p id="affiliate" class="footer-meta" hidden></p>
-  <p class="footer-meta"><a href="https://www.instagram.com/whyittrades/">Instagram @whyittrades</a> · Market data: Yahoo Finance, Coinbase, Kalshi, Polymarket, Forex Factory. Quotes and charts refresh about every 30 minutes. Headlines and the brief refresh several times a day from public feeds. Reels stay on the list in this repo when Instagram does not answer.</p>
+  <p>Market data: Yahoo Finance, Coinbase, Kalshi, Polymarket, Forex Factory. Quotes refresh about every 30 minutes. TradingView Lightweight Charts™ Copyright TradingView, Inc.</p>
 </div></footer>
-<noscript><p class="wrap" style="padding:2rem 0">This page needs JavaScript to load market data. Follow <a href="https://www.instagram.com/whyittrades/">@whyittrades</a> for the daily brief.</p></noscript>
-<script src="app.js?v=4" defer></script>
+<noscript><p class="wrap" style="padding:2rem 0">This page needs JavaScript to load market data.</p></noscript>
+<script src="js/config.js"></script>
+<script src="js/shared.js"></script>
+<script src="assets/vendor/lightweight-charts.standalone.production.js"></script>
+<script src="assets/vendor/d3-array.min.js"></script>
+<script src="assets/vendor/d3-hierarchy.min.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

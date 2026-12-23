@@ -1,0 +1,58 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-23T00:40:00-06:00",
+ "updated_by": "whyittrades",
+ "deals": [
+  {
+   "id": "mffu-signature-5k-promo",
+   "firm_id": "myfundedfutures",
+   "plan_id": "mffu-signature-5k",
+   "title": "Signature 5K one-time payment $62.50, list $125, based on current promotions",
+   "discount_pct": 50,
+   "code": null,
+   "price_after": 62.5,
+   "trader_types": [
+    "intraday_futures",
+    "budget_eval",
+    "scalper"
+   ],
+   "starts_at": null,
+   "ends_at": null,
+   "source_url": "https://myfundedfutures.com/",
+   "checked_at": "2026-12-23T00:40:00-06:00"
+  },
+  {
+   "id": "mfp-elite-5k-sale",
+   "firm_id": "myfundedperpetuals",
+   "plan_id": "mfp-elite-5k",
+   "title": "Elite $5,000 sale price $43, list price $58",
+   "discount_pct": null,
+   "code": null,
+   "price_after": 43,
+   "trader_types": [
+    "crypto_perps",
+    "budget_eval"
+   ],
+   "starts_at": null,
+   "ends_at": null,
+   "source_url": "https://myfundedperpetuals.com/",
+   "checked_at": "2026-12-23T00:40:00-06:00"
+  },
+  {
+   "id": "tradeify-perps-launch",
+   "firm_id": "tradeify",
+   "plan_id": null,
+   "title": "Get 40% OFF of any Tradeify Perps account. Use code LAUNCH",
+   "discount_pct": 40,
+   "code": "LAUNCH",
+   "price_after": null,
+   "trader_types": [
+    "crypto_perps"
+   ],
+   "starts_at": null,
+   "ends_at": null,
+   "source_url": "https://tradeify.co/",
+   "checked_at": "2026-12-23T00:40:00-06:00"
+  }
+ ]
+}
