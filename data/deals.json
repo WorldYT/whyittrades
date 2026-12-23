@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T00:40:00-06:00",
+ "generated_at": "2026-12-22T18:40:00-06:00",
  "updated_by": "whyittrades",
  "deals": [
   {
@@ -19,7 +19,7 @@
    "starts_at": null,
    "ends_at": null,
    "source_url": "https://myfundedfutures.com/",
-   "checked_at": "2026-12-23T00:40:00-06:00"
+   "checked_at": "2026-12-22T18:40:00-06:00"
   },
   {
    "id": "mfp-elite-5k-sale",
@@ -36,7 +36,7 @@
    "starts_at": null,
    "ends_at": null,
    "source_url": "https://myfundedperpetuals.com/",
-   "checked_at": "2026-12-23T00:40:00-06:00"
+   "checked_at": "2026-12-22T18:40:00-06:00"
   },
   {
    "id": "tradeify-perps-launch",
@@ -52,7 +52,7 @@
    "starts_at": null,
    "ends_at": null,
    "source_url": "https://tradeify.co/",
-   "checked_at": "2026-12-23T00:40:00-06:00"
+   "checked_at": "2026-12-22T18:40:00-06:00"
   }
  ]
 }

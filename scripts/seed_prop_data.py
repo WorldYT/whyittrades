@@ -6,7 +6,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 CT = ZoneInfo("America/Chicago")
-NOW = datetime(2026, 12, 23, 0, 40, tzinfo=CT).isoformat()
+NOW = datetime(2026, 12, 22, 18, 40, tzinfo=CT).isoformat()
 ROOT = os.path.join(os.path.dirname(__file__), "..", "data")
 
 NONE_AFF = {

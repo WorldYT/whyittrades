@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const W = window.WIT;
-  const { $, esc, newest, money, dash, fmtDT } = W;
+  const { $, esc, money, dash, fmtDT, label, when } = W;
   let FIRMS = null, DEALS = null, NEWS = null;
   let trader = "intraday_futures", firmFilter = "", topicFilter = "", sortKey = "price", sortDir = 1;
 
@@ -39,7 +39,7 @@
     }
     $("news-feed").innerHTML = items.map((n) => {
       const firms = (n.firm_ids || []).map((id) => firmById(id)?.name || id).join(", ");
-      return '<details class="news-row"><summary><time datetime="' + esc(n.published_at) + '">' + esc(fmtDT(new Date(n.published_at))) + '</time><div><span class="tag">' + esc(firms) + " · " + esc(n.topic) + "</span><div>" + esc(n.title) + '</div><div class="src">' + esc(n.source) + "</div></div></summary>" +
+      return '<details class="news-row"><summary><time datetime="' + esc(n.published_at) + '">' + esc(fmtDT(new Date(n.published_at))) + '</time><div><span class="tag">' + esc(firms) + " · " + esc(label(n.topic)) + "</span><div>" + esc(n.title) + '</div><div class="src">' + esc(n.source) + "</div></div></summary>" +
         (n.our_read ? '<p class="muted"><b>Our read.</b> ' + esc(n.our_read) + "</p>" : "") +
         '<p><a href="' + esc(n.url) + '">Source</a></p></details>';
     }).join("");
@@ -81,8 +81,8 @@
         const price = r.deal?.price_after ?? r.plan.price;
         const stale = r.deal ? staleDeal(r.deal) : (r.plan.checked_at && (Date.now() - new Date(r.plan.checked_at) > 7 * 86400000));
         const disc = r.deal ? ((r.deal.discount_pct != null ? r.deal.discount_pct + "% " : "") + (r.deal.code || r.deal.title || "Published offer")) : "—";
-        return '<tr class="clk" data-i="' + i + '"><td>' + esc(r.firm.name) + (r.firm.affiliate?.status === "hold" ? '<small>Affiliate hold</small>' : "") + "</td><td>" + esc(r.plan.name) + "</td><td>" + (r.plan.account_size != null ? "$" + Number(r.plan.account_size).toLocaleString("en-US") : "—") + "</td><td>" + esc(money(price, r.plan.currency)) + (stale ? '<small class="deal-note">Check current price</small>' : "") + "</td><td>" + esc(disc) + "</td><td>" + esc(dash(r.plan.drawdown_type)) + "</td><td>" + (r.plan.daily_loss_pct != null ? r.plan.daily_loss_pct + "%" : "—") + "</td><td>" + esc(dash(r.plan.news_trading)) + "</td><td>" + (r.plan.payout_split_pct != null ? r.plan.payout_split_pct + "%" : "—") + "</td><td>" + esc(r.plan.checked_at ? fmtDT(new Date(r.plan.checked_at)) : "—") + '</td><td><a href="' + esc(link.href) + '" target="_blank" rel="' + (link.affiliate ? "sponsored noopener noreferrer" : "noopener noreferrer") + '">' + (link.affiliate ? "Affiliate link" : "View firm") + "</a>" + (link.affiliate ? '<small class="aff-label">affiliate link</small>' : "") + "</td></tr>" +
-          '<tr class="detail" hidden data-d="' + i + '"><td colspan="11"><p>' + esc(r.plan.notes || r.firm.notes || "") + '</p><p class="src">Rules: <a href="' + esc(r.plan.source_url || r.firm.rules_url || r.firm.site_url) + '">source</a> · checked ' + esc(r.plan.checked_at || "—") + (r.deal ? ' · Deal source: <a href="' + esc(r.deal.source_url) + '">' + esc(r.deal.title) + "</a>" : "") + "</p></td></tr>";
+        return '<tr class="clk" data-i="' + i + '"><td>' + esc(r.firm.name) + (r.firm.affiliate?.status === "hold" ? '<small>Affiliate hold</small>' : "") + "</td><td>" + esc(r.plan.name) + "</td><td>" + (r.plan.account_size != null ? "$" + Number(r.plan.account_size).toLocaleString("en-US") : "—") + "</td><td>" + esc(money(price, r.plan.currency)) + (stale ? '<small class="deal-note">Check current price</small>' : "") + "</td><td>" + esc(disc) + "</td><td>" + esc(label(r.plan.drawdown_type)) + "</td><td>" + (r.plan.daily_loss_pct != null ? r.plan.daily_loss_pct + "%" : "—") + "</td><td>" + esc(label(r.plan.news_trading)) + "</td><td>" + (r.plan.payout_split_pct != null ? r.plan.payout_split_pct + "%" : "—") + "</td><td>" + esc(when(r.plan.checked_at, true)) + '</td><td><a href="' + esc(link.href) + '" target="_blank" rel="' + (link.affiliate ? "sponsored noopener noreferrer" : "noopener noreferrer") + '">' + (link.affiliate ? "Affiliate link" : "View firm") + "</a>" + (link.affiliate ? '<small class="aff-label">affiliate link</small>' : "") + "</td></tr>" +
+          '<tr class="detail" hidden data-d="' + i + '"><td colspan="11"><p>' + esc(r.plan.notes || r.firm.notes || "") + '</p><p class="src">Rules: <a href="' + esc(r.plan.source_url || r.firm.rules_url || r.firm.site_url) + '">source</a> · checked ' + esc(when(r.plan.checked_at)) + (r.deal ? ' · Deal source: <a href="' + esc(r.deal.source_url) + '">' + esc(r.deal.title) + "</a>" : "") + "</p></td></tr>";
       }).join("") + "</tbody></table></div>";
     $("deals-table").querySelectorAll("tr.clk").forEach((tr) => {
       tr.addEventListener("click", (e) => {
@@ -98,7 +98,7 @@
     $("matrix").innerHTML = '<div class="table-scroll"><table><thead><tr><th>Firm</th><th>Markets</th><th>Best for</th><th>Pass stats</th></tr></thead><tbody>' +
       firms.map((f) => {
         const stats = (f.published_stats || []).length ? f.published_stats.map((s) => s.value_pct + "% " + s.label).join("; ") : "Not disclosed by firm";
-        return "<tr><td>" + esc(f.name) + "</td><td>" + esc((f.markets || []).join(", ")) + "</td><td>" + esc((f.fit_tags || []).join(", ")) + "</td><td>" + esc(stats) + "</td></tr>";
+        return "<tr><td>" + esc(f.name) + "</td><td>" + esc((f.markets || []).map(label).join(", ")) + "</td><td>" + esc((f.fit_tags || []).map(label).join(", ")) + "</td><td>" + esc(stats) + "</td></tr>";
       }).join("") + "</tbody></table></div>";
   }
 
@@ -116,7 +116,7 @@
     const firms = FIRMS?.firms || [];
     $("firm-filter").innerHTML = '<option value="">All firms</option>' + firms.map((f) => '<option value="' + esc(f.id) + '">' + esc(f.name) + "</option>").join("");
     renderNews(); renderDeals(); renderMatrix();
-    const live = await newest("live.json");
+    const live = await W.newest("live.json");
     W.setFresh(live); W.renderTape(live);
   }
   main();

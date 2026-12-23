@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const W = window.WIT;
-  const { $, esc, newest, money, dash } = W;
+  const { $, esc, money, label, when } = W;
 
   const QS = [
     { key: "m", title: "Primary market", opts: ["Index futures (ES/NQ)", "Forex/CFDs", "Crypto perpetuals", "Stocks/options", "Mixed"] },
@@ -54,7 +54,7 @@
     if (want.some((m) => markets.includes(m))) { score += 8; reasons.push("Market listed by the firm"); }
     const ddWant = DD_MAP[ans.d];
     if (plan.drawdown_type && plan.drawdown_type === ddWant) { score += 6; reasons.push("Drawdown type matches"); }
-    else if (plan.drawdown_type) { score -= 2; reasons.push("Drawdown type differs (" + plan.drawdown_type + ")"); }
+    else if (plan.drawdown_type) { score -= 2; reasons.push("Drawdown type differs (" + label(plan.drawdown_type) + ")"); }
     if (ans.s === 2 && plan.news_trading === "banned") { score -= 6; reasons.push("News trading banned; NY open sits on US data times"); }
     else if (plan.news_trading === "allowed") { score += 3; reasons.push("News trading allowed"); }
     else if (plan.news_trading === "restricted") { reasons.push("News trading restricted"); }
@@ -116,11 +116,11 @@
         const link = W.firmLink(s.firm);
         const diff = difficulty(s.plan);
         const stats = (s.firm.published_stats || []).length
-          ? s.firm.published_stats.map((st) => esc(st.label) + ": <b>" + st.value_pct + "%</b> · <a href=\"" + esc(st.source_url) + "\">source</a> · " + esc(st.checked_at)).join("<br>")
+          ? s.firm.published_stats.map((st) => esc(st.label) + ": <b>" + st.value_pct + "%</b> · <a href=\"" + esc(st.source_url) + "\">source</a> · " + esc(when(st.checked_at))).join("<br>")
           : "Not disclosed by firm";
         return '<article class="fit"><h3>' + esc(s.firm.name) + " · " + esc(s.plan.name) + "</h3><p>Fit score " + s.score + "</p><ul>" + s.reasons.map((r) => "<li>" + esc(r) + "</li>").join("") +
-          "</ul><p>Drawdown " + esc(dash(s.plan.drawdown_type)) + " · daily loss " + (s.plan.daily_loss_pct != null ? s.plan.daily_loss_pct + "%" : "—") + " · news " + esc(dash(s.plan.news_trading)) + " · overnight " + esc(dash(s.plan.overnight_holding)) + " · price " + esc(money(s.plan.price, s.plan.currency)) +
-          '</p><p class="src">Rules source: <a href="' + esc(s.plan.source_url) + '">link</a> · checked ' + esc(s.plan.checked_at) + "</p>" +
+          "</ul><p>Drawdown " + esc(label(s.plan.drawdown_type)) + " · daily loss " + (s.plan.daily_loss_pct != null ? s.plan.daily_loss_pct + "%" : "—") + " · news " + esc(label(s.plan.news_trading)) + " · overnight " + esc(label(s.plan.overnight_holding)) + " · price " + esc(money(s.plan.price, s.plan.currency)) +
+          '</p><p class="src">Rules source: <a href="' + esc(s.plan.source_url) + '">link</a> · checked ' + esc(when(s.plan.checked_at)) + "</p>" +
           "<p><b>Firm-published pass stats.</b> " + stats + "</p>" +
           "<p><b>Rule difficulty, not a prediction:</b> " + esc(diff.label) + (diff.used ? " (" + diff.score.toFixed(2) + ")" : "") + "</p>" +
           '<div class="formula">' + (diff.parts.length ? diff.parts.map(esc).join("<br>") : "No published numeric inputs for the formula.") + "<br>Index = target/drawdown + daily-loss tightness + min-days×0.15 + consistency. Low &lt; 1.6, Medium &lt; 2.6, else High.</div>" +
@@ -155,7 +155,7 @@
     parseHash();
     if (complete()) renderResults();
     else { step = QS.findIndex((q) => ans[q.key] == null); if (step < 0) step = 0; renderStep(); }
-    const live = await newest("live.json");
+    const live = await W.newest("live.json");
     W.setFresh(live); W.renderTape(live);
   }
   main();

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T00:40:00-06:00",
+ "generated_at": "2026-12-22T18:40:00-06:00",
  "updated_by": "whyittrades",
  "firms": [
   {
@@ -28,7 +28,7 @@
      "overnight_holding": "restricted",
      "payout_split_pct": 80,
      "source_url": "https://ftmo.com/en/comparison-table/",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Comparison table: 2-Step profit target 10% then 5%, max daily loss 5%, max loss 10% static, 4 min days, rewards 80%. News and overnight restrictions apply to the Standard FTMO Account, not the evaluation. Size-level fees were not copied because the official price grid was not fully readable on the pages checked; the comparison table says 2-Step starts from \u20ac89."
     },
     {
@@ -47,7 +47,7 @@
      "overnight_holding": "restricted",
      "payout_split_pct": 90,
      "source_url": "https://ftmo.com/en/trading-objectives/",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "1-Step: 10% profit target, 3% max daily loss, 10% end-of-day trailing max loss, 50% consistency. Comparison table lists 90% rewards and no minimum trading days. Starts from \u20ac79."
     }
    ],
@@ -93,7 +93,7 @@
      "overnight_holding": "allowed",
      "payout_split_pct": 80,
      "source_url": "https://fundednext.com/cfds/stellar-2-step",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Official page: Phase 1 target 8%, Phase 2 5%, daily loss 5%, max loss 10% static, 5 min days per phase, news and weekend holding allowed. Key-features table lists reward share up to 80%. The same page also advertises up to 95% with options. Price $59.99 for the $6K account."
     }
    ],
@@ -137,7 +137,7 @@
      "overnight_holding": null,
      "payout_split_pct": null,
      "source_url": "https://the5ers.com/",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Homepage program table: 2 Steps, unlimited duration, max loss 10%, max daily loss 3%, step targets 10% then 5%, price $89. Account size for that $89 row was not labeled in the fetched page, so account_size stays null. Drawdown type, news, overnight, and payout split were not stated in the fetched table."
     }
    ],
@@ -181,7 +181,7 @@
      "overnight_holding": null,
      "payout_split_pct": null,
      "source_url": "https://tradeify.co/",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Homepage for the $50,000 Select evaluation: profit target $3,000 (6%), trailing max drawdown EOD $2,000 (4%), daily loss limit none, consistency 40%. Price widgets on the fetched page were ambiguous, so price stays null. Homepage also advertised 40% off Tradeify Perps with code LAUNCH."
     }
    ],
@@ -225,7 +225,7 @@
      "overnight_holding": null,
      "payout_split_pct": 80,
      "source_url": "https://myfundedfutures.com/",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Homepage: Signature 5K profit target $500, static max loss $250, no daily loss, no consistency, 1 day to pass, sim-funded split 80%. Promotional price $62.50 shown beside $125."
     },
     {
@@ -244,7 +244,7 @@
      "overnight_holding": null,
      "payout_split_pct": 90,
      "source_url": "https://myfundedfutures.com/",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Homepage Rapid card: days to pass 2, profit target 3,000, max drawdown 2,000, sim-funded split 90/10, drawdown type Intraday. The $50K size is the worked example on the same page. Promotional price $125 shown beside $209."
     }
    ],
@@ -253,13 +253,13 @@
      "label": "of all evaluation participants completed the required objectives and advanced beyond the evaluation stage",
      "value_pct": 19.97,
      "source_url": "https://myfundedfutures.com/",
-     "checked_at": "2026-12-23T00:40:00-06:00"
+     "checked_at": "2026-12-22T18:40:00-06:00"
     },
     {
      "label": "of participants who reached the simulated Funded Stage earned at least one payout",
      "value_pct": 39.2,
      "source_url": "https://myfundedfutures.com/",
-     "checked_at": "2026-12-23T00:40:00-06:00"
+     "checked_at": "2026-12-22T18:40:00-06:00"
     }
    ],
    "fit_tags": [
@@ -303,7 +303,7 @@
      "overnight_holding": "allowed",
      "payout_split_pct": 90,
      "source_url": "https://myfundedperpetuals.com/",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Homepage Elite $5,000 card: profit target 10%, max drawdown 5% static, daily loss 3%, consistency none, profit split up to 90%. Sale price $43, list price $58. Docs: news restriction applies to funded accounts; evaluations have no minimum days. Crypto, stocks, commodities, indices trade 24/7."
     }
    ],
@@ -348,7 +348,7 @@
      "overnight_holding": null,
      "payout_split_pct": 80,
      "source_url": "https://takeprofittrader.com/",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Homepage: 3 days to pass test, PRO split 80/20, PRO+ 90/10, news rule none on Test and Yes on PRO/PRO+. Account prices rendered as placeholders on the fetched page, so price and dollar targets stay null. PRO account one-time $130 fee is published separately from the test price."
     }
    ],
@@ -357,7 +357,7 @@
      "label": "of currently registered users successfully passed a trading test, 1 Jan 2023 \u2013 31 Aug 2023",
      "value_pct": 20.37,
      "source_url": "https://takeprofittrader.com/",
-     "checked_at": "2026-12-23T00:40:00-06:00"
+     "checked_at": "2026-12-22T18:40:00-06:00"
     }
    ],
    "fit_tags": [
@@ -399,7 +399,7 @@
      "overnight_holding": null,
      "payout_split_pct": null,
      "source_url": "https://apextraderfunding.com/",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Homepage lists EOD drawdown options, one day to pass, 50% consistency, one-time fees. Account-level prices were not readable in the fetched page."
     }
    ],
@@ -442,7 +442,7 @@
      "overnight_holding": null,
      "payout_split_pct": 90,
      "source_url": "https://www.topstep.com/trading-combine",
-     "checked_at": "2026-12-23T00:40:00-06:00",
+     "checked_at": "2026-12-22T18:40:00-06:00",
      "notes": "Official Combine page: start a $50K account for $49; keep 90% of qualifying payouts; pass in as little as two days. Profit target and drawdown amounts were not listed on the fetched page, so those fields stay null."
     }
    ],

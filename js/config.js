@@ -1,7 +1,7 @@
 /* Site-wide constants. Empty strings hide the related block. */
 window.WIT_CONFIG = {
   PROP_FIRM_NEWS_URL: "",
-  YOUTUBE_URL: "",
+  YOUTUBE_URL: "https://www.youtube.com/@whyittrades",
   INSTAGRAM_URL: "https://www.instagram.com/whyittrades/",
   NEWSLETTER_URL: "",
   SUPPORT_URL: "",

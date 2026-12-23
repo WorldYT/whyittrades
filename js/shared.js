@@ -17,6 +17,7 @@
   const fmtT = (d) => new Intl.DateTimeFormat("en-US", { timeZone: CT, hour: "numeric", minute: "2-digit" }).format(d);
   const fmtDT = (d) => new Intl.DateTimeFormat("en-US", { timeZone: CT, month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }).format(d) + " CT";
   const fmtD = (d) => new Intl.DateTimeFormat("en-US", { timeZone: CT, month: "short", day: "numeric" }).format(d);
+  const fmtDY = (d) => new Intl.DateTimeFormat("en-US", { timeZone: CT, month: "short", day: "numeric", year: "numeric" }).format(d);
   const dayKey = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: CT }).format(d);
   const dayLabel = (d) => new Intl.DateTimeFormat("en-US", { timeZone: CT, weekday: "long", month: "short", day: "numeric" }).format(d);
   const dayShort = (d) => new Intl.DateTimeFormat("en-US", { timeZone: CT, weekday: "short" }).format(d);
@@ -42,10 +43,42 @@
     if (v == null || v === "") return "—";
     const n = Number(v);
     if (!isFinite(n)) return "—";
-    if (cur === "EUR") return "€" + n.toLocaleString("en-US", { maximumFractionDigits: 2 });
-    return "$" + n.toLocaleString("en-US", { maximumFractionDigits: 2 });
+    const whole = Math.abs(n - Math.round(n)) < 1e-9;
+    const opts = whole ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 };
+    return (cur === "EUR" ? "€" : "$") + n.toLocaleString("en-US", opts);
   };
+  const LABELS = {
+    static: "Static",
+    eod_trailing: "EOD Trailing",
+    intraday_trailing: "Intraday Trailing",
+    allowed: "Allowed",
+    restricted: "Restricted",
+    banned: "Banned",
+    scalper: "Scalper",
+    intraday_futures: "Intraday Futures",
+    swing_macro: "Swing/Macro",
+    crypto_perps: "Crypto Perps",
+    budget_eval: "Budget Eval",
+    rules: "Rules",
+    payouts: "Payouts",
+    pricing: "Pricing",
+    platforms: "Platforms",
+    legal: "Legal",
+    other: "Other",
+    cfd: "CFD",
+    futures: "Futures",
+    perps: "Perps",
+    crypto: "Crypto",
+    stocks: "Stocks"
+  };
+  const label = (v) => (v == null || v === "" ? "—" : (LABELS[v] || String(v).replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())));
   const dash = (v) => (v == null || v === "" ? "—" : String(v));
+  const when = (iso, withTime) => {
+    if (!iso) return "—";
+    const d = new Date(iso);
+    if (isNaN(d)) return String(iso);
+    return withTime ? fmtDT(d) : fmtDY(d);
+  };
 
   async function newest(file) {
     const t = "?t=" + Math.floor(Date.now() / 120000);
@@ -140,8 +173,8 @@
 
   window.WIT = {
     C, $, esc, CT, RM, depth, page,
-    fmtT, fmtDT, fmtD, dayKey, dayLabel, dayShort, ago,
-    pct, cls, sign, num, money, dash, newest, localJson, spark,
+    fmtT, fmtDT, fmtD, fmtDY, dayKey, dayLabel, dayShort, ago,
+    pct, cls, sign, num, money, dash, label, when, newest, localJson, spark,
     setFresh, renderTape, fillChrome, firmLink
   };
 
