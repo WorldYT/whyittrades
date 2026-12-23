@@ -1,6 +1,6 @@
 /* Site-wide constants. Empty strings hide the related block. */
 window.WIT_CONFIG = {
-  PROP_FIRM_NEWS_URL: "",
+  PROP_FIRM_NEWS_URL: "https://prop-firm-news.apps.grok.bot",
   YOUTUBE_URL: "https://www.youtube.com/@whyittrades",
   INSTAGRAM_URL: "https://www.instagram.com/whyittrades/",
   NEWSLETTER_URL: "",

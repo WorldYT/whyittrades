@@ -13,7 +13,7 @@ Info only, not financial advice. Every number carries a source and a timestamp.
 | `/quiz/` | Six-step trader type and rule-difficulty quiz |
 | `/methodology/` | Sources, quiz math, affiliate disclosure |
 
-`PROP_FIRM_NEWS_URL` in `js/config.js` is the sister-desk link. Leave it empty until Prop Firm News has a live URL.
+`PROP_FIRM_NEWS_URL` in `js/config.js` is the sister-desk link. It currently points at `https://prop-firm-news.apps.grok.bot`.
 
 ## How it updates
 

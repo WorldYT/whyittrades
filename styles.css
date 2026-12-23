@@ -291,9 +291,24 @@ button.sort[aria-sort="descending"]::after{content:" ↓"}
 .empty{color:var(--text-2);padding:16px 0;border-top:1px dashed var(--rule);font-size:13px}
 
 /* Prop hub */
-.hub{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px}
+.hub{display:grid;grid-template-columns:minmax(220px,280px) minmax(0,1fr);gap:32px}
 .hub > *{min-width:0}
 #deals-table,#matrix{min-width:0;max-width:100%}
+table.deals{width:100%;table-layout:fixed;font-size:12px}
+table.deals th,table.deals td{padding:7px 5px;vertical-align:middle;overflow:hidden}
+table.deals th:nth-child(1),table.deals td:nth-child(1){width:13%}
+table.deals th:nth-child(2),table.deals td:nth-child(2){width:15%;white-space:normal}
+table.deals th:nth-child(3),table.deals td:nth-child(3){width:8%;white-space:nowrap}
+table.deals th:nth-child(4),table.deals td:nth-child(4){width:7%;white-space:nowrap}
+table.deals th:nth-child(5),table.deals td:nth-child(5){width:7%;white-space:nowrap}
+table.deals th:nth-child(6),table.deals td:nth-child(6){width:13%;white-space:nowrap}
+table.deals th:nth-child(7),table.deals td:nth-child(7){width:6%;white-space:nowrap}
+table.deals th:nth-child(8),table.deals td:nth-child(8){width:8%;white-space:nowrap}
+table.deals th:nth-child(9),table.deals td:nth-child(9){width:6%;white-space:nowrap}
+table.deals th:nth-child(10),table.deals td:nth-child(10){width:10%;white-space:nowrap}
+table.deals th:nth-child(11),table.deals td:nth-child(11){width:7%;white-space:nowrap}
+table.deals td:nth-child(1),table.deals td:nth-child(2){font-family:var(--sans)}
+table.deals td a{white-space:nowrap}
 .news-row{grid-template-columns:88px 1fr}
 .news-row time{font:400 12px/18px var(--mono);color:var(--text-3)}
 .tag{font:500 11px/14px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
@@ -340,6 +355,8 @@ button.sort[aria-sort="descending"]::after{content:" ↓"}
   .grid12{grid-template-columns:repeat(6,minmax(0,1fr))}
   .span3,.span4,.span5,.span6,.span7,.span8{grid-column:span 6}
   .hub{grid-template-columns:1fr}
+  table.deals{table-layout:auto}
+  table.deals th,table.deals td{white-space:nowrap}
   .treemap{display:none}
   .barlist{display:block}
 }

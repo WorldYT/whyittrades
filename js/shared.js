@@ -145,7 +145,11 @@
     document.querySelectorAll("[data-pfn]").forEach((el) => {
       if (/^https:\/\//i.test(pfn)) {
         el.hidden = false;
-        if (el.tagName === "A") el.href = pfn;
+        if (el.tagName === "A") {
+          el.href = pfn;
+          el.target = "_blank";
+          el.rel = "noopener noreferrer";
+        }
       } else el.hidden = true;
     });
     const yt = (C.YOUTUBE_URL || "").trim();
