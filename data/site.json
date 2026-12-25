@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T18:22:30-06:00",
- "generated_at_ct": "Dec 24, 2026, 6:22 PM CT",
+ "generated_at": "2026-12-25T05:39:02-06:00",
+ "generated_at_ct": "Dec 25, 2026, 5:39 AM CT",
  "export": {
-  "generated_at": "2026-12-24T18:22:30-06:00",
-  "generated_at_ct": "Dec 24, 2026, 6:22 PM CT",
+  "generated_at": "2026-12-25T05:39:02-06:00",
+  "generated_at_ct": "Dec 25, 2026, 5:39 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -19,22 +19,22 @@
    },
    {
     "icon": "▲",
-    "text": "Bitcoin +3.1% to $48,454.55 versus the prior close",
+    "text": "Ether +1.79% to $1,587.9 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▲",
-    "text": "Ether +1.24% to $1,543.03 versus the prior close",
+    "text": "Bitcoin +1.37% to $49,863.1 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▲",
-    "text": "Dow +0.86% to 50,539.15 versus the prior close",
+    "text": "Dow +0.86% to 50,539.1 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "%",
-    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 87.5%; Fed maintains rate 12.5%",
+    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 87.5%; Fed maintains rate 11.5%",
     "sources": "Kalshi public trade API"
    },
    {
@@ -44,31 +44,38 @@
    },
    {
     "icon": "“",
-    "text": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins",
-    "url": "https://unchainedcrypto.com/how-two-bitcoin-address-types-could-revive-the-fight-over-satoshis-coins/?.tsrc=rss",
-    "sources": "unchainedcrypto.com"
+    "text": "Is Nvidia Stock a Buy Right Now?",
+    "url": "https://www.fool.com/investing/2026/12/25/is-nvidia-stock-a-buy-right-now/?.tsrc=rss",
+    "sources": "fool.com"
    },
    {
     "icon": "“",
-    "text": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-    "url": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/?.tsrc=rss",
-    "sources": "247wallst.com"
+    "text": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+    "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
+    "sources": "ibtimes.com"
    },
    {
     "icon": "“",
-    "text": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
-    "sources": "stocktwits.com"
+    "text": "Bitcoin crashed, but these 3 crypto projects made billions",
+    "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashed-but-these-3-crypto-projects-made-billions?.tsrc=rss",
+    "sources": "thestreet.com"
    }
   ],
-  "could_move": "The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is +3.1% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is 0% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 87.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is +1.37% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 87.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2026-12-24T18:22:30-06:00",
-  "posted_at_ct": "Dec 24, 2026, 6:22 PM CT",
+  "posted_at": "2026-12-25T05:39:02-06:00",
+  "posted_at_ct": "Dec 25, 2026, 5:39 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
+  {
+   "ticker": "NVDA",
+   "text": "NVDA +0.72% (last 141.83)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-24T12:00:00-06:00",
+   "direction": "up"
+  },
   {
    "ticker": "XLC",
    "text": "XLC +1.21% (last 118.03)",
@@ -117,50 +124,104 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-24T12:00:00-06:00",
    "direction": "up"
-  },
-  {
-   "ticker": "XLP",
-   "text": "XLP +0.72% (last 89.01)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins",
-   "url": "https://unchainedcrypto.com/how-two-bitcoin-address-types-could-revive-the-fight-over-satoshis-coins/?.tsrc=rss",
-   "source": "unchainedcrypto.com",
-   "time": "2026-12-24T18:15:00-06:00",
-   "tickers": [],
+   "title": "Is Nvidia Stock a Buy Right Now?",
+   "url": "https://www.fool.com/investing/2026/12/25/is-nvidia-stock-a-buy-right-now/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-25T05:20:03-06:00",
+   "tickers": [
+    "NVDA"
+   ],
    "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 0.63,
+     "price": 25187.15,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-24T13:15:59-06:00"
+    }
+   ]
+  },
+  {
+   "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+   "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
+   "source": "ibtimes.com",
+   "time": "2026-12-25T05:11:01-06:00",
+   "tickers": [],
+   "direction": "up",
    "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
    "related": [
     {
      "name": "Bitcoin",
      "symbol": "BTC-USD",
-     "change_pct": 3.1,
-     "price": 48454.55,
+     "change_pct": 1.37,
+     "price": 49863.1,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-24T15:08:27-06:00"
+     "as_of": "2026-12-25T02:44:26-06:00"
     },
     {
      "name": "Ether",
      "symbol": "ETH-USD",
-     "change_pct": 1.24,
-     "price": 1543.03,
+     "change_pct": 1.79,
+     "price": 1587.9,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-24T15:08:26-06:00"
+     "as_of": "2026-12-25T02:44:26-06:00"
     }
    ]
   },
   {
-   "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-   "url": "https://247wallst.com/personal-finance/2026/12/24/a-62-year-old-retiree-lost-80565-on-500000-in-stocks-and-bonds-in-2022-the-same-retiree-with-10-in-gold-lost-7670-less-and-his-gold-has-nearly-doubled-since/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2026-12-24T17:53:00-06:00",
+   "title": "Bitcoin crashed, but these 3 crypto projects made billions",
+   "url": "https://www.thestreet.com/crypto/markets/bitcoin-crashed-but-these-3-crypto-projects-made-billions?.tsrc=rss",
+   "source": "thestreet.com",
+   "time": "2026-12-25T05:00:00-06:00",
+   "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
+   "related": [
+    {
+     "name": "Bitcoin",
+     "symbol": "BTC-USD",
+     "change_pct": 1.37,
+     "price": 49863.1,
+     "kind": "crypto",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-25T02:44:26-06:00"
+    },
+    {
+     "name": "Ether",
+     "symbol": "ETH-USD",
+     "change_pct": 1.79,
+     "price": 1587.9,
+     "kind": "crypto",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-25T02:44:26-06:00"
+    }
+   ]
+  },
+  {
+   "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+   "url": "https://www.fool.com/investing/2026/12/25/4-stocks-with-50-upside-buy-before-2027-wall-street/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-25T04:32:01-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
+   "source": "Investing.com",
+   "time": "2026-12-25T04:18:56-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
@@ -177,22 +238,42 @@
    ]
   },
   {
-   "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
-   "source": "stocktwits.com",
-   "time": "2026-12-24T17:48:01-06:00",
+   "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
+   "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
+   "source": "Investing.com",
+   "time": "2026-12-25T01:05:04-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
+   "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
+   "source": "Investing.com",
+   "time": "2026-12-24T23:38:58-06:00",
    "tickers": [],
    "direction": "up",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
-   "source": "stocktwits.com",
-   "time": "2026-12-24T17:27:17-06:00",
+   "title": "Why is Japan Tobacco stock rising today?",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+   "source": "Investing.com",
+   "time": "2026-12-24T23:32:11-06:00",
    "tickers": [],
-   "direction": "down",
+   "direction": "up",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+   "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+   "source": "CNBC",
+   "time": "2026-12-24T23:23:17-06:00",
+   "tickers": [],
+   "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
    "related": [
     {
@@ -210,7 +291,7 @@
    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
    "source": "CNBC",
-   "time": "2026-12-24T17:09:22-06:00",
+   "time": "2026-12-24T18:22:25-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
@@ -218,72 +299,22 @@
     {
      "name": "Bitcoin",
      "symbol": "BTC-USD",
-     "change_pct": 3.1,
-     "price": 48454.55,
+     "change_pct": 1.37,
+     "price": 49863.1,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-24T15:08:27-06:00"
+     "as_of": "2026-12-25T02:44:26-06:00"
     },
     {
      "name": "Ether",
      "symbol": "ETH-USD",
-     "change_pct": 1.24,
-     "price": 1543.03,
+     "change_pct": 1.79,
+     "price": 1587.9,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-24T15:08:26-06:00"
+     "as_of": "2026-12-25T02:44:26-06:00"
     }
    ]
-  },
-  {
-   "title": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
-   "url": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-24T15:54:52-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": 0.63,
-     "price": 25187.15,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-24T13:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-24T15:42:16-06:00",
-   "tickers": [],
-   "direction": "up",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%",
-   "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036",
-   "source": "Investing.com",
-   "time": "2026-12-24T15:30:06-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Colombia stocks higher at close of trade; COLCAP up 1.02%",
-   "url": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-102-5104035",
-   "source": "Investing.com",
-   "time": "2026-12-24T15:25:06-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
   },
   {
    "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
@@ -314,65 +345,55 @@
      "as_of": "2026-12-24T12:44:59-06:00"
     }
    ]
-  },
-  {
-   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-   "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-   "source": "CNBC",
-   "time": "2026-12-24T10:44:04-06:00",
-   "tickers": [],
-   "direction": "up",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
   }
  ],
- "news_fetched_at": "2026-12-24T18:22:30-06:00",
- "news_fetched_at_ct": "Dec 24, 2026, 6:22 PM CT",
+ "news_fetched_at": "2026-12-25T05:39:02-06:00",
+ "news_fetched_at_ct": "Dec 25, 2026, 5:39 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 46850.0,
-   "resistance": 49926.29,
-   "last": 48462.07,
+   "support": 47987.78,
+   "resistance": 50184.51,
+   "last": 49865.68,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-24T15:08:36-06:00",
+   "as_of": "2026-12-25T02:44:31-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1512.6,
+   "support": 1525.01,
    "resistance": 1602.44,
-   "last": 1543.03,
+   "last": 1587.24,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-24T15:08:36-06:00",
+   "as_of": "2026-12-25T02:44:31-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 58.67,
+   "support": 59.56,
    "resistance": 62.19,
-   "last": 60.13,
+   "last": 61.92,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-24T15:08:36-06:00",
+   "as_of": "2026-12-25T02:44:31-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.77,
+   "support": 0.7833,
    "resistance": 0.8247,
-   "last": 0.7968,
+   "last": 0.819,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-24T15:08:36-06:00",
+   "as_of": "2026-12-25T02:44:31-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
    "support": 0.04901,
    "resistance": 0.05155,
-   "last": 0.04941,
+   "last": 0.05064,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-24T15:08:36-06:00",
+   "as_of": "2026-12-25T02:44:31-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
