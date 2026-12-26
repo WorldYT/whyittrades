@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T00:13:48-06:00",
- "generated_at_ct": "Dec 26, 2026, 12:13 AM CT",
+ "generated_at": "2026-12-26T08:58:32-06:00",
+ "generated_at_ct": "Dec 26, 2026, 8:58 AM CT",
  "export": {
-  "generated_at": "2026-12-26T00:13:48-06:00",
-  "generated_at_ct": "Dec 26, 2026, 12:13 AM CT",
+  "generated_at": "2026-12-26T08:58:32-06:00",
+  "generated_at_ct": "Dec 26, 2026, 8:58 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -18,13 +18,13 @@
     "sources": "Yahoo Finance"
    },
    {
-    "icon": "▲",
-    "text": "Ether +2.07% to $1,592.28 versus the prior close",
+    "icon": "▼",
+    "text": "Bitcoin -1.42% to $49,146.4 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
-    "icon": "▲",
-    "text": "Bitcoin +1.7% to $50,025.37 versus the prior close",
+    "icon": "▼",
+    "text": "Ether -1.39% to $1,565.8 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -44,43 +44,36 @@
    },
    {
     "icon": "“",
-    "text": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-    "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-    "sources": "CNBC"
-   },
-   {
-    "icon": "“",
-    "text": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
-    "url": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
+    "text": "Marvell Technology Stock Has Soared 80% in 2026. This Is Where the Stock Will Be at the End of 2027.",
+    "url": "https://www.fool.com/investing/2026/12/26/marvell-technology-stock-has-soared-80-in-2026-this-is-where-the-stock-will-be-at-the-end-of-2027/?.tsrc=rss",
     "sources": "fool.com"
    },
    {
     "icon": "“",
-    "text": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
-    "url": "https://finance.yahoo.com/media-advertising/articles/amazon-stock-rewriting-digital-advertising-051035525.html?.tsrc=rss",
-    "sources": "Yahoo Finance"
+    "text": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money",
+    "url": "https://247wallst.com/investing/2026/12/26/a-trump-white-house-veteran-bought-anthropic-stock-at-the-ipo-and-nearly-doubled-his-money/?.tsrc=rss",
+    "sources": "247wallst.com"
+   },
+   {
+    "icon": "“",
+    "text": "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.",
+    "url": "https://www.fool.com/investing/2026/12/26/will-stock-market-crash-under-donald-trump-in-2027-history-weighs-in-with-unpleasant-answer/?.tsrc=rss",
+    "sources": "fool.com"
    }
   ],
   "could_move": "The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is 0% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2026-12-26T00:13:48-06:00",
-  "posted_at_ct": "Dec 26, 2026, 12:13 AM CT",
+  "posted_at": "2026-12-26T08:58:32-06:00",
+  "posted_at_ct": "Dec 26, 2026, 8:58 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
   {
-   "ticker": "NVDA",
-   "text": "NVDA +0.72% (last 141.83)",
+   "ticker": "GS",
+   "text": "GS +0.44% (last 819.19)",
    "source": "Yahoo Finance",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
-  },
-  {
-   "ticker": "AMZN",
-   "text": "AMZN +0.36% (last 274.21)",
-   "source": "Yahoo Finance",
-   "as_of": "2026-12-24T12:00:01-06:00",
+   "as_of": "2026-12-24T12:00:02-06:00",
    "direction": "up"
   },
   {
@@ -124,9 +117,78 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-24T12:00:00-06:00",
    "direction": "up"
+  },
+  {
+   "ticker": "XLU",
+   "text": "XLU +0.78% (last 43.69)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-24T12:00:00-06:00",
+   "direction": "up"
   }
  ],
  "news": [
+  {
+   "title": "Marvell Technology Stock Has Soared 80% in 2026. This Is Where the Stock Will Be at the End of 2027.",
+   "url": "https://www.fool.com/investing/2026/12/26/marvell-technology-stock-has-soared-80-in-2026-this-is-where-the-stock-will-be-at-the-end-of-2027/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-26T08:26:01-06:00",
+   "tickers": [],
+   "direction": "up",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money",
+   "url": "https://247wallst.com/investing/2026/12/26/a-trump-white-house-veteran-bought-anthropic-stock-at-the-ipo-and-nearly-doubled-his-money/?.tsrc=rss",
+   "source": "247wallst.com",
+   "time": "2026-12-26T08:22:26-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.",
+   "url": "https://www.fool.com/investing/2026/12/26/will-stock-market-crash-under-donald-trump-in-2027-history-weighs-in-with-unpleasant-answer/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-26T08:21:02-06:00",
+   "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+   "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+   "source": "CNBC",
+   "time": "2026-12-26T07:56:32-06:00",
+   "tickers": [
+    "GS"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 0.0,
+     "price": 5.028,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-24T13:59:54-06:00"
+    }
+   ]
+  },
+  {
+   "title": "When Should You Sell a Stock? 5 Signs It's Time to Move On in 2027",
+   "url": "https://www.fool.com/investing/2026/12/26/when-should-you-sell-a-stock-5-signs-it-s-time-to-move-on-in-2027/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-26T07:52:01-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
   {
    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
    "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
@@ -146,60 +208,6 @@
      "as_of": "2026-12-24T13:59:54-06:00"
     }
    ]
-  },
-  {
-   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
-   "url": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-25T23:24:02-06:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": 0.63,
-     "price": 25187.15,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-24T13:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
-   "url": "https://finance.yahoo.com/media-advertising/articles/amazon-stock-rewriting-digital-advertising-051035525.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "2026-12-25T23:10:35-06:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Gold Recycling Market Size to Reach USD 1.94 Billion by 2033, Growing at 5.5% CAGR as Gold Price Volatility and Compliance-Driven Traceability Fuel Secondary Recovery - Verified Market Research",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-recycling-market-size-reach-043100651.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "2026-12-25T22:31:00-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Five Grandchildren Found a 1-Ounce Gold Coin in Their Christmas Stockings in 2005, When Gold Was $500. Their 88-Year-Old Grandfather’s Gift Is Now Worth About $18,288",
-   "url": "https://247wallst.com/personal-finance/2026/12/25/five-grandchildren-found-a-1-ounce-gold-coin-in-their-christmas-stockings-in-2005-when-gold-was-500-their-88-year-old-grandfathers-gift-is-now-worth-about-18288/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2026-12-25T22:22:00-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
   },
   {
    "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
@@ -273,81 +281,71 @@
     {
      "name": "Bitcoin",
      "symbol": "BTC-USD",
-     "change_pct": 1.7,
-     "price": 50025.37,
+     "change_pct": -1.42,
+     "price": 49146.4,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-25T19:37:36-06:00"
+     "as_of": "2026-12-26T02:20:52-06:00"
     },
     {
      "name": "Ether",
      "symbol": "ETH-USD",
-     "change_pct": 2.07,
-     "price": 1592.28,
+     "change_pct": -1.39,
+     "price": 1565.8,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-25T19:37:34-06:00"
+     "as_of": "2026-12-26T02:20:53-06:00"
     }
    ]
-  },
-  {
-   "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
-   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "2026-12-24T12:39:51-06:00",
-   "tickers": [],
-   "direction": "up",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
   }
  ],
- "news_fetched_at": "2026-12-26T00:13:48-06:00",
- "news_fetched_at_ct": "Dec 26, 2026, 12:13 AM CT",
+ "news_fetched_at": "2026-12-26T08:58:32-06:00",
+ "news_fetched_at_ct": "Dec 26, 2026, 8:58 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 49089.92,
+   "support": 48705.32,
    "resistance": 50681.33,
-   "last": 50039.7,
+   "last": 49150.04,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T19:37:43-06:00",
+   "as_of": "2026-12-26T02:21:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1557.0,
+   "support": 1550.77,
    "resistance": 1624.4,
-   "last": 1592.7,
+   "last": 1566.44,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T19:37:43-06:00",
+   "as_of": "2026-12-26T02:21:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 60.56,
+   "support": 59.51,
    "resistance": 62.65,
-   "last": 61.48,
+   "last": 59.84,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T19:37:43-06:00",
+   "as_of": "2026-12-26T02:21:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.8055,
+   "support": 0.7979,
    "resistance": 0.8323,
-   "last": 0.8196,
+   "last": 0.8048,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T19:37:43-06:00",
+   "as_of": "2026-12-26T02:21:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04958,
+   "support": 0.04884,
    "resistance": 0.05135,
-   "last": 0.05034,
+   "last": 0.04925,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T19:37:43-06:00",
+   "as_of": "2026-12-26T02:21:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
