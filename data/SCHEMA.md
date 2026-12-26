@@ -1,6 +1,6 @@
 # site.json contract
 
-`app.js` reads `data/site.json` (headlines, brief, reels), `data/live.json` (quotes, Fed odds, calendar, ranges) and `data/charts.json`. The scheduled jobs rebuild them: `scripts/fetch_live.py` about every 30 minutes, `scripts/fetch_editorial.py` six times a day.
+The site reads `data/site.json` (headlines, brief, reels), `data/live.json` (quotes, Fed odds, calendar, ranges) and `data/charts.json`. Prop Firm Edge and the quiz also read `data/prop_firms.json`, `data/deals.json`, and `data/prop_news.json`. The scheduled jobs rebuild them: `scripts/fetch_live.py` about every 30 minutes, `scripts/fetch_editorial.py` six times a day.
 
 Headline `title` values are copied from the feed. `why` is a keyword template with no extra figures. `possible_direction` / `direction` is a keyword lean, not a call.
 

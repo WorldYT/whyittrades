@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-22T18:40:00-06:00",
+ "updated_by": "whyittrades",
+ "firms": [
+  {
+   "id": "ftmo",
+   "name": "FTMO",
+   "markets": [
+    "cfd"
+   ],
+   "site_url": "https://ftmo.com/",
+   "rules_url": "https://ftmo.com/en/trading-objectives/",
+   "plans": [
+    {
+     "id": "ftmo-2step",
+     "name": "FTMO Challenge: 2-Step",
+     "account_size": null,
+     "price": null,
+     "currency": "EUR",
+     "profit_target_pct": 10,
+     "max_drawdown_pct": 10,
+     "drawdown_type": "static",
+     "daily_loss_pct": 5,
+     "min_trading_days": 4,
+     "consistency_rule": null,
+     "news_trading": "restricted",
+     "overnight_holding": "restricted",
+     "payout_split_pct": 80,
+     "source_url": "https://ftmo.com/en/comparison-table/",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Comparison table: 2-Step profit target 10% then 5%, max daily loss 5%, max loss 10% static, 4 min days, rewards 80%. News and overnight restrictions apply to the Standard FTMO Account, not the evaluation. Size-level fees were not copied because the official price grid was not fully readable on the pages checked; the comparison table says 2-Step starts from \u20ac89."
+    },
+    {
+     "id": "ftmo-1step",
+     "name": "FTMO Challenge: 1-Step",
+     "account_size": null,
+     "price": null,
+     "currency": "EUR",
+     "profit_target_pct": 10,
+     "max_drawdown_pct": 10,
+     "drawdown_type": "eod_trailing",
+     "daily_loss_pct": 3,
+     "min_trading_days": null,
+     "consistency_rule": "Best day at most 50% of total profit",
+     "news_trading": "restricted",
+     "overnight_holding": "restricted",
+     "payout_split_pct": 90,
+     "source_url": "https://ftmo.com/en/trading-objectives/",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "1-Step: 10% profit target, 3% max daily loss, 10% end-of-day trailing max loss, 50% consistency. Comparison table lists 90% rewards and no minimum trading days. Starts from \u20ac79."
+    }
+   ],
+   "fit_tags": [
+    "scalper",
+    "swing_macro",
+    "budget_eval"
+   ],
+   "affiliate": {
+    "program_url": "https://ftmo.com/en/affiliate-programme/",
+    "status": "none",
+    "url": null,
+    "code": null,
+    "commission_note": "No approved affiliate program on file.",
+    "cookie_note": "not stated"
+   },
+   "notes": "CFD evaluation firm. Official pages checked 23 Dec 2026.",
+   "published_stats": []
+  },
+  {
+   "id": "fundednext",
+   "name": "FundedNext",
+   "markets": [
+    "cfd",
+    "futures"
+   ],
+   "site_url": "https://fundednext.com/",
+   "rules_url": "https://fundednext.com/cfds/stellar-2-step",
+   "plans": [
+    {
+     "id": "fn-stellar-2step-6k",
+     "name": "Stellar 2-Step $6K",
+     "account_size": 6000,
+     "price": 59.99,
+     "currency": "USD",
+     "profit_target_pct": 8,
+     "max_drawdown_pct": 10,
+     "drawdown_type": "static",
+     "daily_loss_pct": 5,
+     "min_trading_days": 5,
+     "consistency_rule": null,
+     "news_trading": "allowed",
+     "overnight_holding": "allowed",
+     "payout_split_pct": 80,
+     "source_url": "https://fundednext.com/cfds/stellar-2-step",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Official page: Phase 1 target 8%, Phase 2 5%, daily loss 5%, max loss 10% static, 5 min days per phase, news and weekend holding allowed. Key-features table lists reward share up to 80%. The same page also advertises up to 95% with options. Price $59.99 for the $6K account."
+    }
+   ],
+   "fit_tags": [
+    "swing_macro",
+    "budget_eval"
+   ],
+   "notes": "Stellar 2-Step figures read on the official challenge page.",
+   "published_stats": [],
+   "affiliate": {
+    "program_url": null,
+    "status": "none",
+    "url": null,
+    "code": null,
+    "commission_note": "No approved affiliate program on file.",
+    "cookie_note": "not stated"
+   }
+  },
+  {
+   "id": "the5ers",
+   "name": "The5ers",
+   "markets": [
+    "cfd"
+   ],
+   "site_url": "https://the5ers.com/",
+   "rules_url": "https://the5ers.com/",
+   "plans": [
+    {
+     "id": "the5ers-2step",
+     "name": "2 Steps program",
+     "account_size": null,
+     "price": 89,
+     "currency": "USD",
+     "profit_target_pct": 10,
+     "max_drawdown_pct": 10,
+     "drawdown_type": null,
+     "daily_loss_pct": 3,
+     "min_trading_days": null,
+     "consistency_rule": null,
+     "news_trading": null,
+     "overnight_holding": null,
+     "payout_split_pct": null,
+     "source_url": "https://the5ers.com/",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Homepage program table: 2 Steps, unlimited duration, max loss 10%, max daily loss 3%, step targets 10% then 5%, price $89. Account size for that $89 row was not labeled in the fetched page, so account_size stays null. Drawdown type, news, overnight, and payout split were not stated in the fetched table."
+    }
+   ],
+   "fit_tags": [
+    "swing_macro",
+    "budget_eval"
+   ],
+   "notes": "Only figures visible on the official homepage table were recorded.",
+   "published_stats": [],
+   "affiliate": {
+    "program_url": null,
+    "status": "none",
+    "url": null,
+    "code": null,
+    "commission_note": "No approved affiliate program on file.",
+    "cookie_note": "not stated"
+   }
+  },
+  {
+   "id": "tradeify",
+   "name": "Tradeify",
+   "markets": [
+    "futures"
+   ],
+   "site_url": "https://tradeify.co/",
+   "rules_url": "https://tradeify.co/",
+   "plans": [
+    {
+     "id": "tradeify-select-50k",
+     "name": "Select 1-step evaluation $50,000",
+     "account_size": 50000,
+     "price": null,
+     "currency": "USD",
+     "profit_target_pct": 6,
+     "max_drawdown_pct": 4,
+     "drawdown_type": "eod_trailing",
+     "daily_loss_pct": null,
+     "min_trading_days": null,
+     "consistency_rule": "40% consistency on the evaluation",
+     "news_trading": null,
+     "overnight_holding": null,
+     "payout_split_pct": null,
+     "source_url": "https://tradeify.co/",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Homepage for the $50,000 Select evaluation: profit target $3,000 (6%), trailing max drawdown EOD $2,000 (4%), daily loss limit none, consistency 40%. Price widgets on the fetched page were ambiguous, so price stays null. Homepage also advertised 40% off Tradeify Perps with code LAUNCH."
+    }
+   ],
+   "fit_tags": [
+    "intraday_futures",
+    "scalper"
+   ],
+   "notes": "Futures firm. Price omitted where the official page scrape was ambiguous.",
+   "published_stats": [],
+   "affiliate": {
+    "program_url": null,
+    "status": "none",
+    "url": null,
+    "code": null,
+    "commission_note": "No approved affiliate program on file.",
+    "cookie_note": "not stated"
+   }
+  },
+  {
+   "id": "myfundedfutures",
+   "name": "MyFundedFutures",
+   "markets": [
+    "futures"
+   ],
+   "site_url": "https://myfundedfutures.com/",
+   "rules_url": "https://myfundedfutures.com/",
+   "plans": [
+    {
+     "id": "mffu-signature-5k",
+     "name": "Signature 5K",
+     "account_size": 5000,
+     "price": 62.5,
+     "currency": "USD",
+     "profit_target_pct": 10,
+     "max_drawdown_pct": 5,
+     "drawdown_type": "static",
+     "daily_loss_pct": null,
+     "min_trading_days": 1,
+     "consistency_rule": null,
+     "news_trading": null,
+     "overnight_holding": null,
+     "payout_split_pct": 80,
+     "source_url": "https://myfundedfutures.com/",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Homepage: Signature 5K profit target $500, static max loss $250, no daily loss, no consistency, 1 day to pass, sim-funded split 80%. Promotional price $62.50 shown beside $125."
+    },
+    {
+     "id": "mffu-rapid-50k",
+     "name": "Rapid (example $50K)",
+     "account_size": 50000,
+     "price": 125,
+     "currency": "USD",
+     "profit_target_pct": 6,
+     "max_drawdown_pct": 4,
+     "drawdown_type": "intraday_trailing",
+     "daily_loss_pct": null,
+     "min_trading_days": 2,
+     "consistency_rule": null,
+     "news_trading": null,
+     "overnight_holding": null,
+     "payout_split_pct": 90,
+     "source_url": "https://myfundedfutures.com/",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Homepage Rapid card: days to pass 2, profit target 3,000, max drawdown 2,000, sim-funded split 90/10, drawdown type Intraday. The $50K size is the worked example on the same page. Promotional price $125 shown beside $209."
+    }
+   ],
+   "published_stats": [
+    {
+     "label": "of all evaluation participants completed the required objectives and advanced beyond the evaluation stage",
+     "value_pct": 19.97,
+     "source_url": "https://myfundedfutures.com/",
+     "checked_at": "2026-12-22T18:40:00-06:00"
+    },
+    {
+     "label": "of participants who reached the simulated Funded Stage earned at least one payout",
+     "value_pct": 39.2,
+     "source_url": "https://myfundedfutures.com/",
+     "checked_at": "2026-12-22T18:40:00-06:00"
+    }
+   ],
+   "fit_tags": [
+    "intraday_futures",
+    "scalper",
+    "budget_eval"
+   ],
+   "notes": "Program performance figures are printed on the official homepage.",
+   "affiliate": {
+    "program_url": null,
+    "status": "none",
+    "url": null,
+    "code": null,
+    "commission_note": "No approved affiliate program on file.",
+    "cookie_note": "not stated"
+   }
+  },
+  {
+   "id": "myfundedperpetuals",
+   "name": "MyFundedPerpetuals",
+   "markets": [
+    "perps",
+    "crypto"
+   ],
+   "site_url": "https://myfundedperpetuals.com/",
+   "rules_url": "https://docs.myfundedperpetuals.com/guides/challenges-and-rules",
+   "plans": [
+    {
+     "id": "mfp-elite-5k",
+     "name": "Elite $5,000 \u00b7 3% daily loss",
+     "account_size": 5000,
+     "price": 43,
+     "currency": "USD",
+     "profit_target_pct": 10,
+     "max_drawdown_pct": 5,
+     "drawdown_type": "static",
+     "daily_loss_pct": 3,
+     "min_trading_days": null,
+     "consistency_rule": null,
+     "news_trading": "restricted",
+     "overnight_holding": "allowed",
+     "payout_split_pct": 90,
+     "source_url": "https://myfundedperpetuals.com/",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Homepage Elite $5,000 card: profit target 10%, max drawdown 5% static, daily loss 3%, consistency none, profit split up to 90%. Sale price $43, list price $58. Docs: news restriction applies to funded accounts; evaluations have no minimum days. Crypto, stocks, commodities, indices trade 24/7."
+    }
+   ],
+   "fit_tags": [
+    "crypto_perps",
+    "budget_eval",
+    "scalper"
+   ],
+   "notes": "Separate company from MyFundedFutures. Pass rates from MFFU do not apply.",
+   "published_stats": [],
+   "affiliate": {
+    "program_url": null,
+    "status": "none",
+    "url": null,
+    "code": null,
+    "commission_note": "No approved affiliate program on file.",
+    "cookie_note": "not stated"
+   }
+  },
+  {
+   "id": "takeprofittrader",
+   "name": "Take Profit Trader",
+   "markets": [
+    "futures"
+   ],
+   "site_url": "https://takeprofittrader.com/",
+   "rules_url": "https://takeprofittrader.com/",
+   "plans": [
+    {
+     "id": "tpt-intraday",
+     "name": "Intraday path",
+     "account_size": null,
+     "price": null,
+     "currency": "USD",
+     "profit_target_pct": null,
+     "max_drawdown_pct": null,
+     "drawdown_type": "intraday_trailing",
+     "daily_loss_pct": null,
+     "min_trading_days": 3,
+     "consistency_rule": "Consistency rule in test: Yes",
+     "news_trading": "restricted",
+     "overnight_holding": null,
+     "payout_split_pct": 80,
+     "source_url": "https://takeprofittrader.com/",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Homepage: 3 days to pass test, PRO split 80/20, PRO+ 90/10, news rule none on Test and Yes on PRO/PRO+. Account prices rendered as placeholders on the fetched page, so price and dollar targets stay null. PRO account one-time $130 fee is published separately from the test price."
+    }
+   ],
+   "published_stats": [
+    {
+     "label": "of currently registered users successfully passed a trading test, 1 Jan 2023 \u2013 31 Aug 2023",
+     "value_pct": 20.37,
+     "source_url": "https://takeprofittrader.com/",
+     "checked_at": "2026-12-22T18:40:00-06:00"
+    }
+   ],
+   "fit_tags": [
+    "intraday_futures",
+    "scalper"
+   ],
+   "notes": "Pass statistic is the firm's own FAQ figure for that 2023 window.",
+   "affiliate": {
+    "program_url": null,
+    "status": "none",
+    "url": null,
+    "code": null,
+    "commission_note": "No approved affiliate program on file.",
+    "cookie_note": "not stated"
+   }
+  },
+  {
+   "id": "apex",
+   "name": "Apex Trader Funding",
+   "markets": [
+    "futures"
+   ],
+   "site_url": "https://apextraderfunding.com/",
+   "rules_url": "https://apextraderfunding.com/",
+   "plans": [
+    {
+     "id": "apex-new",
+     "name": "New Apex evaluation",
+     "account_size": null,
+     "price": null,
+     "currency": "USD",
+     "profit_target_pct": null,
+     "max_drawdown_pct": null,
+     "drawdown_type": null,
+     "daily_loss_pct": null,
+     "min_trading_days": 1,
+     "consistency_rule": "50% consistency",
+     "news_trading": null,
+     "overnight_holding": null,
+     "payout_split_pct": null,
+     "source_url": "https://apextraderfunding.com/",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Homepage lists EOD drawdown options, one day to pass, 50% consistency, one-time fees. Account-level prices were not readable in the fetched page."
+    }
+   ],
+   "fit_tags": [
+    "intraday_futures"
+   ],
+   "affiliate": {
+    "program_url": null,
+    "status": "do_not_promote",
+    "url": null,
+    "code": null,
+    "commission_note": "No approved affiliate program on file.",
+    "cookie_note": "not stated"
+   },
+   "notes": "Held out of rankings pending review, per the upgrade spec.",
+   "published_stats": []
+  },
+  {
+   "id": "topstep",
+   "name": "Topstep",
+   "markets": [
+    "futures"
+   ],
+   "site_url": "https://www.topstep.com/",
+   "rules_url": "https://www.topstep.com/trading-combine",
+   "plans": [
+    {
+     "id": "topstep-combine-50k",
+     "name": "Trading Combine $50K",
+     "account_size": 50000,
+     "price": 49,
+     "currency": "USD",
+     "profit_target_pct": null,
+     "max_drawdown_pct": null,
+     "drawdown_type": null,
+     "daily_loss_pct": null,
+     "min_trading_days": null,
+     "consistency_rule": null,
+     "news_trading": null,
+     "overnight_holding": null,
+     "payout_split_pct": 90,
+     "source_url": "https://www.topstep.com/trading-combine",
+     "checked_at": "2026-12-22T18:40:00-06:00",
+     "notes": "Official Combine page: start a $50K account for $49; keep 90% of qualifying payouts; pass in as little as two days. Profit target and drawdown amounts were not listed on the fetched page, so those fields stay null."
+    }
+   ],
+   "fit_tags": [
+    "intraday_futures",
+    "budget_eval"
+   ],
+   "affiliate": {
+    "program_url": null,
+    "status": "hold",
+    "url": null,
+    "code": null,
+    "commission_note": "No approved affiliate program on file.",
+    "cookie_note": "not stated"
+   },
+   "notes": "Affiliate status hold, per the upgrade spec.",
+   "published_stats": []
+  }
+ ]
+}

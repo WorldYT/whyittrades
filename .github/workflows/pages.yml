@@ -1,28 +1,62 @@
-name: Deploy GitHub Pages
+name: Publish live site
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Refresh live market data", "Refresh headlines and brief"]
+    types: [completed]
+  schedule:
+    # Hourly safety net if a refresh commit did not publish.
+    - cron: "18 * * * *"
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
-  group: pages
+  group: publish-live-site
   cancel-in-progress: true
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  publish:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
         with:
-          enablement: true
-      - uses: actions/upload-pages-artifact@v3
+          ref: main
+      - uses: actions/setup-python@v5
         with:
-          path: .
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          python-version: "3.12"
+      - name: Validate editorial and prop-firm files
+        run: |
+          python3 scripts/test_editorial.py
+          python3 scripts/test_prop_data.py
+      - name: Publish whyittrades/ on the user Pages site
+        env:
+          DEPLOY_TOKEN: ${{ secrets.PAGES_DEPLOY_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${DEPLOY_TOKEN}" ]; then
+            echo "PAGES_DEPLOY_TOKEN is not set."
+            echo "The live URL https://worldyt.github.io/whyittrades/ is the whyittrades/ folder of WorldYT/WorldYT.github.io."
+            echo "Project Pages on WorldYT/whyittrades cannot be created with GITHUB_TOKEN (Resource not accessible by integration)."
+            echo "Add a fine-grained or classic PAT with contents:write on WorldYT/WorldYT.github.io as the PAGES_DEPLOY_TOKEN secret."
+            exit 1
+          fi
+          git clone --depth 1 "https://x-access-token:${DEPLOY_TOKEN}@github.com/WorldYT/WorldYT.github.io.git" /tmp/pages
+          mkdir -p /tmp/pages/whyittrades
+          rsync -a --delete \
+            --exclude '.git' \
+            --exclude '.github' \
+            --exclude 'scripts' \
+            --exclude 'deploy.sh' \
+            --exclude 'README.md' \
+            ./ /tmp/pages/whyittrades/
+          cd /tmp/pages
+          git config user.name "why-it-trades-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add whyittrades
+          if git diff --cached --quiet; then
+            echo "Live folder already matches main."
+            exit 0
+          fi
+          git commit -m "Publish Why It Trades from WorldYT/whyittrades main"
+          git push
