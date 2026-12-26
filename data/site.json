@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T18:14:57-06:00",
- "generated_at_ct": "Dec 25, 2026, 6:14 PM CT",
+ "generated_at": "2026-12-26T00:13:48-06:00",
+ "generated_at_ct": "Dec 26, 2026, 12:13 AM CT",
  "export": {
-  "generated_at": "2026-12-25T18:14:57-06:00",
-  "generated_at_ct": "Dec 25, 2026, 6:14 PM CT",
+  "generated_at": "2026-12-26T00:13:48-06:00",
+  "generated_at_ct": "Dec 26, 2026, 12:13 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -19,12 +19,12 @@
    },
    {
     "icon": "▲",
-    "text": "Ether +1.62% to $1,585.2 versus the prior close",
+    "text": "Ether +2.07% to $1,592.28 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▲",
-    "text": "Bitcoin +0.98% to $49,668.42 versus the prior close",
+    "text": "Bitcoin +1.7% to $50,025.37 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -44,27 +44,27 @@
    },
    {
     "icon": "“",
-    "text": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
-    "url": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss",
+    "text": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+    "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+    "sources": "CNBC"
+   },
+   {
+    "icon": "“",
+    "text": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+    "url": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
     "sources": "fool.com"
    },
    {
     "icon": "“",
-    "text": "A 30-Year-Old Put $10,000 Into the New American Gold Eagle Coins in October 1986, When Gold Was $425 an Ounce. Now 70, That Gold Is Worth About $86,000",
-    "url": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/?.tsrc=rss",
-    "sources": "247wallst.com"
-   },
-   {
-    "icon": "“",
-    "text": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-    "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
-    "sources": "fool.com"
+    "text": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
+    "url": "https://finance.yahoo.com/media-advertising/articles/amazon-stock-rewriting-digital-advertising-051035525.html?.tsrc=rss",
+    "sources": "Yahoo Finance"
    }
   ],
-  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is +0.98% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is 0% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2026-12-25T18:14:57-06:00",
-  "posted_at_ct": "Dec 25, 2026, 6:14 PM CT",
+  "posted_at": "2026-12-26T00:13:48-06:00",
+  "posted_at_ct": "Dec 26, 2026, 12:13 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
@@ -74,6 +74,13 @@
    "text": "NVDA +0.72% (last 141.83)",
    "source": "Yahoo Finance",
    "as_of": "2026-12-24T12:00:00-06:00",
+   "direction": "up"
+  },
+  {
+   "ticker": "AMZN",
+   "text": "AMZN +0.36% (last 274.21)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-24T12:00:01-06:00",
    "direction": "up"
   },
   {
@@ -117,51 +124,34 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-24T12:00:00-06:00",
    "direction": "up"
-  },
-  {
-   "ticker": "XLU",
-   "text": "XLU +0.78% (last 43.69)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
-   "url": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-25T17:50:01-06:00",
+   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+   "source": "CNBC",
+   "time": "2026-12-26T00:00:01-06:00",
    "tickers": [],
    "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
+   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 0.0,
+     "price": 5.028,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-24T13:59:54-06:00"
+    }
+   ]
   },
   {
-   "title": "A 30-Year-Old Put $10,000 Into the New American Gold Eagle Coins in October 1986, When Gold Was $425 an Ounce. Now 70, That Gold Is Worth About $86,000",
-   "url": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2026-12-25T17:38:00-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-   "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+   "url": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
    "source": "fool.com",
-   "time": "2026-12-25T16:25:01-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-   "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-25T16:25:01-06:00",
+   "time": "2026-12-25T23:24:02-06:00",
    "tickers": [
     "NVDA"
    ],
@@ -178,6 +168,38 @@
      "as_of": "2026-12-24T13:15:59-06:00"
     }
    ]
+  },
+  {
+   "title": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
+   "url": "https://finance.yahoo.com/media-advertising/articles/amazon-stock-rewriting-digital-advertising-051035525.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-25T23:10:35-06:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Gold Recycling Market Size to Reach USD 1.94 Billion by 2033, Growing at 5.5% CAGR as Gold Price Volatility and Compliance-Driven Traceability Fuel Secondary Recovery - Verified Market Research",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-recycling-market-size-reach-043100651.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-25T22:31:00-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Five Grandchildren Found a 1-Ounce Gold Coin in Their Christmas Stockings in 2005, When Gold Was $500. Their 88-Year-Old Grandfather’s Gift Is Now Worth About $18,288",
+   "url": "https://247wallst.com/personal-finance/2026/12/25/five-grandchildren-found-a-1-ounce-gold-coin-in-their-christmas-stockings-in-2005-when-gold-was-500-their-88-year-old-grandfathers-gift-is-now-worth-about-18288/?.tsrc=rss",
+   "source": "247wallst.com",
+   "time": "2026-12-25T22:22:00-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
   },
   {
    "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
@@ -251,20 +273,20 @@
     {
      "name": "Bitcoin",
      "symbol": "BTC-USD",
-     "change_pct": 0.98,
-     "price": 49668.42,
+     "change_pct": 1.7,
+     "price": 50025.37,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-25T15:28:39-06:00"
+     "as_of": "2026-12-25T19:37:36-06:00"
     },
     {
      "name": "Ether",
      "symbol": "ETH-USD",
-     "change_pct": 1.62,
-     "price": 1585.2,
+     "change_pct": 2.07,
+     "price": 1592.28,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-25T15:28:41-06:00"
+     "as_of": "2026-12-25T19:37:34-06:00"
     }
    ]
   },
@@ -277,75 +299,55 @@
    "direction": "up",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
-  },
-  {
-   "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
-   "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-   "source": "CNBC",
-   "time": "2026-12-24T12:38:42-06:00",
-   "tickers": [],
-   "direction": "mixed",
-   "why": "Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way.",
-   "related": [
-    {
-     "name": "WTI crude",
-     "symbol": "CL=F",
-     "change_pct": -0.44,
-     "price": 80.93,
-     "kind": "commodity",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-24T12:44:59-06:00"
-    }
-   ]
   }
  ],
- "news_fetched_at": "2026-12-25T18:14:57-06:00",
- "news_fetched_at_ct": "Dec 25, 2026, 6:14 PM CT",
+ "news_fetched_at": "2026-12-26T00:13:48-06:00",
+ "news_fetched_at_ct": "Dec 26, 2026, 12:13 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 48516.56,
+   "support": 49089.92,
    "resistance": 50681.33,
-   "last": 49667.87,
+   "last": 50039.7,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T15:28:47-06:00",
+   "as_of": "2026-12-25T19:37:43-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1544.09,
+   "support": 1557.0,
    "resistance": 1624.4,
-   "last": 1583.92,
+   "last": 1592.7,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T15:28:47-06:00",
+   "as_of": "2026-12-25T19:37:43-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 60.22,
+   "support": 60.56,
    "resistance": 62.65,
-   "last": 61.13,
+   "last": 61.48,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T15:28:47-06:00",
+   "as_of": "2026-12-25T19:37:43-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.796,
+   "support": 0.8055,
    "resistance": 0.8323,
-   "last": 0.8145,
+   "last": 0.8196,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T15:28:47-06:00",
+   "as_of": "2026-12-25T19:37:43-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
    "support": 0.04958,
    "resistance": 0.05135,
-   "last": 0.04993,
+   "last": 0.05034,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-25T15:28:47-06:00",
+   "as_of": "2026-12-25T19:37:43-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
