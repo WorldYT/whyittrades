@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology — Why It Trades</title>
+<meta name="description" content="Data sources, refresh schedule, quiz scoring, rule-difficulty formula, and affiliate disclosure.">
+<meta name="theme-color" content="#080A0F">
+<link rel="canonical" href="https://worldyt.github.io/whyittrades/methodology/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css?v=7">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="desk-bar"><div class="wrap">
+  <a href="../">Why It Trades</a><span class="muted">Macro • Stocks • Crypto</span>
+  <span class="sep">↔</span>
+  <a data-pfn href="https://prop-firm-news.apps.grok.bot" target="_blank" rel="noopener noreferrer" hidden>Prop Firm News</a><span class="muted">Prop Firms • Deals • Eval Quiz</span>
+</div></div>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../"><img src="../assets/logo.svg" alt="" width="28" height="28"><span><strong>Why It Trades</strong><em>@whyittrades</em></span></a>
+    <nav class="nav" aria-label="Primary">
+      <a data-nav="markets" href="../">Markets</a>
+      <a data-nav="prop" href="../prop-firms/">Prop Firm Edge</a>
+      <a data-nav="quiz" href="../quiz/">Trader Quiz</a>
+      <a data-nav="method" href="./">Methodology</a>
+    </nav>
+    <div class="hright">
+      <a class="social" id="ig-link" href="https://www.instagram.com/whyittrades/">Instagram</a>
+      <a class="social" data-yt href="https://www.youtube.com/@whyittrades">YouTube</a>
+      <span id="fresh" class="fresh" role="status"><span class="dot"></span>Loading…</span>
+    </div>
+  </div>
+</header>
+<div class="tape" id="tape" hidden>
+  <div class="tape-label">Tape</div>
+  <div class="tape-view"><div class="tape-track" id="tape-track" aria-hidden="true"></div></div>
+  <button type="button" class="tape-pause" id="tape-pause" aria-pressed="false">Pause</button>
+</div>
+<main id="main" class="wrap" style="padding:32px 0 64px;max-width:760px">
+  <p class="kicker">Methodology</p>
+  <h1>Sources, clocks, and the quiz math.</h1>
+  <p class="lede">Every figure on this site is copied from a named source. Missing values stay blank. Nothing here is financial advice.</p>
+
+  <section class="section">
+    <h2>Market data</h2>
+    <p>Quotes, sector ETFs, charts, Fed odds, the economic calendar, and crypto ranges come from <code>data/live.json</code> and <code>data/charts.json</code>. A GitHub Action refreshes those files about every 30 minutes from Yahoo Finance, Coinbase, Kalshi, Polymarket, and Forex Factory. Headlines and the daily brief refresh six times a day from public feeds.</p>
+    <p>The page reads the newest of the GitHub raw file and the copy shipped with the site. If live data is more than 3 hours old, the header shows Delayed and the real Central Time stamp.</p>
+    <p>The public URL <a href="https://worldyt.github.io/whyittrades/">worldyt.github.io/whyittrades/</a> is served from the <code>whyittrades/</code> folder of <code>WorldYT/WorldYT.github.io</code>. Data commits on <code>WorldYT/whyittrades</code> do not update that folder by themselves. The publish workflow copies only that folder after refreshes, once a deploy token is available.</p>
+  </section>
+
+  <section class="section">
+    <h2>Prop firm files</h2>
+    <p><code>data/prop_firms.json</code>, <code>data/deals.json</code>, and <code>data/prop_news.json</code> are shared with Prop Firm News. Each plan, deal, stat, and news item needs a source URL and a checked or published time. Affiliate URLs stay empty unless <code>affiliate.status</code> is <code>approved</code>.</p>
+    <p>Apex is listed with status <code>do_not_promote</code> and is omitted from rankings. Topstep is on affiliate hold. No program has approved this site yet, so every firm link goes to the official page.</p>
+  </section>
+
+  <section class="section">
+    <h2>Quiz archetype</h2>
+    <p>The archetype is a deterministic map:</p>
+    <ul>
+      <li>Budget under $50 → Budget Evaluator</li>
+      <li>Crypto perpetuals → Crypto Perps Trader</li>
+      <li>Scalp hold, or intraday hold + New York open + index futures → NY Open Scalper</li>
+      <li>Index futures with an intraday hold → Intraday Futures Grinder</li>
+      <li>Hold of days or longer → Swing/Macro Holder</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Fit score</h2>
+    <p>A firm is eligible only if it lists the selected market, unless the answer is Mixed. Points: market match +8, drawdown match +6, news allowed +3, news banned on a New York open answer −6, overnight allowed for swing/position +3, overnight banned for those holds −6, published price inside budget +4, outside budget −3. Top 3 firms by score, one plan each.</p>
+  </section>
+
+  <section class="section" id="difficulty">
+    <h2>Rule-difficulty index</h2>
+    <p>This is rule difficulty, not a prediction and not a pass probability.</p>
+    <div class="formula">
+      index = (profit_target_pct ÷ max_drawdown_pct)<br>
+      + max(0, (6 − daily_loss_pct) ÷ 3)<br>
+      + (min_trading_days × 0.15)<br>
+      + 1 if a consistency rule is published<br>
+      Low if index &lt; 1.6; Medium if index &lt; 2.6; otherwise High.<br>
+      Missing inputs are skipped and named on the result card.
+    </div>
+    <p>Firm-published pass statistics appear only when the firm discloses them, with the source and checked date. Otherwise the card says “Not disclosed by firm”.</p>
+  </section>
+
+  <section class="section" id="affiliates">
+    <h2>Affiliate disclosure</h2>
+    <p>Some links may become affiliate links. We may earn a commission at no extra cost to you. Rankings follow the criteria on this page, not commission. Affiliate links, when present, are labeled “affiliate link” and use <code>rel="sponsored noopener noreferrer"</code>.</p>
+  </section>
+
+  <section class="section">
+    <h2>Charts</h2>
+    <p>Interactive charts use TradingView Lightweight Charts™. Copyright TradingView, Inc. See <a href="https://www.tradingview.com/">tradingview.com</a>.</p>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap"><p>Not financial advice. Market information and published prop-firm rules only.</p></div></footer>
+<script src="../js/config.js?v=6"></script>
+<script src="../js/shared.js?v=6"></script>
+<script>
+  WIT.newest("live.json").then((live) => { WIT.setFresh(live); WIT.renderTape(live); });
+</script>
+</body>
+</html>
