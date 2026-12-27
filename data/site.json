@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T00:00:09-06:00",
- "generated_at_ct": "Dec 27, 2026, 12:00 AM CT",
+ "generated_at": "2026-12-27T09:28:00-06:00",
+ "generated_at_ct": "Dec 27, 2026, 9:28 AM CT",
  "export": {
-  "generated_at": "2026-12-27T00:00:09-06:00",
-  "generated_at_ct": "Dec 27, 2026, 12:00 AM CT",
+  "generated_at": "2026-12-27T09:28:00-06:00",
+  "generated_at_ct": "Dec 27, 2026, 9:28 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -18,18 +18,18 @@
     "sources": "Yahoo Finance"
    },
    {
-    "icon": "▼",
-    "text": "Bitcoin -1.34% to $49,185.6 versus the prior close",
+    "icon": "▲",
+    "text": "Ether +0.97% to $1,593.43 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▲",
+    "text": "Gold +0.91% to $3,651.5 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▲",
     "text": "Dow +0.86% to 50,539.15 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▼",
-    "text": "WTI crude -0.81% to $80.63 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -39,50 +39,36 @@
    },
    {
     "icon": "%",
-    "text": "Polymarket, Fed Decision in January?: 25 bps increase 88.5%",
+    "text": "Polymarket, Fed Decision in January?: 25 bps increase 89.5%",
     "sources": "Polymarket Gamma API"
    },
    {
     "icon": "“",
-    "text": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
-    "url": "https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/?.tsrc=rss",
+    "text": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
+    "url": "https://www.thestreet.com/investing/vanguard-vtv-vs-voo-2026?.tsrc=rss",
+    "sources": "thestreet.com"
+   },
+   {
+    "icon": "“",
+    "text": "The 3 Best Healthcare Stocks to Buy With $500 Right Now",
+    "url": "https://www.fool.com/investing/2026/12/27/best-stocks-to-buy-with-500-right-now-lilly-abbvie-intuitive-surgical/?.tsrc=rss",
     "sources": "fool.com"
    },
    {
     "icon": "“",
-    "text": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "“",
-    "text": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
-    "url": "https://www.tikr.com/blog/trump-defends-backing-jensen-huang-i-dont-want-to-preside-over-a-depression-is-nvidia-too-big-to-fail?ref=yahoofinance&tlnk=yf-261227-ff7c95pj&.tsrc=rss",
-    "sources": "tikr.com"
+    "text": "5 Dividend Stocks to Hold for the Next 5 Years",
+    "url": "https://www.fool.com/investing/2026/12/27/5-dividend-stocks-to-hold-for-the-next-5-years/?.tsrc=rss",
+    "sources": "fool.com"
    }
   ],
   "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is 0% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
-  "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2026-12-27T00:00:09-06:00",
-  "posted_at_ct": "Dec 27, 2026, 12:00 AM CT",
+  "watch": "Next on the US calendar: FOMC Meeting Minutes (High impact, Forex Factory).",
+  "posted_at": "2026-12-27T09:28:00-06:00",
+  "posted_at_ct": "Dec 27, 2026, 9:28 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
-  {
-   "ticker": "NVDA",
-   "text": "NVDA +0.72% (last 141.83)",
-   "source": "Yahoo Finance",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
-  },
-  {
-   "ticker": "TSLA",
-   "text": "TSLA -0.13% (last 393.52)",
-   "source": "Yahoo Finance",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "down"
-  },
   {
    "ticker": "GS",
    "text": "GS +0.44% (last 819.19)",
@@ -124,52 +110,80 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-24T12:00:00-06:00",
    "direction": "up"
+  },
+  {
+   "ticker": "XLB",
+   "text": "XLB +0.85% (last 49.73)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-24T12:00:00-06:00",
+   "direction": "up"
+  },
+  {
+   "ticker": "XLU",
+   "text": "XLU +0.78% (last 43.69)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-24T12:00:00-06:00",
+   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
-   "url": "https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-26T23:20:02-06:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": 0.63,
-     "price": 25187.15,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-24T13:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "2026-12-26T23:09:54-06:00",
-   "tickers": [
-    "TSLA"
-   ],
+   "title": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
+   "url": "https://www.thestreet.com/investing/vanguard-vtv-vs-voo-2026?.tsrc=rss",
+   "source": "thestreet.com",
+   "time": "2026-12-27T09:07:00-06:00",
+   "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
-   "url": "https://www.tikr.com/blog/trump-defends-backing-jensen-huang-i-dont-want-to-preside-over-a-depression-is-nvidia-too-big-to-fail?ref=yahoofinance&tlnk=yf-261227-ff7c95pj&.tsrc=rss",
-   "source": "tikr.com",
-   "time": "2026-12-26T22:53:40-06:00",
-   "tickers": [
-    "NVDA"
-   ],
+   "title": "The 3 Best Healthcare Stocks to Buy With $500 Right Now",
+   "url": "https://www.fool.com/investing/2026/12/27/best-stocks-to-buy-with-500-right-now-lilly-abbvie-intuitive-surgical/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-27T08:50:02-06:00",
+   "tickers": [],
    "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "5 Dividend Stocks to Hold for the Next 5 Years",
+   "url": "https://www.fool.com/investing/2026/12/27/5-dividend-stocks-to-hold-for-the-next-5-years/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-27T08:50:02-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Paying Allstate Every Month Was One Option. Owning the Stock Turned $1,000 Into More Than $4,000 in a Decade",
+   "url": "https://247wallst.com/investing/2026/12/27/paying-allstate-every-month-was-one-option-owning-the-stock-turned-1000-into-more-than-4000-in-a-decade/?.tsrc=rss",
+   "source": "247wallst.com",
+   "time": "2026-12-27T08:34:07-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
+   "url": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
+   "source": "Reuters via Investing.com",
+   "time": "2026-12-27T08:30:54-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "source": "CNBC",
+   "time": "2026-12-27T08:17:41-06:00",
+   "tickers": [],
+   "direction": "up",
    "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
    "related": [
     {
@@ -184,12 +198,22 @@
    ]
   },
   {
-   "title": "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
-   "url": "https://247wallst.com/personal-finance/2026/12/26/his-late-wife-bought-two-kilo-gold-bars-with-her-inheritance-in-2009-for-56392-the-71-year-old-widower-found-them-in-her-safe-deposit-box-worth-235194-and-the-gain-from-her-lifetime-will-never-b/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2026-12-26T22:24:00-06:00",
+   "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
+   "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
+   "source": "Investing.com",
+   "time": "2026-12-27T06:45:04-06:00",
    "tickers": [],
-   "direction": "up",
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "China securities group urges coordinated support to stabilize stock market: report",
+   "url": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+   "source": "Investing.com",
+   "time": "2026-12-27T00:41:51-06:00",
+   "tickers": [],
+   "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
@@ -198,46 +222,6 @@
    "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
    "source": "Investing.com",
    "time": "2026-12-26T21:09:24-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
-   "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-26T20:30:25-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-26T18:42:15-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": 0.63,
-     "price": 25187.15,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-24T13:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-   "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
-   "source": "Investing.com",
-   "time": "2026-12-26T15:20:03-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
@@ -304,84 +288,55 @@
      "as_of": "2026-12-24T13:15:59-06:00"
     }
    ]
-  },
-  {
-   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "source": "CNBC",
-   "time": "2026-12-24T18:22:25-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
-   "related": [
-    {
-     "name": "Bitcoin",
-     "symbol": "BTC-USD",
-     "change_pct": -1.34,
-     "price": 49185.6,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-26T20:46:39-06:00"
-    },
-    {
-     "name": "Ether",
-     "symbol": "ETH-USD",
-     "change_pct": -0.74,
-     "price": 1576.12,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-26T20:46:37-06:00"
-    }
-   ]
   }
  ],
- "news_fetched_at": "2026-12-27T00:00:09-06:00",
- "news_fetched_at_ct": "Dec 27, 2026, 12:00 AM CT",
+ "news_fetched_at": "2026-12-27T09:28:00-06:00",
+ "news_fetched_at_ct": "Dec 27, 2026, 9:28 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
    "support": 48619.65,
-   "resistance": 49701.39,
-   "last": 49189.82,
+   "resistance": 49899.0,
+   "last": 49662.97,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1550.77,
-   "resistance": 1589.58,
-   "last": 1576.17,
+   "support": 1554.6,
+   "resistance": 1601.7,
+   "last": 1593.35,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
    "support": 59.37,
-   "resistance": 60.63,
-   "last": 59.56,
+   "resistance": 60.58,
+   "last": 60.33,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
    "support": 0.7968,
-   "resistance": 0.8106,
-   "last": 0.7989,
+   "resistance": 0.809,
+   "last": 0.8056,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
    "support": 0.04821,
-   "resistance": 0.04987,
-   "last": 0.04832,
+   "resistance": 0.04951,
+   "last": 0.04877,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
