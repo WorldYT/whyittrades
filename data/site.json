@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T17:46:14-06:00",
- "generated_at_ct": "Dec 26, 2026, 5:46 PM CT",
+ "generated_at": "2026-12-27T00:00:09-06:00",
+ "generated_at_ct": "Dec 27, 2026, 12:00 AM CT",
  "export": {
-  "generated_at": "2026-12-26T17:46:14-06:00",
-  "generated_at_ct": "Dec 26, 2026, 5:46 PM CT",
+  "generated_at": "2026-12-27T00:00:09-06:00",
+  "generated_at_ct": "Dec 27, 2026, 12:00 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -19,7 +19,7 @@
    },
    {
     "icon": "▼",
-    "text": "Bitcoin -1.21% to $49,251.84 versus the prior close",
+    "text": "Bitcoin -1.34% to $49,185.6 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -44,37 +44,44 @@
    },
    {
     "icon": "“",
-    "text": "What Investors Got Wrong About Gold Royalty (GROY) Before The Drop",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-got-wrong-gold-royalty-230741758.html?.tsrc=rss",
+    "text": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+    "url": "https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/?.tsrc=rss",
+    "sources": "fool.com"
+   },
+   {
+    "icon": "“",
+    "text": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "“",
-    "text": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
-    "url": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
-    "sources": "fool.com"
-   },
-   {
-    "icon": "“",
-    "text": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-    "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss",
-    "sources": "fool.com"
+    "text": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
+    "url": "https://www.tikr.com/blog/trump-defends-backing-jensen-huang-i-dont-want-to-preside-over-a-depression-is-nvidia-too-big-to-fail?ref=yahoofinance&tlnk=yf-261227-ff7c95pj&.tsrc=rss",
+    "sources": "tikr.com"
    }
   ],
-  "could_move": "The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is -1.21% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is 0% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is 0% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2026-12-26T17:46:14-06:00",
-  "posted_at_ct": "Dec 26, 2026, 5:46 PM CT",
+  "posted_at": "2026-12-27T00:00:09-06:00",
+  "posted_at_ct": "Dec 27, 2026, 12:00 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
   {
-   "ticker": "PLTR",
-   "text": "PLTR +0.16% (last 208.16)",
+   "ticker": "NVDA",
+   "text": "NVDA +0.72% (last 141.83)",
    "source": "Yahoo Finance",
    "as_of": "2026-12-24T12:00:00-06:00",
    "direction": "up"
+  },
+  {
+   "ticker": "TSLA",
+   "text": "TSLA -0.13% (last 393.52)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-24T12:00:00-06:00",
+   "direction": "down"
   },
   {
    "ticker": "GS",
@@ -117,86 +124,114 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-24T12:00:00-06:00",
    "direction": "up"
-  },
-  {
-   "ticker": "XLB",
-   "text": "XLB +0.85% (last 49.73)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "What Investors Got Wrong About Gold Royalty (GROY) Before The Drop",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-got-wrong-gold-royalty-230741758.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "2026-12-26T17:07:41-06:00",
-   "tickers": [],
-   "direction": "down",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
+   "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+   "url": "https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-26T23:20:02-06:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 0.63,
+     "price": 25187.15,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-24T13:15:59-06:00"
+    }
+   ]
   },
   {
-   "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
-   "url": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-26T17:07:02-06:00",
+   "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-26T23:09:54-06:00",
    "tickers": [
-    "PLTR"
+    "TSLA"
    ],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-   "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-26T16:35:02-06:00",
-   "tickers": [],
+   "title": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
+   "url": "https://www.tikr.com/blog/trump-defends-backing-jensen-huang-i-dont-want-to-preside-over-a-depression-is-nvidia-too-big-to-fail?ref=yahoofinance&tlnk=yf-261227-ff7c95pj&.tsrc=rss",
+   "source": "tikr.com",
+   "time": "2026-12-26T22:53:40-06:00",
+   "tickers": [
+    "NVDA"
+   ],
    "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-26T16:16:03-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
    "related": [
     {
-     "name": "Bitcoin",
-     "symbol": "BTC-USD",
-     "change_pct": -1.21,
-     "price": 49251.84,
-     "kind": "crypto",
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 0.63,
+     "price": 25187.15,
+     "kind": "index",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-26T17:27:22-06:00"
-    },
-    {
-     "name": "Ether",
-     "symbol": "ETH-USD",
-     "change_pct": -0.75,
-     "price": 1575.96,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-26T17:27:24-06:00"
+     "as_of": "2026-12-24T13:15:59-06:00"
     }
    ]
   },
   {
-   "title": "Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?",
-   "url": "https://www.fool.com/investing/2026/12/26/micron-stock-is-up-more-than-160-in-2026-should-you-wait-until-january-to-sell/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-26T15:47:01-06:00",
+   "title": "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
+   "url": "https://247wallst.com/personal-finance/2026/12/26/his-late-wife-bought-two-kilo-gold-bars-with-her-inheritance-in-2009-for-56392-the-71-year-old-widower-found-them-in-her-safe-deposit-box-worth-235194-and-the-gain-from-her-lifetime-will-never-b/?.tsrc=rss",
+   "source": "247wallst.com",
+   "time": "2026-12-26T22:24:00-06:00",
+   "tickers": [],
+   "direction": "up",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
+   "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
+   "source": "Investing.com",
+   "time": "2026-12-26T21:09:24-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
+  },
+  {
+   "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+   "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+   "source": "Reuters via Investing.com",
+   "time": "2026-12-26T20:30:25-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+   "source": "Reuters via Investing.com",
+   "time": "2026-12-26T18:42:15-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 0.63,
+     "price": 25187.15,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-24T13:15:59-06:00"
+    }
+   ]
   },
   {
    "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
@@ -251,16 +286,6 @@
    ]
   },
   {
-   "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-   "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-   "source": "Investing.com",
-   "time": "2026-12-25T15:20:03-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
    "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
    "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
    "source": "CNBC",
@@ -292,81 +317,71 @@
     {
      "name": "Bitcoin",
      "symbol": "BTC-USD",
-     "change_pct": -1.21,
-     "price": 49251.84,
+     "change_pct": -1.34,
+     "price": 49185.6,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-26T17:27:22-06:00"
+     "as_of": "2026-12-26T20:46:39-06:00"
     },
     {
      "name": "Ether",
      "symbol": "ETH-USD",
-     "change_pct": -0.75,
-     "price": 1575.96,
+     "change_pct": -0.74,
+     "price": 1576.12,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-26T17:27:24-06:00"
+     "as_of": "2026-12-26T20:46:37-06:00"
     }
    ]
-  },
-  {
-   "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
-   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "2026-12-24T12:39:51-06:00",
-   "tickers": [],
-   "direction": "up",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
   }
  ],
- "news_fetched_at": "2026-12-26T17:46:14-06:00",
- "news_fetched_at_ct": "Dec 26, 2026, 5:46 PM CT",
+ "news_fetched_at": "2026-12-27T00:00:09-06:00",
+ "news_fetched_at_ct": "Dec 27, 2026, 12:00 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
    "support": 48619.65,
-   "resistance": 50105.52,
-   "last": 49244.21,
+   "resistance": 49701.39,
+   "last": 49189.82,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T17:27:32-06:00",
+   "as_of": "2026-12-26T20:46:49-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
    "support": 1550.77,
-   "resistance": 1592.88,
-   "last": 1575.32,
+   "resistance": 1589.58,
+   "last": 1576.17,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T17:27:33-06:00",
+   "as_of": "2026-12-26T20:46:49-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 59.51,
-   "resistance": 61.51,
-   "last": 59.94,
+   "support": 59.37,
+   "resistance": 60.63,
+   "last": 59.56,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T17:27:33-06:00",
+   "as_of": "2026-12-26T20:46:49-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7974,
-   "resistance": 0.8206,
-   "last": 0.8029,
+   "support": 0.7968,
+   "resistance": 0.8106,
+   "last": 0.7989,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T17:27:33-06:00",
+   "as_of": "2026-12-26T20:46:49-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04857,
-   "resistance": 0.05037,
-   "last": 0.04882,
+   "support": 0.04821,
+   "resistance": 0.04987,
+   "last": 0.04832,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T17:27:33-06:00",
+   "as_of": "2026-12-26T20:46:49-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
