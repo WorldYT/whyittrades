@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T20:46:53-06:00",
- "generated_at_ct": "Dec 26, 2026, 8:46 PM CT",
+ "generated_at": "2026-12-27T03:56:03-06:00",
+ "generated_at_ct": "Dec 27, 2026, 3:56 AM CT",
  "snapshot": [
   {
    "key": "idx",
@@ -84,9 +84,9 @@
    "name": "Gold",
    "symbol": "GC=F",
    "kind": "commodity",
-   "price": 3646.7,
+   "price": 3651.5,
    "prev_close": 3618.6001,
-   "change_pct": 0.78,
+   "change_pct": 0.91,
    "as_of": "2026-12-24T12:44:57-06:00",
    "source": "Yahoo Finance"
   },
@@ -106,10 +106,10 @@
    "name": "Bitcoin",
    "symbol": "BTC-USD",
    "kind": "crypto",
-   "price": 49185.6,
-   "prev_close": 49856.1289,
-   "change_pct": -1.34,
-   "as_of": "2026-12-26T20:46:39-06:00",
+   "price": 49662.97,
+   "prev_close": 49297.6445,
+   "change_pct": 0.74,
+   "as_of": "2026-12-27T03:55:54-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -117,10 +117,10 @@
    "name": "Ether",
    "symbol": "ETH-USD",
    "kind": "crypto",
-   "price": 1576.12,
-   "prev_close": 1587.8247,
-   "change_pct": -0.74,
-   "as_of": "2026-12-26T20:46:37-06:00",
+   "price": 1593.43,
+   "prev_close": 1578.0806,
+   "change_pct": 0.97,
+   "as_of": "2026-12-27T03:55:50-06:00",
    "source": "Yahoo Finance"
   }
  ],
@@ -207,46 +207,46 @@
   {
    "symbol": "BTC",
    "support": 48619.65,
-   "resistance": 49701.39,
-   "last": 49189.82,
+   "resistance": 49899.0,
+   "last": 49662.97,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1550.77,
-   "resistance": 1589.58,
-   "last": 1576.17,
+   "support": 1554.6,
+   "resistance": 1601.7,
+   "last": 1593.35,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
    "support": 59.37,
-   "resistance": 60.63,
-   "last": 59.56,
+   "resistance": 60.58,
+   "last": 60.33,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
    "support": 0.7968,
-   "resistance": 0.8106,
-   "last": 0.7989,
+   "resistance": 0.809,
+   "last": 0.8056,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
    "support": 0.04821,
-   "resistance": 0.04987,
-   "last": 0.04832,
+   "resistance": 0.04951,
+   "last": 0.04877,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-26T20:46:49-06:00",
+   "as_of": "2026-12-27T03:56:01-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
@@ -261,14 +261,14 @@
     "prob": 88.5,
     "bid": 88.0,
     "ask": 89.0,
-    "last": 89.0
+    "last": 88.0
    },
    {
     "label": "Fed maintains rate",
     "prob": 10.5,
     "bid": 10.0,
     "ask": 11.0,
-    "last": 10.0
+    "last": 11.0
    },
    {
     "label": "Hike >25bps",
@@ -292,7 +292,7 @@
     "last": 1.0
    }
   ],
-  "fetched_at": "2026-12-26T20:46:45-06:00",
+  "fetched_at": "2026-12-27T03:55:58-06:00",
   "source": "Kalshi public trade API",
   "polymarket": {
    "title": "Fed Decision in January?",
@@ -300,11 +300,11 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "prob": 88.5
+     "prob": 89.5
     },
     {
      "label": "No change",
-     "prob": 10.5
+     "prob": 9.5
     },
     {
      "label": "50+ bps increase",
@@ -324,28 +324,12 @@
  },
  "calendar": [
   {
-   "time": "2026-12-23T07:30-06:00",
-   "event": "Core PCE Price Index m/m",
+   "time": "2026-12-30T13:00-06:00",
+   "event": "FOMC Meeting Minutes",
    "impact": "High",
-   "forecast": "0.2%",
-   "prior": "0.3%"
-  },
-  {
-   "time": "2026-12-23T07:30-06:00",
-   "event": "Final GDP q/q",
-   "impact": "High",
-   "forecast": "4.3%",
-   "prior": "4.3%"
-  },
-  {
-   "time": "2026-12-23T07:30-06:00",
-   "event": "Final GDP Price Index q/q",
-   "impact": "Medium",
-   "forecast": "1.9%",
-   "prior": "1.9%"
+   "forecast": null,
+   "prior": null
   }
  ],
- "errors": [
-  "calendar: kept previous"
- ]
+ "errors": []
 }
