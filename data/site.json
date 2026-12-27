@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T09:28:00-06:00",
- "generated_at_ct": "Dec 27, 2026, 9:28 AM CT",
+ "generated_at": "2026-12-27T14:46:47-06:00",
+ "generated_at_ct": "Dec 27, 2026, 2:46 PM CT",
  "export": {
-  "generated_at": "2026-12-27T09:28:00-06:00",
-  "generated_at_ct": "Dec 27, 2026, 9:28 AM CT",
+  "generated_at": "2026-12-27T14:46:47-06:00",
+  "generated_at_ct": "Dec 27, 2026, 2:46 PM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -19,17 +19,17 @@
    },
    {
     "icon": "▲",
-    "text": "Ether +0.97% to $1,593.43 versus the prior close",
+    "text": "Bitcoin +1.16% to $49,869.22 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▲",
+    "text": "Ether +1.05% to $1,594.58 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▲",
     "text": "Gold +0.91% to $3,651.5 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▲",
-    "text": "Dow +0.86% to 50,539.15 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -39,36 +39,57 @@
    },
    {
     "icon": "%",
-    "text": "Polymarket, Fed Decision in January?: 25 bps increase 89.5%",
+    "text": "Polymarket, Fed Decision in January?: 25 bps increase 90.5%",
     "sources": "Polymarket Gamma API"
    },
    {
     "icon": "“",
-    "text": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
-    "url": "https://www.thestreet.com/investing/vanguard-vtv-vs-voo-2026?.tsrc=rss",
-    "sources": "thestreet.com"
-   },
-   {
-    "icon": "“",
-    "text": "The 3 Best Healthcare Stocks to Buy With $500 Right Now",
-    "url": "https://www.fool.com/investing/2026/12/27/best-stocks-to-buy-with-500-right-now-lilly-abbvie-intuitive-surgical/?.tsrc=rss",
+    "text": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
+    "url": "https://www.fool.com/investing/2026/12/27/prediction-these-2-biotech-stocks-will-deliver-market-beating-returns-over-the-next-5-years/?.tsrc=rss",
     "sources": "fool.com"
    },
    {
     "icon": "“",
-    "text": "5 Dividend Stocks to Hold for the Next 5 Years",
-    "url": "https://www.fool.com/investing/2026/12/27/5-dividend-stocks-to-hold-for-the-next-5-years/?.tsrc=rss",
+    "text": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+    "url": "https://www.fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027/?.tsrc=rss",
     "sources": "fool.com"
+   },
+   {
+    "icon": "“",
+    "text": "JPMorgan Maps a $595 Billion Hole in Big Tech’s Cash Flow. Bond Buyers Will Have to Help Fill It",
+    "url": "https://www.tikr.com/blog/jpmorgan-maps-a-595-billion-hole-in-big-techs-cash-flow-bond-buyers-will-have-to-help-fill-it?ref=yahoofinance&tlnk=yf-261227-hj95jprc&.tsrc=rss",
+    "sources": "tikr.com"
    }
   ],
-  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is 0% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is 0% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "Next on the US calendar: FOMC Meeting Minutes (High impact, Forex Factory).",
-  "posted_at": "2026-12-27T09:28:00-06:00",
-  "posted_at_ct": "Dec 27, 2026, 9:28 AM CT",
+  "posted_at": "2026-12-27T14:46:47-06:00",
+  "posted_at_ct": "Dec 27, 2026, 2:46 PM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
+  {
+   "ticker": "GOOGL",
+   "text": "GOOGL +1.21% (last 292.91)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-24T12:00:01-06:00",
+   "direction": "up"
+  },
+  {
+   "ticker": "JPM",
+   "text": "JPM +0.81% (last 311.5)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-24T12:00:02-06:00",
+   "direction": "up"
+  },
+  {
+   "ticker": "NVDA",
+   "text": "NVDA +0.72% (last 141.83)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-24T12:00:00-06:00",
+   "direction": "up"
+  },
   {
    "ticker": "GS",
    "text": "GS +0.44% (last 819.19)",
@@ -103,69 +124,104 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-24T12:00:00-06:00",
    "direction": "up"
-  },
-  {
-   "ticker": "XLE",
-   "text": "XLE +0.88% (last 62.08)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
-  },
-  {
-   "ticker": "XLB",
-   "text": "XLB +0.85% (last 49.73)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
-  },
-  {
-   "ticker": "XLU",
-   "text": "XLU +0.78% (last 43.69)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
-   "url": "https://www.thestreet.com/investing/vanguard-vtv-vs-voo-2026?.tsrc=rss",
-   "source": "thestreet.com",
-   "time": "2026-12-27T09:07:00-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "The 3 Best Healthcare Stocks to Buy With $500 Right Now",
-   "url": "https://www.fool.com/investing/2026/12/27/best-stocks-to-buy-with-500-right-now-lilly-abbvie-intuitive-surgical/?.tsrc=rss",
+   "title": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
+   "url": "https://www.fool.com/investing/2026/12/27/prediction-these-2-biotech-stocks-will-deliver-market-beating-returns-over-the-next-5-years/?.tsrc=rss",
    "source": "fool.com",
-   "time": "2026-12-27T08:50:02-06:00",
+   "time": "2026-12-27T14:05:02-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "5 Dividend Stocks to Hold for the Next 5 Years",
-   "url": "https://www.fool.com/investing/2026/12/27/5-dividend-stocks-to-hold-for-the-next-5-years/?.tsrc=rss",
+   "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+   "url": "https://www.fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027/?.tsrc=rss",
    "source": "fool.com",
-   "time": "2026-12-27T08:50:02-06:00",
+   "time": "2026-12-27T13:53:01-06:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "JPMorgan Maps a $595 Billion Hole in Big Tech’s Cash Flow. Bond Buyers Will Have to Help Fill It",
+   "url": "https://www.tikr.com/blog/jpmorgan-maps-a-595-billion-hole-in-big-techs-cash-flow-bond-buyers-will-have-to-help-fill-it?ref=yahoofinance&tlnk=yf-261227-hj95jprc&.tsrc=rss",
+   "source": "tikr.com",
+   "time": "2026-12-27T13:48:31-06:00",
+   "tickers": [
+    "JPM"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 0.0,
+     "price": 5.028,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-24T13:59:54-06:00"
+    }
+   ]
+  },
+  {
+   "title": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI",
+   "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-maps-nvidias-2027-193005271.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-27T13:30:05-06:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": 0.63,
+     "price": 25187.15,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-24T13:15:59-06:00"
+    }
+   ]
+  },
+  {
+   "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+   "url": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+   "source": "Investing.com",
+   "time": "2026-12-27T11:34:52-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Paying Allstate Every Month Was One Option. Owning the Stock Turned $1,000 Into More Than $4,000 in a Decade",
-   "url": "https://247wallst.com/investing/2026/12/27/paying-allstate-every-month-was-one-option-owning-the-stock-turned-1000-into-more-than-4000-in-a-decade/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2026-12-27T08:34:07-06:00",
+   "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+   "url": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+   "source": "Investing.com",
+   "time": "2026-12-27T10:26:26-06:00",
    "tickers": [],
    "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
+   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 0.0,
+     "price": 5.028,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-24T13:59:54-06:00"
+    }
+   ]
   },
   {
    "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
@@ -202,26 +258,6 @@
    "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
    "source": "Investing.com",
    "time": "2026-12-27T06:45:04-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "China securities group urges coordinated support to stabilize stock market: report",
-   "url": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
-   "source": "Investing.com",
-   "time": "2026-12-27T00:41:51-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
-   "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
-   "source": "Investing.com",
-   "time": "2026-12-26T21:09:24-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
@@ -290,53 +326,53 @@
    ]
   }
  ],
- "news_fetched_at": "2026-12-27T09:28:00-06:00",
- "news_fetched_at_ct": "Dec 27, 2026, 9:28 AM CT",
+ "news_fetched_at": "2026-12-27T14:46:47-06:00",
+ "news_fetched_at_ct": "Dec 27, 2026, 2:46 PM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 48619.65,
-   "resistance": 49899.0,
-   "last": 49662.97,
+   "support": 48915.7,
+   "resistance": 50185.0,
+   "last": 49869.3,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T03:56:01-06:00",
+   "as_of": "2026-12-27T10:51:45-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1554.6,
-   "resistance": 1601.7,
-   "last": 1593.35,
+   "support": 1565.86,
+   "resistance": 1602.0,
+   "last": 1594.65,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T03:56:01-06:00",
+   "as_of": "2026-12-27T10:51:46-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
    "support": 59.37,
-   "resistance": 60.58,
-   "last": 60.33,
+   "resistance": 60.95,
+   "last": 60.57,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T03:56:01-06:00",
+   "as_of": "2026-12-27T10:51:46-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7968,
-   "resistance": 0.809,
-   "last": 0.8056,
+   "support": 0.7934,
+   "resistance": 0.81,
+   "last": 0.8021,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T03:56:01-06:00",
+   "as_of": "2026-12-27T10:51:46-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04821,
-   "resistance": 0.04951,
-   "last": 0.04877,
+   "support": 0.04782,
+   "resistance": 0.04938,
+   "last": 0.04849,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T03:56:01-06:00",
+   "as_of": "2026-12-27T10:51:46-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
