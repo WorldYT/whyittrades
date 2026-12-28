@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-28T00:57:30-06:00",
- "generated_at_ct": "Dec 28, 2026, 12:57 AM CT",
+ "generated_at": "2026-12-28T13:14:04-06:00",
+ "generated_at_ct": "Dec 28, 2026, 1:14 PM CT",
  "export": {
-  "generated_at": "2026-12-28T00:57:30-06:00",
-  "generated_at_ct": "Dec 28, 2026, 12:57 AM CT",
+  "generated_at": "2026-12-28T13:14:04-06:00",
+  "generated_at_ct": "Dec 28, 2026, 1:14 PM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
  "brief": {
   "item": "auto-brief",
   "kind": "template",
-  "headline": "VIX -5.48% to 14.82. Kalshi Hike 25bps 88.5%.",
+  "headline": "VIX +15.59% to 17.13. Kalshi Hike 25bps 88.5%.",
   "stories": [
    {
-    "icon": "▼",
-    "text": "VIX -5.48% to 14.82 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▼",
-    "text": "WTI crude -1.11% to $80.03 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
     "icon": "▲",
-    "text": "Dow +0.86% to 50,539.15 versus the prior close",
+    "text": "VIX +15.59% to 17.13 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
-    "icon": "▲",
-    "text": "S&P 500 +0.71% to 7,430.93 versus the prior close",
+    "icon": "▼",
+    "text": "Ether -2.63% to $1,536.12 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▼",
+    "text": "Bitcoin -1.86% to $48,322.51 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▼",
+    "text": "Gold -0.87% to $3,614.9 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "%",
-    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 88.5%; Fed maintains rate 9.5%",
+    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 88.5%; Fed maintains rate 10.5%",
     "sources": "Kalshi public trade API"
    },
    {
@@ -44,37 +44,58 @@
    },
    {
     "icon": "“",
-    "text": "Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-below-48-500-063059664.html?.tsrc=rss",
-    "sources": "Yahoo Finance"
+    "text": "Oracle, Tesla among market cap stock movers on Monday",
+    "url": "https://www.investing.com/news/stock-market-news/oracle-tesla-among-market-cap-stock-movers-on-monday-93CH-5104998",
+    "sources": "Investing.com"
    },
    {
     "icon": "“",
-    "text": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-    "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
-    "sources": "Reuters via Investing.com"
+    "text": "S&P/Case-Shiller home prices and Treasury auction among key data due Tuesday",
+    "url": "https://www.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5104997",
+    "sources": "Investing.com"
    },
    {
     "icon": "“",
-    "text": "Bitcoin Could Be Near Its Bear-Market Bottom, But History Warns Of Another Possible Dip, Says Analyst Ben Cowen",
-    "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/ghost-of-christmas-past-bitcoins-bear-market-ben-cowen/cNdMOzSRa92?.tsrc=rss",
-    "sources": "stocktwits.com"
+    "text": "Anavex Life Sciences and more set to report earnings Tuesday",
+    "url": "https://www.investing.com/news/stock-market-news/anavex-life-sciences-and-more-set-to-report-earnings-tuesday-93CH-5104996",
+    "sources": "Investing.com"
    }
   ],
-  "could_move": "The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is -0.59% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is 0% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is +0.63% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 88.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "Next on the US calendar: FOMC Meeting Minutes (High impact, Forex Factory).",
-  "posted_at": "2026-12-28T00:57:30-06:00",
-  "posted_at_ct": "Dec 28, 2026, 12:57 AM CT",
+  "posted_at": "2026-12-28T13:14:04-06:00",
+  "posted_at_ct": "Dec 28, 2026, 1:14 PM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
   {
-   "ticker": "NVDA",
-   "text": "NVDA +0.72% (last 141.83)",
+   "ticker": "TSLA",
+   "text": "TSLA -2.5% (last 383.67)",
    "source": "Yahoo Finance",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
+   "as_of": "2026-12-28T13:14:03-06:00",
+   "direction": "down"
+  },
+  {
+   "ticker": "ORCL",
+   "text": "ORCL -2.47% (last 117.08)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-28T13:14:02-06:00",
+   "direction": "down"
+  },
+  {
+   "ticker": "NVDA",
+   "text": "NVDA -0.78% (last 140.72)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-28T13:14:05-06:00",
+   "direction": "down"
+  },
+  {
+   "ticker": "COIN",
+   "text": "COIN -3.85% (last 97.8)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-28T13:14:00-06:00",
+   "direction": "down"
   },
   {
    "ticker": "XLC",
@@ -103,64 +124,57 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-24T12:00:00-06:00",
    "direction": "up"
-  },
-  {
-   "ticker": "XLE",
-   "text": "XLE +0.88% (last 62.08)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
-  },
-  {
-   "ticker": "XLB",
-   "text": "XLB +0.85% (last 49.73)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
-  },
-  {
-   "ticker": "XLU",
-   "text": "XLU +0.78% (last 43.69)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-24T12:00:00-06:00",
-   "direction": "up"
   }
  ],
  "news": [
   {
-   "title": "Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-below-48-500-063059664.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "2026-12-28T00:30:59-06:00",
+   "title": "Oracle, Tesla among market cap stock movers on Monday",
+   "url": "https://www.investing.com/news/stock-market-news/oracle-tesla-among-market-cap-stock-movers-on-monday-93CH-5104998",
+   "source": "Investing.com",
+   "time": "2026-12-28T13:01:26-06:00",
+   "tickers": [
+    "TSLA",
+    "ORCL"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "S&P/Case-Shiller home prices and Treasury auction among key data due Tuesday",
+   "url": "https://www.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5104997",
+   "source": "Investing.com",
+   "time": "2026-12-28T13:00:47-06:00",
    "tickers": [],
    "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
+   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
    "related": [
     {
-     "name": "Bitcoin",
-     "symbol": "BTC-USD",
-     "change_pct": -0.59,
-     "price": 49007.37,
-     "kind": "crypto",
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 0.0,
+     "price": 5.028,
+     "kind": "rate",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-27T19:30:19-06:00"
-    },
-    {
-     "name": "Ether",
-     "symbol": "ETH-USD",
-     "change_pct": -0.46,
-     "price": 1570.87,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-27T19:30:18-06:00"
+     "as_of": "2026-12-24T13:59:54-06:00"
     }
    ]
   },
   {
-   "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-   "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-28T00:18:23-06:00",
+   "title": "Anavex Life Sciences and more set to report earnings Tuesday",
+   "url": "https://www.investing.com/news/stock-market-news/anavex-life-sciences-and-more-set-to-report-earnings-tuesday-93CH-5104996",
+   "source": "Investing.com",
+   "time": "2026-12-28T13:00:38-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64462382/nvidia-megaspeed-singapore-server-charges?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "source": "benzinga.com",
+   "time": "2026-12-28T13:00:12-06:00",
    "tickers": [
     "NVDA"
    ],
@@ -179,109 +193,121 @@
    ]
   },
   {
-   "title": "Bitcoin Could Be Near Its Bear-Market Bottom, But History Warns Of Another Possible Dip, Says Analyst Ben Cowen",
-   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/ghost-of-christmas-past-bitcoins-bear-market-ben-cowen/cNdMOzSRa92?.tsrc=rss",
-   "source": "stocktwits.com",
-   "time": "2026-12-28T00:09:33-06:00",
+   "title": "Sector Update: Energy Stocks Rise Monday Afternoon",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-185911865.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-28T12:59:11-06:00",
    "tickers": [],
-   "direction": "unclear",
+   "direction": "up",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Donald Trump bombed Cuba, Bitcoin and gold both fell",
+   "url": "https://www.thestreet.com/crypto/markets/donald-trump-bombed-cuba-bitcoin-and-gold-both-fell?.tsrc=rss",
+   "source": "thestreet.com",
+   "time": "2026-12-28T12:56:30-06:00",
+   "tickers": [],
+   "direction": "down",
    "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
    "related": [
     {
      "name": "Bitcoin",
      "symbol": "BTC-USD",
-     "change_pct": -0.59,
-     "price": 49007.37,
+     "change_pct": -1.86,
+     "price": 48322.51,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-27T19:30:19-06:00"
+     "as_of": "2026-12-28T03:30:04-06:00"
     },
     {
      "name": "Ether",
      "symbol": "ETH-USD",
-     "change_pct": -0.46,
-     "price": 1570.87,
+     "change_pct": -2.63,
+     "price": 1536.12,
      "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-27T19:30:18-06:00"
+     "as_of": "2026-12-28T03:30:08-06:00"
     }
    ]
   },
   {
-   "title": "Stock futures fall ahead of final trading week of 2026: Live updates",
-   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "2026-12-28T00:07:27-06:00",
-   "tickers": [],
-   "direction": "down",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 0.34%",
-   "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-034-5104253",
-   "source": "Investing.com",
-   "time": "2026-12-28T00:00:04-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "The Stock Market Could Start 2027 With Something It Hasn't Faced in 25 Years. History Says How Stocks Tend to Do.",
-   "url": "https://www.fool.com/investing/2026/12/28/the-stock-market-could-start-2027-with-something-it-hasn-t-faced-in-25-years-history-says-how-stocks-tend-to-do/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-27T23:28:01-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html?.tsrc=rss",
+   "title": "Sector Update: Financial Stocks Edge Lower Monday Afternoon",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-185159109.html?.tsrc=rss",
    "source": "Yahoo Finance",
-   "time": "2026-12-27T23:13:40-06:00",
+   "time": "2026-12-28T12:51:59-06:00",
    "tickers": [],
-   "direction": "up",
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Mercuria set to bring first oil imports to Argentina since 2018 - Bloomberg",
+   "url": "https://www.investing.com/news/stock-market-news/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018--bloomberg-93CH-5104986",
+   "source": "Investing.com",
+   "time": "2026-12-28T12:50:32-06:00",
+   "tickers": [],
+   "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way.",
    "related": [
     {
      "name": "WTI crude",
      "symbol": "CL=F",
-     "change_pct": -1.11,
-     "price": 80.03,
+     "change_pct": 0.2,
+     "price": 81.09,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-27T19:20:21-06:00"
+     "as_of": "2026-12-28T03:20:15-06:00"
     }
    ]
   },
   {
-   "title": "Why is SK Hynix stock sliding today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5104247",
-   "source": "Investing.com",
-   "time": "2026-12-27T22:06:30-06:00",
+   "title": "The housing market is still struggling, but prices keep rising. Here's why",
+   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "source": "CNBC",
+   "time": "2026-12-28T12:35:11-06:00",
    "tickers": [],
-   "direction": "down",
+   "direction": "up",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Why is Japanese Yen US Dollar stock sliding today?",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-japanese-yen-us-dollar-stock-sliding-today-93CH-5104246",
-   "source": "Investing.com",
-   "time": "2026-12-27T22:05:14-06:00",
-   "tickers": [],
-   "direction": "down",
+   "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
+   "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
+   "source": "CNBC",
+   "time": "2026-12-28T12:21:59-06:00",
+   "tickers": [
+    "COIN"
+   ],
+   "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
+  },
+  {
+   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "source": "CNBC",
+   "time": "2026-12-28T11:31:11-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way.",
+   "related": [
+    {
+     "name": "WTI crude",
+     "symbol": "CL=F",
+     "change_pct": 0.2,
+     "price": 81.09,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-28T03:20:15-06:00"
+    }
+   ]
   },
   {
    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
    "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "source": "CNBC",
-   "time": "2026-12-27T22:04:59-06:00",
+   "time": "2026-12-28T11:16:45-06:00",
    "tickers": [
     "NVDA"
    ],
@@ -298,75 +324,55 @@
      "as_of": "2026-12-24T13:15:59-06:00"
     }
    ]
-  },
-  {
-   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "source": "CNBC",
-   "time": "2026-12-27T21:51:54-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "source": "CNBC",
-   "time": "2026-12-27T20:29:02-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
   }
  ],
- "news_fetched_at": "2026-12-28T00:57:30-06:00",
- "news_fetched_at_ct": "Dec 28, 2026, 12:57 AM CT",
+ "news_fetched_at": "2026-12-28T13:14:04-06:00",
+ "news_fetched_at_ct": "Dec 28, 2026, 1:14 PM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 48890.0,
+   "support": 47646.46,
    "resistance": 50352.34,
-   "last": 48990.62,
+   "last": 48314.92,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T19:30:27-06:00",
+   "as_of": "2026-12-28T03:30:21-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1566.1,
+   "support": 1520.53,
    "resistance": 1615.0,
-   "last": 1570.49,
+   "last": 1536.08,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T19:30:27-06:00",
+   "as_of": "2026-12-28T03:30:21-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 59.19,
+   "support": 57.97,
    "resistance": 61.3,
-   "last": 59.61,
+   "last": 58.79,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T19:30:27-06:00",
+   "as_of": "2026-12-28T03:30:21-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7846,
+   "support": 0.7629,
    "resistance": 0.81,
-   "last": 0.7861,
+   "last": 0.7684,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T19:30:27-06:00",
+   "as_of": "2026-12-28T03:30:22-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04764,
+   "support": 0.04665,
    "resistance": 0.04924,
-   "last": 0.04794,
+   "last": 0.04703,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-27T19:30:27-06:00",
+   "as_of": "2026-12-28T03:30:22-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
