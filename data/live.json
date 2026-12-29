@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T21:31:29-06:00",
- "generated_at_ct": "Dec 28, 2026, 9:31 PM CT",
+ "generated_at": "2026-12-29T06:06:54-06:00",
+ "generated_at_ct": "Dec 29, 2026, 6:06 AM CT",
  "snapshot": [
   {
    "key": "idx",
@@ -51,10 +51,10 @@
    "name": "VIX",
    "symbol": "^VIX",
    "kind": "volatility",
-   "price": 15.43,
-   "prev_close": 14.82,
-   "change_pct": 4.12,
-   "as_of": "2026-12-28T15:15:01-06:00",
+   "price": 16.02,
+   "prev_close": 15.43,
+   "change_pct": 3.82,
+   "as_of": "2026-12-29T05:51:46-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -73,10 +73,10 @@
    "name": "Dollar index",
    "symbol": "DX-Y.NYB",
    "kind": "fx",
-   "price": 106.445,
+   "price": 106.362,
    "prev_close": 106.4,
-   "change_pct": 0.04,
-   "as_of": "2026-12-28T21:21:16-06:00",
+   "change_pct": -0.04,
+   "as_of": "2026-12-29T05:56:46-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -84,10 +84,10 @@
    "name": "Gold",
    "symbol": "GC=F",
    "kind": "commodity",
-   "price": 3620.1,
+   "price": 3600.2,
    "prev_close": 3603.1001,
-   "change_pct": 0.47,
-   "as_of": "2026-12-28T21:21:15-06:00",
+   "change_pct": -0.08,
+   "as_of": "2026-12-29T05:56:44-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -95,10 +95,10 @@
    "name": "WTI crude",
    "symbol": "CL=F",
    "kind": "commodity",
-   "price": 80.83,
+   "price": 80.31,
    "prev_close": 79.89,
-   "change_pct": 1.18,
-   "as_of": "2026-12-28T21:20:58-06:00",
+   "change_pct": 0.53,
+   "as_of": "2026-12-29T05:56:41-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -106,10 +106,10 @@
    "name": "Bitcoin",
    "symbol": "BTC-USD",
    "kind": "crypto",
-   "price": 48946.86,
-   "prev_close": 49236.9883,
-   "change_pct": -0.59,
-   "as_of": "2026-12-28T21:31:11-06:00",
+   "price": 48206.82,
+   "prev_close": 48965.0312,
+   "change_pct": -1.55,
+   "as_of": "2026-12-29T06:06:38-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -117,10 +117,10 @@
    "name": "Ether",
    "symbol": "ETH-USD",
    "kind": "crypto",
-   "price": 1579.0,
-   "prev_close": 1577.5526,
-   "change_pct": 0.09,
-   "as_of": "2026-12-28T21:31:15-06:00",
+   "price": 1546.5,
+   "prev_close": 1572.8896,
+   "change_pct": -1.68,
+   "as_of": "2026-12-29T06:06:42-06:00",
    "source": "Yahoo Finance"
   }
  ],
@@ -206,47 +206,47 @@
  "ranges": [
   {
    "symbol": "BTC",
-   "support": 47646.46,
-   "resistance": 49222.97,
-   "last": 48939.13,
+   "support": 48110.76,
+   "resistance": 49240.0,
+   "last": 48194.98,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-28T21:31:24-06:00",
+   "as_of": "2026-12-29T06:06:51-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1520.53,
-   "resistance": 1583.8,
-   "last": 1578.33,
+   "support": 1530.56,
+   "resistance": 1585.5,
+   "last": 1546.2,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-28T21:31:24-06:00",
+   "as_of": "2026-12-29T06:06:51-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 57.97,
-   "resistance": 60.23,
-   "last": 60.08,
+   "support": 58.47,
+   "resistance": 60.4,
+   "last": 59.41,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-28T21:31:24-06:00",
+   "as_of": "2026-12-29T06:06:51-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7548,
-   "resistance": 0.7822,
-   "last": 0.7702,
+   "support": 0.7517,
+   "resistance": 0.7745,
+   "last": 0.7532,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-28T21:31:24-06:00",
+   "as_of": "2026-12-29T06:06:51-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04665,
-   "resistance": 0.04774,
-   "last": 0.04756,
+   "support": 0.0459,
+   "resistance": 0.04784,
+   "last": 0.04616,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-28T21:31:24-06:00",
+   "as_of": "2026-12-29T06:06:51-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
@@ -258,10 +258,10 @@
   "outcomes": [
    {
     "label": "Hike 25bps",
-    "prob": 88.5,
-    "bid": 88.0,
-    "ask": 89.0,
-    "last": 89.0
+    "prob": 87.5,
+    "bid": 87.0,
+    "ask": 88.0,
+    "last": 88.0
    },
    {
     "label": "Fed maintains rate",
@@ -292,7 +292,7 @@
     "last": 1.0
    }
   ],
-  "fetched_at": "2026-12-28T21:31:19-06:00",
+  "fetched_at": "2026-12-29T06:06:49-06:00",
   "source": "Kalshi public trade API",
   "polymarket": {
    "title": "Fed Decision in January?",
@@ -304,7 +304,7 @@
     },
     {
      "label": "No change",
-     "prob": 11.5
+     "prob": 12.5
     },
     {
      "label": "50+ bps increase",
@@ -323,13 +323,6 @@
   }
  },
  "calendar": [
-  {
-   "time": "2026-12-28T08:30-06:00",
-   "event": "President Trump Speaks",
-   "impact": "Medium",
-   "forecast": null,
-   "prior": null
-  },
   {
    "time": "2026-12-30T13:00-06:00",
    "event": "FOMC Meeting Minutes",
