@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-30T00:49:47-06:00",
- "generated_at_ct": "Dec 30, 2026, 12:49 AM CT",
+ "generated_at": "2026-12-30T10:17:44-06:00",
+ "generated_at_ct": "Dec 30, 2026, 10:17 AM CT",
  "export": {
-  "generated_at": "2026-12-30T00:49:47-06:00",
-  "generated_at_ct": "Dec 30, 2026, 12:49 AM CT",
+  "generated_at": "2026-12-30T10:17:44-06:00",
+  "generated_at_ct": "Dec 30, 2026, 10:17 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
  "brief": {
   "item": "auto-brief",
   "kind": "template",
-  "headline": "Ether -2.08% to $1,540.2. Kalshi Hike 25bps 86.5%.",
+  "headline": "Ether +2.46% to $1,574.08. Kalshi Hike 25bps 86.5%.",
   "stories": [
    {
-    "icon": "▼",
-    "text": "Ether -2.08% to $1,540.2 versus the prior close",
+    "icon": "▲",
+    "text": "Ether +2.46% to $1,574.08 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▲",
+    "text": "Bitcoin +1.3% to $48,658.78 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▼",
-    "text": "WTI crude -1.88% to $78.39 versus the prior close",
+    "text": "WTI crude -1.25% to $77.94 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
-    "icon": "▼",
-    "text": "Bitcoin -1.71% to $48,127.56 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▼",
-    "text": "Gold -1.46% to $3,550.4 versus the prior close",
+    "icon": "▲",
+    "text": "VIX +0.78% to 15.55 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -44,36 +44,36 @@
    },
    {
     "icon": "“",
-    "text": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-    "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+    "text": "Chip stocks face further 10% to 15% downside as BofA warns of slowing AI spending",
+    "url": "https://www.proactiveinvestors.com/companies/news/1104149/chip-stocks-face-further-10-to-15-downside-as-bofa-warns-of-slowing-ai-spending-1104149.html?.tsrc=rss",
+    "sources": "proactiveinvestors.com"
+   },
+   {
+    "icon": "“",
+    "text": "Stocks fall as traders brace for Fed minutes: Live updates",
+    "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
     "sources": "CNBC"
    },
    {
     "icon": "“",
-    "text": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-    "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-    "sources": "CNBC"
-   },
-   {
-    "icon": "“",
-    "text": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
-    "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-    "sources": "fool.com"
+    "text": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
+    "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA?.tsrc=rss",
+    "sources": "stocktwits.com"
    }
   ],
-  "could_move": "The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is -1.71% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is +0.56% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 86.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is -0.61% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together. 10-yr yield is +0.56% versus the prior close (Yahoo Finance). Possibility, not a call.",
   "watch": "Next on the US calendar: FOMC Meeting Minutes (High impact, Forex Factory).",
-  "posted_at": "2026-12-30T00:49:47-06:00",
-  "posted_at_ct": "Dec 30, 2026, 12:49 AM CT",
+  "posted_at": "2026-12-30T10:17:44-06:00",
+  "posted_at_ct": "Dec 30, 2026, 10:17 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
   {
    "ticker": "NVDA",
-   "text": "NVDA -1.23% (last 140.11)",
+   "text": "NVDA -1.91% (last 137.44)",
    "source": "Yahoo Finance",
-   "as_of": "2026-12-29T15:00:00-06:00",
+   "as_of": "2026-12-30T10:17:45-06:00",
    "direction": "down"
   },
   {
@@ -128,62 +128,11 @@
  ],
  "news": [
   {
-   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "source": "CNBC",
-   "time": "2026-12-30T00:44:35-06:00",
+   "title": "Chip stocks face further 10% to 15% downside as BofA warns of slowing AI spending",
+   "url": "https://www.proactiveinvestors.com/companies/news/1104149/chip-stocks-face-further-10-to-15-downside-as-bofa-warns-of-slowing-ai-spending-1104149.html?.tsrc=rss",
+   "source": "proactiveinvestors.com",
+   "time": "2026-12-30T10:10:00-06:00",
    "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
-   "related": [
-    {
-     "name": "Bitcoin",
-     "symbol": "BTC-USD",
-     "change_pct": -1.71,
-     "price": 48127.56,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-29T19:28:18-06:00"
-    },
-    {
-     "name": "Ether",
-     "symbol": "ETH-USD",
-     "change_pct": -2.08,
-     "price": 1540.2,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-29T19:28:19-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "source": "CNBC",
-   "time": "2026-12-30T00:44:16-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
-   "related": [
-    {
-     "name": "10-yr yield",
-     "symbol": "^TNX",
-     "change_pct": 0.56,
-     "price": 5.064,
-     "kind": "rate",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-29T13:59:53-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
-   "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-30T00:20:02-06:00",
-   "tickers": [
-    "NVDA"
-   ],
    "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
    "related": [
@@ -199,12 +148,12 @@
    ]
   },
   {
-   "title": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
-   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
-   "source": "Investing.com",
-   "time": "2026-12-30T00:13:04-06:00",
+   "title": "Stocks fall as traders brace for Fed minutes: Live updates",
+   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "source": "CNBC",
+   "time": "2026-12-30T10:09:35-06:00",
    "tickers": [],
-   "direction": "unclear",
+   "direction": "down",
    "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
    "related": [
     {
@@ -219,114 +168,113 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -1.46,
-     "price": 3550.4,
+     "change_pct": 0.13,
+     "price": 3569.0,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-29T19:18:21-06:00"
+     "as_of": "2026-12-30T02:19:14-06:00"
     }
    ]
   },
   {
-   "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
-   "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD?.tsrc=rss",
+   "title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
+   "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA?.tsrc=rss",
    "source": "stocktwits.com",
-   "time": "2026-12-30T00:06:07-06:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "direction": "up",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
-   "related": [
-    {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": -0.61,
-     "price": 24936.332,
-     "kind": "index",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-29T16:15:59-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
-   "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv?.tsrc=rss",
-   "source": "stocktwits.com",
-   "time": "2026-12-30T00:00:47-06:00",
-   "tickers": [
-    "NVDA"
-   ],
+   "time": "2026-12-30T10:08:08-06:00",
+   "tickers": [],
    "direction": "mixed",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.79%",
-   "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-079-5107095",
-   "source": "Investing.com",
-   "time": "2026-12-30T00:00:04-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
-   "url": "https://finance.yahoo.com/energy/articles/oil-prices-slip-massive-u-060000259.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "2026-12-30T00:00:00-06:00",
-   "tickers": [],
-   "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way.",
    "related": [
     {
      "name": "WTI crude",
      "symbol": "CL=F",
-     "change_pct": -1.88,
-     "price": 78.39,
+     "change_pct": -1.25,
+     "price": 77.94,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-29T19:18:07-06:00"
+     "as_of": "2026-12-30T02:19:15-06:00"
     }
    ]
   },
   {
-   "title": "U.S. stock futures tick higher ahead of Fed minutes",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-   "source": "Investing.com",
-   "time": "2026-12-29T23:40:09-06:00",
+   "title": "Why the death cross may be Wall Street's most overrated warning sign",
+   "url": "https://finance.yahoo.com/video/why-the-death-cross-may-be-wall-streets-most-overrated-warning-sign-160554392.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2026-12-30T10:05:54-06:00",
    "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China",
+   "url": "https://www.fool.com/investing/2026/12/30/prediction-here-s-where-nvidia-stock-will-be-at-the-end-of-2028-if-its-best-ai-chips-stay-off-limits-to-china/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2026-12-30T10:03:02-06:00",
+   "tickers": [
+    "NVDA"
+   ],
    "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
    "related": [
     {
-     "name": "10-yr yield",
-     "symbol": "^TNX",
-     "change_pct": 0.56,
-     "price": 5.064,
-     "kind": "rate",
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": -0.61,
+     "price": 24936.332,
+     "kind": "index",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-29T13:59:53-06:00"
-    },
-    {
-     "name": "Gold",
-     "symbol": "GC=F",
-     "change_pct": -1.46,
-     "price": 3550.4,
-     "kind": "commodity",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-29T19:18:21-06:00"
+     "as_of": "2026-12-29T16:15:59-06:00"
     }
    ]
   },
   {
-   "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "time": "2026-12-29T23:31:38-06:00",
+   "title": "Norway stocks lower at close of trade; Oslo OBX down 0.13%",
+   "url": "https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-013-5107574",
+   "source": "Investing.com",
+   "time": "2026-12-30T09:55:28-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Israel stocks higher at close of trade; TA 35 up 0.14%",
+   "url": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-014-5107572",
+   "source": "Investing.com",
+   "time": "2026-12-30T09:55:03-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "SpaceX shares fall after report it used Anthropic’s AI to train Grok",
+   "url": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
+   "source": "Investing.com",
+   "time": "2026-12-30T09:54:28-06:00",
+   "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "EHang stock rises after receiving first eVTOL operator cert abroad",
+   "url": "https://www.investing.com/news/stock-market-news/ehang-stock-rises-after-receiving-first-evtol-operator-cert-abroad-5107570",
+   "source": "Investing.com",
+   "time": "2026-12-30T09:53:11-06:00",
    "tickers": [],
    "direction": "up",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+   "url": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
+   "source": "CNBC",
+   "time": "2026-12-30T09:35:46-06:00",
+   "tickers": [],
+   "direction": "unclear",
    "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
    "related": [
     {
@@ -341,82 +289,101 @@
     {
      "name": "Gold",
      "symbol": "GC=F",
-     "change_pct": -1.46,
-     "price": 3550.4,
+     "change_pct": 0.13,
+     "price": 3569.0,
      "kind": "commodity",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-29T19:18:21-06:00"
+     "as_of": "2026-12-30T02:19:14-06:00"
     }
    ]
   },
   {
-   "title": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%",
-   "url": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-002-5107090",
-   "source": "Investing.com",
-   "time": "2026-12-29T23:30:04-06:00",
+   "title": "Our top 10 things to watch in the stock market Wednesday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "source": "CNBC",
+   "time": "2026-12-30T08:17:33-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "source": "CNBC",
-   "time": "2026-12-29T22:51:27-06:00",
+   "time": "2026-12-30T07:48:35-06:00",
    "tickers": [],
    "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
+   "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 0.56,
+     "price": 5.064,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-29T13:59:53-06:00"
+    },
+    {
+     "name": "Gold",
+     "symbol": "GC=F",
+     "change_pct": 0.13,
+     "price": 3569.0,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-30T02:19:14-06:00"
+    }
+   ]
   }
  ],
- "news_fetched_at": "2026-12-30T00:49:47-06:00",
- "news_fetched_at_ct": "Dec 30, 2026, 12:49 AM CT",
+ "news_fetched_at": "2026-12-30T10:17:44-06:00",
+ "news_fetched_at_ct": "Dec 30, 2026, 10:17 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 47676.0,
-   "resistance": 49240.0,
-   "last": 48125.06,
+   "support": 47640.41,
+   "resistance": 48826.0,
+   "last": 48658.79,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-29T19:28:26-06:00",
+   "as_of": "2026-12-30T02:29:20-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
    "support": 1522.14,
-   "resistance": 1585.5,
-   "last": 1538.42,
+   "resistance": 1579.84,
+   "last": 1574.4,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-29T19:28:26-06:00",
+   "as_of": "2026-12-30T02:29:20-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
    "support": 58.6,
-   "resistance": 60.4,
-   "last": 59.44,
+   "resistance": 60.35,
+   "last": 60.25,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-29T19:28:26-06:00",
+   "as_of": "2026-12-30T02:29:21-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
    "support": 0.7432,
-   "resistance": 0.7738,
-   "last": 0.7499,
+   "resistance": 0.7625,
+   "last": 0.7567,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-29T19:28:26-06:00",
+   "as_of": "2026-12-30T02:29:21-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04564,
-   "resistance": 0.04784,
-   "last": 0.04626,
+   "support": 0.0456,
+   "resistance": 0.047,
+   "last": 0.04671,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-29T19:28:26-06:00",
+   "as_of": "2026-12-30T02:29:21-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
