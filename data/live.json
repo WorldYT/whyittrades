@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-31T12:04:32-06:00",
- "generated_at_ct": "Dec 31, 2026, 12:04 PM CT",
+ "generated_at": "2026-12-31T17:50:21-06:00",
+ "generated_at_ct": "Dec 31, 2026, 5:50 PM CT",
  "snapshot": [
   {
    "key": "idx",
    "name": "S&P 500",
    "symbol": "^GSPC",
    "kind": "index",
-   "price": 7229.63,
+   "price": 7265.61,
    "prev_close": 7331.4399,
-   "change_pct": -1.39,
-   "as_of": "2026-12-31T12:04:24-06:00",
+   "change_pct": -0.9,
+   "as_of": "2026-12-31T15:30:26-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -18,10 +18,10 @@
    "name": "Nasdaq",
    "symbol": "^IXIC",
    "kind": "index",
-   "price": 24330.055,
+   "price": 24493.168,
    "prev_close": 24729.8203,
-   "change_pct": -1.62,
-   "as_of": "2026-12-31T12:04:21-06:00",
+   "change_pct": -0.96,
+   "as_of": "2026-12-31T16:15:59-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -29,10 +29,10 @@
    "name": "Dow",
    "symbol": "^DJI",
    "kind": "index",
-   "price": 49307.7,
+   "price": 49520.78,
    "prev_close": 49962.5117,
-   "change_pct": -1.31,
-   "as_of": "2026-12-31T12:04:24-06:00",
+   "change_pct": -0.88,
+   "as_of": "2026-12-31T15:30:41-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -40,10 +40,10 @@
    "name": "Russell 2000",
    "symbol": "^RUT",
    "kind": "index",
-   "price": 2601.0603,
+   "price": 2621.4421,
    "prev_close": 2645.1799,
-   "change_pct": -1.67,
-   "as_of": "2026-12-31T11:49:20-06:00",
+   "change_pct": -0.9,
+   "as_of": "2026-12-31T15:30:06-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -51,10 +51,10 @@
    "name": "VIX",
    "symbol": "^VIX",
    "kind": "volatility",
-   "price": 19.21,
+   "price": 17.69,
    "prev_close": 16.82,
-   "change_pct": 14.21,
-   "as_of": "2026-12-31T11:49:16-06:00",
+   "change_pct": 5.17,
+   "as_of": "2026-12-31T15:15:01-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -62,10 +62,10 @@
    "name": "10-yr yield",
    "symbol": "^TNX",
    "kind": "rate",
-   "price": 5.189,
+   "price": 5.2,
    "prev_close": 5.056,
-   "change_pct": 2.63,
-   "as_of": "2026-12-31T11:49:14-06:00",
+   "change_pct": 2.85,
+   "as_of": "2026-12-31T13:59:54-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -73,10 +73,10 @@
    "name": "Dollar index",
    "symbol": "DX-Y.NYB",
    "kind": "fx",
-   "price": 107.414,
+   "price": 107.447,
    "prev_close": 107.0,
-   "change_pct": 0.39,
-   "as_of": "2026-12-31T11:54:21-06:00",
+   "change_pct": 0.42,
+   "as_of": "2026-12-31T17:00:03-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -108,10 +108,10 @@
    "name": "Bitcoin",
    "symbol": "BTC-USD",
    "kind": "crypto",
-   "price": 49051.42,
+   "price": 49336.98,
    "prev_close": 49938.2031,
-   "change_pct": -1.78,
-   "as_of": "2026-12-31T12:04:23-06:00",
+   "change_pct": -1.2,
+   "as_of": "2026-12-31T17:50:07-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -119,10 +119,10 @@
    "name": "Ether",
    "symbol": "ETH-USD",
    "kind": "crypto",
-   "price": 1579.02,
+   "price": 1596.29,
    "prev_close": 1594.5569,
-   "change_pct": -0.97,
-   "as_of": "2026-12-31T12:04:23-06:00",
+   "change_pct": 0.11,
+   "as_of": "2026-12-31T17:50:01-06:00",
    "source": "Yahoo Finance"
   }
  ],
@@ -130,125 +130,125 @@
   {
    "name": "Tech",
    "symbol": "XLK",
-   "change_pct": -1.89,
-   "price": 162.13,
-   "as_of": "2026-12-31T12:04:24-06:00"
+   "change_pct": -1.37,
+   "price": 162.99,
+   "as_of": "2026-12-31T15:00:00-06:00"
   },
   {
    "name": "Energy",
    "symbol": "XLE",
-   "change_pct": -0.24,
-   "price": 62.52,
-   "as_of": "2026-12-31T12:04:26-06:00"
+   "change_pct": 0.11,
+   "price": 62.74,
+   "as_of": "2026-12-31T15:00:00-06:00"
   },
   {
    "name": "Financials",
    "symbol": "XLF",
-   "change_pct": -1.18,
-   "price": 54.775,
-   "as_of": "2026-12-31T12:04:24-06:00"
+   "change_pct": -0.96,
+   "price": 54.9,
+   "as_of": "2026-12-31T15:00:00-06:00"
   },
   {
    "name": "Health care",
    "symbol": "XLV",
-   "change_pct": -0.87,
-   "price": 179.13,
-   "as_of": "2026-12-31T12:03:45-06:00"
+   "change_pct": -0.58,
+   "price": 179.66,
+   "as_of": "2026-12-31T15:00:00-06:00"
   },
   {
    "name": "Cons. disc.",
    "symbol": "XLY",
-   "change_pct": -1.38,
-   "price": 116.06,
-   "as_of": "2026-12-31T12:04:20-06:00"
+   "change_pct": -0.72,
+   "price": 116.83,
+   "as_of": "2026-12-31T15:00:00-06:00"
   },
   {
    "name": "Cons. staples",
    "symbol": "XLP",
-   "change_pct": -0.6,
-   "price": 87.575,
-   "as_of": "2026-12-31T12:04:10-06:00"
+   "change_pct": -0.25,
+   "price": 87.88,
+   "as_of": "2026-12-31T15:00:00-06:00"
   },
   {
    "name": "Industrials",
    "symbol": "XLI",
-   "change_pct": -1.84,
-   "price": 164.805,
-   "as_of": "2026-12-31T12:04:24-06:00"
+   "change_pct": -1.49,
+   "price": 165.39,
+   "as_of": "2026-12-31T15:00:00-06:00"
   },
   {
    "name": "Utilities",
    "symbol": "XLU",
-   "change_pct": -1.01,
-   "price": 42.565,
-   "as_of": "2026-12-31T12:04:00-06:00"
+   "change_pct": -0.88,
+   "price": 42.62,
+   "as_of": "2026-12-31T15:40:01-06:00"
   },
   {
    "name": "Materials",
    "symbol": "XLB",
-   "change_pct": -0.58,
-   "price": 48.845,
-   "as_of": "2026-12-31T12:03:54-06:00"
+   "change_pct": -0.43,
+   "price": 48.92,
+   "as_of": "2026-12-31T15:00:00-06:00"
   },
   {
    "name": "Real estate",
    "symbol": "XLRE",
-   "change_pct": -1.17,
-   "price": 43.77,
-   "as_of": "2026-12-31T12:04:27-06:00"
+   "change_pct": -1.33,
+   "price": 43.7,
+   "as_of": "2026-12-31T15:00:00-06:00"
   },
   {
    "name": "Comm. svcs",
    "symbol": "XLC",
-   "change_pct": -1.23,
-   "price": 113.095,
-   "as_of": "2026-12-31T12:04:05-06:00"
+   "change_pct": -0.51,
+   "price": 113.92,
+   "as_of": "2026-12-31T15:00:00-06:00"
   }
  ],
  "ranges": [
   {
    "symbol": "BTC",
-   "support": 48134.89,
+   "support": 48800.0,
    "resistance": 51656.6,
-   "last": 49050.76,
+   "last": 49308.49,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T12:04:29-06:00",
+   "as_of": "2026-12-31T17:50:14-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1549.02,
+   "support": 1575.0,
    "resistance": 1658.9,
-   "last": 1579.08,
+   "last": 1596.07,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T12:04:29-06:00",
+   "as_of": "2026-12-31T17:50:14-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 58.39,
+   "support": 58.97,
    "resistance": 63.0,
-   "last": 59.28,
+   "last": 59.65,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T12:04:29-06:00",
+   "as_of": "2026-12-31T17:50:15-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
    "support": 0.7311,
    "resistance": 0.7767,
-   "last": 0.7367,
+   "last": 0.7388,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T12:04:29-06:00",
+   "as_of": "2026-12-31T17:50:15-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04533,
+   "support": 0.04572,
    "resistance": 0.04832,
-   "last": 0.04602,
+   "last": 0.04604,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T12:04:29-06:00",
+   "as_of": "2026-12-31T17:50:15-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
@@ -270,7 +270,7 @@
     "prob": 9.5,
     "bid": 9.0,
     "ask": 10.0,
-    "last": 10.0
+    "last": 9.0
    },
    {
     "label": "Hike >25bps",
@@ -294,7 +294,7 @@
     "last": 1.0
    }
   ],
-  "fetched_at": "2026-12-31T12:04:26-06:00",
+  "fetched_at": "2026-12-31T17:50:10-06:00",
   "source": "Kalshi public trade API",
   "polymarket": {
    "title": "Fed Decision in January?",
