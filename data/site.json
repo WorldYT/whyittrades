@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-01T06:57:23-06:00",
- "generated_at_ct": "Jan 1, 2027, 6:57 AM CT",
+ "generated_at": "2027-01-01T16:20:30-06:00",
+ "generated_at_ct": "Jan 1, 2027, 4:20 PM CT",
  "export": {
-  "generated_at": "2027-01-01T06:57:23-06:00",
-  "generated_at_ct": "Jan 1, 2027, 6:57 AM CT",
+  "generated_at": "2027-01-01T16:20:30-06:00",
+  "generated_at_ct": "Jan 1, 2027, 4:20 PM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
  "brief": {
   "item": "auto-brief",
   "kind": "template",
-  "headline": "VIX +5.17% to 17.69. Kalshi Hike 25bps 89.5%.",
+  "headline": "VIX +5.17% to 17.69. Kalshi Hike 25bps 90.5%.",
   "stories": [
    {
     "icon": "▲",
@@ -24,17 +24,17 @@
    },
    {
     "icon": "▼",
-    "text": "Bitcoin -1.68% to $49,098.32 versus the prior close",
+    "text": "Bitcoin -2.61% to $48,038.12 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▼",
-    "text": "WTI crude -1.25% to $77.94 versus the prior close",
+    "text": "Ether -1.45% to $1,574.4 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "%",
-    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 89.5%; Fed maintains rate 8.5%",
+    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 90.5%; Fed maintains rate 8.5%",
     "sources": "Kalshi public trade API"
    },
    {
@@ -44,38 +44,31 @@
    },
    {
     "icon": "“",
-    "text": "Nike Tops the 2027 Dogs of the Dow. Can It Afford the Dividend?",
-    "url": "https://247wallst.com/investing/2027/01/01/nike-tops-the-2027-dogs-of-the-dow-can-it-afford-the-dividend/?.tsrc=rss",
+    "text": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
+    "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/?.tsrc=rss",
+    "sources": "fool.com"
+   },
+   {
+    "icon": "“",
+    "text": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
+    "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/?.tsrc=rss",
     "sources": "247wallst.com"
    },
    {
     "icon": "“",
-    "text": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
-    "url": "https://247wallst.com/investing/2027/01/01/nvidia-has-lost-nearly-26-this-year-anyone-investing-in-the-stock-should-circle-jan-15/?.tsrc=rss",
-    "sources": "247wallst.com"
-   },
-   {
-    "icon": "“",
-    "text": "How Much Further Could Take-Two Stock Fall?",
-    "url": "https://www.trefis.com/stock/ttwo/articles/640645/how-much-further-could-take-two-stock-fall/2026-12-31?.tsrc=rss",
-    "sources": "trefis.com"
+    "text": "Every major Wall Street S&P 500 price target for 2027",
+    "url": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more?.tsrc=rss",
+    "sources": "thestreet.com"
    }
   ],
-  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is -0.96% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way. WTI crude is -1.25% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 89.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is -2.61% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together. 10-yr yield is +2.85% versus the prior close (Yahoo Finance). Possibility, not a call.",
   "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2027-01-01T06:57:23-06:00",
-  "posted_at_ct": "Jan 1, 2027, 6:57 AM CT",
+  "posted_at": "2027-01-01T16:20:30-06:00",
+  "posted_at_ct": "Jan 1, 2027, 4:20 PM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
-  {
-   "ticker": "NVDA",
-   "text": "NVDA -1.33% (last 134.85)",
-   "source": "Yahoo Finance",
-   "as_of": "2026-12-31T15:00:00-06:00",
-   "direction": "down"
-  },
   {
    "ticker": "XLI",
    "text": "XLI -1.49% (last 165.39)",
@@ -124,76 +117,158 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-31T15:00:00-06:00",
    "direction": "down"
+  },
+  {
+   "ticker": "XLC",
+   "text": "XLC -0.51% (last 113.92)",
+   "source": "Yahoo Finance (S&P sector ETF)",
+   "as_of": "2026-12-31T15:00:00-06:00",
+   "direction": "down"
   }
  ],
  "news": [
   {
-   "title": "Nike Tops the 2027 Dogs of the Dow. Can It Afford the Dividend?",
-   "url": "https://247wallst.com/investing/2027/01/01/nike-tops-the-2027-dogs-of-the-dow-can-it-afford-the-dividend/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2027-01-01T06:37:23-06:00",
+   "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
+   "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2027-01-01T16:05:09-06:00",
    "tickers": [],
    "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
-   "url": "https://247wallst.com/investing/2027/01/01/nvidia-has-lost-nearly-26-this-year-anyone-investing-in-the-stock-should-circle-jan-15/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2027-01-01T06:33:21-06:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
    "related": [
     {
-     "name": "Nasdaq",
-     "symbol": "^IXIC",
-     "change_pct": -0.96,
-     "price": 24493.168,
-     "kind": "index",
+     "name": "Bitcoin",
+     "symbol": "BTC-USD",
+     "change_pct": -2.61,
+     "price": 48038.12,
+     "kind": "crypto",
      "source": "Yahoo Finance",
-     "as_of": "2026-12-31T16:15:59-06:00"
+     "as_of": "2027-01-01T15:37:28-06:00"
+    },
+    {
+     "name": "Ether",
+     "symbol": "ETH-USD",
+     "change_pct": -1.45,
+     "price": 1574.4,
+     "kind": "crypto",
+     "source": "Yahoo Finance",
+     "as_of": "2027-01-01T15:37:28-06:00"
     }
    ]
   },
   {
-   "title": "How Much Further Could Take-Two Stock Fall?",
-   "url": "https://www.trefis.com/stock/ttwo/articles/640645/how-much-further-could-take-two-stock-fall/2026-12-31?.tsrc=rss",
-   "source": "trefis.com",
-   "time": "2027-01-01T06:32:43-06:00",
+   "title": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
+   "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/?.tsrc=rss",
+   "source": "247wallst.com",
+   "time": "2027-01-01T16:02:08-06:00",
    "tickers": [],
-   "direction": "down",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
+   "related": [
+    {
+     "name": "Bitcoin",
+     "symbol": "BTC-USD",
+     "change_pct": -2.61,
+     "price": 48038.12,
+     "kind": "crypto",
+     "source": "Yahoo Finance",
+     "as_of": "2027-01-01T15:37:28-06:00"
+    },
+    {
+     "name": "Ether",
+     "symbol": "ETH-USD",
+     "change_pct": -1.45,
+     "price": 1574.4,
+     "kind": "crypto",
+     "source": "Yahoo Finance",
+     "as_of": "2027-01-01T15:37:28-06:00"
+    }
+   ]
   },
   {
-   "title": "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled",
-   "url": "https://www.trefis.com/stock/asts/articles/640675/what-matters-now-for-asts-stock/2026-12-31?.tsrc=rss",
-   "source": "trefis.com",
-   "time": "2027-01-01T06:32:43-06:00",
-   "tickers": [],
-   "direction": "down",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Humanoid Robots Will Take Over CES 2027. The 1 Stock I'd Buy Before the Show -- and the 1 I'd Avoid.",
-   "url": "https://www.fool.com/investing/2027/01/01/humanoid-robots-will-take-over-ces-2027-the-1-stock-id-buy-before-the-show-and-the-1-id-avoid/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2027-01-01T06:20:02-06:00",
+   "title": "Every major Wall Street S&P 500 price target for 2027",
+   "url": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more?.tsrc=rss",
+   "source": "thestreet.com",
+   "time": "2027-01-01T15:50:35-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
-   "url": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+   "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
+   "url": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2027-01-01T15:35:01-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+   "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
    "source": "Investing.com",
-   "time": "2027-01-01T05:00:16-06:00",
+   "time": "2027-01-01T13:00:49-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 2.85,
+     "price": 5.2,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-31T13:59:54-06:00"
+    },
+    {
+     "name": "Gold",
+     "symbol": "GC=F",
+     "change_pct": 0.13,
+     "price": 3569.0,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-30T02:19:14-06:00"
+    }
+   ]
+  },
+  {
+   "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+   "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+   "source": "Investing.com",
+   "time": "2027-01-01T11:54:10-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
+   "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+   "source": "Reuters via Investing.com",
+   "time": "2027-01-01T10:42:19-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+   "url": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+   "source": "Investing.com",
+   "time": "2027-01-01T10:36:14-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+   "source": "CNBC",
+   "time": "2027-01-01T08:12:09-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
@@ -248,85 +323,55 @@
      "as_of": "2026-12-31T15:30:26-06:00"
     }
    ]
-  },
-  {
-   "title": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
-   "url": "https://www.cnbc.com/2026/12/31/investor-dan-niles-likes-these-stocks-in-2027-and-cash-heres-why.html",
-   "source": "CNBC",
-   "time": "2026-12-31T12:48:04-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
-   "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
-   "source": "CNBC",
-   "time": "2026-12-31T12:23:08-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-   "source": "CNBC",
-   "time": "2026-12-31T12:06:35-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
   }
  ],
- "news_fetched_at": "2027-01-01T06:57:23-06:00",
- "news_fetched_at_ct": "Jan 1, 2027, 6:57 AM CT",
+ "news_fetched_at": "2027-01-01T16:20:30-06:00",
+ "news_fetched_at_ct": "Jan 1, 2027, 4:20 PM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 48800.0,
-   "resistance": 51369.38,
-   "last": 49106.6,
+   "support": 47645.0,
+   "resistance": 49656.21,
+   "last": 48048.67,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T23:55:00-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1575.0,
-   "resistance": 1654.1,
-   "last": 1592.54,
+   "support": 1560.55,
+   "resistance": 1628.04,
+   "last": 1575.08,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T23:55:00-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 58.97,
-   "resistance": 63.0,
-   "last": 59.85,
+   "support": 58.99,
+   "resistance": 61.23,
+   "last": 59.45,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T23:55:00-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7311,
-   "resistance": 0.7686,
-   "last": 0.7395,
+   "support": 0.735,
+   "resistance": 0.7547,
+   "last": 0.7385,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T23:55:00-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04572,
-   "resistance": 0.04831,
-   "last": 0.04601,
+   "support": 0.04426,
+   "resistance": 0.04682,
+   "last": 0.04452,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T23:55:00-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
