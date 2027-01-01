@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T08:43:10-06:00",
- "generated_at_ct": "Jan 1, 2027, 8:43 AM CT",
+ "generated_at": "2027-01-01T15:37:43-06:00",
+ "generated_at_ct": "Jan 1, 2027, 3:37 PM CT",
  "snapshot": [
   {
    "key": "idx",
@@ -40,7 +40,7 @@
    "name": "Russell 2000",
    "symbol": "^RUT",
    "kind": "index",
-   "price": 2621.442,
+   "price": 2621.4421,
    "prev_close": 2645.1799,
    "change_pct": -0.9,
    "as_of": "2026-12-31T15:30:06-06:00",
@@ -108,10 +108,10 @@
    "name": "Bitcoin",
    "symbol": "BTC-USD",
    "kind": "crypto",
-   "price": 48905.5,
+   "price": 48038.12,
    "prev_close": 49323.1875,
-   "change_pct": -0.85,
-   "as_of": "2027-01-01T08:42:59-06:00",
+   "change_pct": -2.61,
+   "as_of": "2027-01-01T15:37:28-06:00",
    "source": "Yahoo Finance"
   },
   {
@@ -119,10 +119,10 @@
    "name": "Ether",
    "symbol": "ETH-USD",
    "kind": "crypto",
-   "price": 1608.16,
+   "price": 1574.4,
    "prev_close": 1597.6094,
-   "change_pct": 0.66,
-   "as_of": "2027-01-01T08:43:00-06:00",
+   "change_pct": -1.45,
+   "as_of": "2027-01-01T15:37:28-06:00",
    "source": "Yahoo Finance"
   }
  ],
@@ -208,47 +208,47 @@
  "ranges": [
   {
    "symbol": "BTC",
-   "support": 48629.27,
-   "resistance": 50750.0,
-   "last": 48928.66,
+   "support": 47645.0,
+   "resistance": 49656.21,
+   "last": 48048.67,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T08:43:07-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1575.0,
-   "resistance": 1637.53,
-   "last": 1609.1,
+   "support": 1560.55,
+   "resistance": 1628.04,
+   "last": 1575.08,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T08:43:07-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 58.97,
-   "resistance": 61.52,
-   "last": 60.41,
+   "support": 58.99,
+   "resistance": 61.23,
+   "last": 59.45,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T08:43:07-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.7311,
-   "resistance": 0.7519,
-   "last": 0.7435,
+   "support": 0.735,
+   "resistance": 0.7547,
+   "last": 0.7385,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T08:43:07-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04572,
-   "resistance": 0.04743,
-   "last": 0.04624,
+   "support": 0.04426,
+   "resistance": 0.04682,
+   "last": 0.04452,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T08:43:08-06:00",
+   "as_of": "2027-01-01T15:37:36-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
@@ -263,7 +263,7 @@
     "prob": 90.5,
     "bid": 90.0,
     "ask": 91.0,
-    "last": 90.0
+    "last": 91.0
    },
    {
     "label": "Fed maintains rate",
@@ -277,7 +277,7 @@
     "prob": 1.5,
     "bid": 1.0,
     "ask": 2.0,
-    "last": 1.0
+    "last": 2.0
    },
    {
     "label": "Cut >25bps",
@@ -294,7 +294,7 @@
     "last": 1.0
    }
   ],
-  "fetched_at": "2027-01-01T08:43:04-06:00",
+  "fetched_at": "2027-01-01T15:37:31-06:00",
   "source": "Kalshi public trade API",
   "polymarket": {
    "title": "Fed Decision in January?",
