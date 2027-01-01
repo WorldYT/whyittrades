@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T19:27:07-06:00",
- "generated_at_ct": "Dec 31, 2026, 7:27 PM CT",
+ "generated_at": "2027-01-01T06:57:23-06:00",
+ "generated_at_ct": "Jan 1, 2027, 6:57 AM CT",
  "export": {
-  "generated_at": "2026-12-31T19:27:07-06:00",
-  "generated_at_ct": "Dec 31, 2026, 7:27 PM CT",
+  "generated_at": "2027-01-01T06:57:23-06:00",
+  "generated_at_ct": "Jan 1, 2027, 6:57 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -24,47 +24,47 @@
    },
    {
     "icon": "▼",
-    "text": "WTI crude -1.25% to $77.94 versus the prior close",
+    "text": "Bitcoin -1.68% to $49,098.32 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "▼",
-    "text": "Bitcoin -1.2% to $49,336.98 versus the prior close",
+    "text": "WTI crude -1.25% to $77.94 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
     "icon": "%",
-    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 89.5%; Fed maintains rate 9.5%",
+    "text": "Kalshi, Fed decision in Jan 2027?: Hike 25bps 89.5%; Fed maintains rate 8.5%",
     "sources": "Kalshi public trade API"
    },
    {
     "icon": "%",
-    "text": "Polymarket, Fed Decision in January?: 25 bps increase 90.5%",
+    "text": "Polymarket, Fed Decision in January?: 25 bps increase 91.5%",
     "sources": "Polymarket Gamma API"
    },
    {
     "icon": "“",
-    "text": "Why Hycroft Mining Stock Eked out a Gain on Thursday",
-    "url": "https://www.fool.com/investing/2026/12/31/why-hycroft-mining-stock-eked-out-a-gain-on-thursday/?.tsrc=rss",
-    "sources": "fool.com"
+    "text": "Nike Tops the 2027 Dogs of the Dow. Can It Afford the Dividend?",
+    "url": "https://247wallst.com/investing/2027/01/01/nike-tops-the-2027-dogs-of-the-dow-can-it-afford-the-dividend/?.tsrc=rss",
+    "sources": "247wallst.com"
    },
    {
     "icon": "“",
-    "text": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
-    "url": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss",
-    "sources": "fool.com"
+    "text": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
+    "url": "https://247wallst.com/investing/2027/01/01/nvidia-has-lost-nearly-26-this-year-anyone-investing-in-the-stock-should-circle-jan-15/?.tsrc=rss",
+    "sources": "247wallst.com"
    },
    {
     "icon": "“",
-    "text": "Why Savara Stock Flatlined on Thursday",
-    "url": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/?.tsrc=rss",
-    "sources": "fool.com"
+    "text": "How Much Further Could Take-Two Stock Fall?",
+    "url": "https://www.trefis.com/stock/ttwo/articles/640645/how-much-further-could-take-two-stock-fall/2026-12-31?.tsrc=rss",
+    "sources": "trefis.com"
    }
   ],
-  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is -0.96% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks. 10-yr yield is +2.85% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 89.5%. A data surprise could change that price. Possibility, not a call.",
+  "could_move": "The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is -0.96% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way. WTI crude is -1.25% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 89.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2026-12-31T19:27:07-06:00",
-  "posted_at_ct": "Dec 31, 2026, 7:27 PM CT",
+  "posted_at": "2027-01-01T06:57:23-06:00",
+  "posted_at_ct": "Jan 1, 2027, 6:57 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
@@ -128,40 +128,20 @@
  ],
  "news": [
   {
-   "title": "Why Hycroft Mining Stock Eked out a Gain on Thursday",
-   "url": "https://www.fool.com/investing/2026/12/31/why-hycroft-mining-stock-eked-out-a-gain-on-thursday/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-31T19:08:15-06:00",
-   "tickers": [],
-   "direction": "up",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
-   "url": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-31T18:50:02-06:00",
+   "title": "Nike Tops the 2027 Dogs of the Dow. Can It Afford the Dividend?",
+   "url": "https://247wallst.com/investing/2027/01/01/nike-tops-the-2027-dogs-of-the-dow-can-it-afford-the-dividend/?.tsrc=rss",
+   "source": "247wallst.com",
+   "time": "2027-01-01T06:37:23-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Why Savara Stock Flatlined on Thursday",
-   "url": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-31T18:24:21-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
-  },
-  {
-   "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-   "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2026-12-31T18:05:01-06:00",
+   "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
+   "url": "https://247wallst.com/investing/2027/01/01/nvidia-has-lost-nearly-26-this-year-anyone-investing-in-the-stock-should-circle-jan-15/?.tsrc=rss",
+   "source": "247wallst.com",
+   "time": "2027-01-01T06:33:21-06:00",
    "tickers": [
     "NVDA"
    ],
@@ -180,52 +160,42 @@
    ]
   },
   {
-   "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
-   "url": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
-   "source": "Reuters via Investing.com",
-   "time": "2026-12-31T17:48:22-06:00",
+   "title": "How Much Further Could Take-Two Stock Fall?",
+   "url": "https://www.trefis.com/stock/ttwo/articles/640645/how-much-further-could-take-two-stock-fall/2026-12-31?.tsrc=rss",
+   "source": "trefis.com",
+   "time": "2027-01-01T06:32:43-06:00",
    "tickers": [],
    "direction": "down",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
-   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
-   "source": "Investing.com",
-   "time": "2026-12-31T17:39:26-06:00",
+   "title": "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled",
+   "url": "https://www.trefis.com/stock/asts/articles/640675/what-matters-now-for-asts-stock/2026-12-31?.tsrc=rss",
+   "source": "trefis.com",
+   "time": "2027-01-01T06:32:43-06:00",
+   "tickers": [],
+   "direction": "down",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "Humanoid Robots Will Take Over CES 2027. The 1 Stock I'd Buy Before the Show -- and the 1 I'd Avoid.",
+   "url": "https://www.fool.com/investing/2027/01/01/humanoid-robots-will-take-over-ces-2027-the-1-stock-id-buy-before-the-show-and-the-1-id-avoid/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2027-01-01T06:20:02-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
-   "url": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
+   "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+   "url": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
    "source": "Investing.com",
-   "time": "2026-12-31T16:29:33-06:00",
+   "time": "2027-01-01T05:00:16-06:00",
    "tickers": [],
-   "direction": "mixed",
-   "why": "Possibility, not a call. The headline mentions banks, bonds or yields. Those can move financials and rate-sensitive stocks.",
-   "related": [
-    {
-     "name": "10-yr yield",
-     "symbol": "^TNX",
-     "change_pct": 2.85,
-     "price": 5.2,
-     "kind": "rate",
-     "source": "Yahoo Finance",
-     "as_of": "2026-12-31T13:59:54-06:00"
-    }
-   ]
-  },
-  {
-   "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
-   "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
-   "source": "Investing.com",
-   "time": "2026-12-31T15:47:49-06:00",
-   "tickers": [],
-   "direction": "up",
+   "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
@@ -288,55 +258,75 @@
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
+  },
+  {
+   "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
+   "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+   "source": "CNBC",
+   "time": "2026-12-31T12:23:08-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
+  },
+  {
+   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+   "source": "CNBC",
+   "time": "2026-12-31T12:06:35-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
+   "related": []
   }
  ],
- "news_fetched_at": "2026-12-31T19:27:07-06:00",
- "news_fetched_at_ct": "Dec 31, 2026, 7:27 PM CT",
+ "news_fetched_at": "2027-01-01T06:57:23-06:00",
+ "news_fetched_at_ct": "Jan 1, 2027, 6:57 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
    "support": 48800.0,
-   "resistance": 51656.6,
-   "last": 49308.49,
+   "resistance": 51369.38,
+   "last": 49106.6,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T17:50:14-06:00",
+   "as_of": "2026-12-31T23:55:00-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
    "support": 1575.0,
-   "resistance": 1658.9,
-   "last": 1596.07,
+   "resistance": 1654.1,
+   "last": 1592.54,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T17:50:14-06:00",
+   "as_of": "2026-12-31T23:55:00-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
    "support": 58.97,
    "resistance": 63.0,
-   "last": 59.65,
+   "last": 59.85,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T17:50:15-06:00",
+   "as_of": "2026-12-31T23:55:00-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
    "support": 0.7311,
-   "resistance": 0.7767,
-   "last": 0.7388,
+   "resistance": 0.7686,
+   "last": 0.7395,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T17:50:15-06:00",
+   "as_of": "2026-12-31T23:55:00-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
    "support": 0.04572,
-   "resistance": 0.04832,
-   "last": 0.04604,
+   "resistance": 0.04831,
+   "last": 0.04601,
    "source": "Coinbase Exchange",
-   "as_of": "2026-12-31T17:50:15-06:00",
+   "as_of": "2026-12-31T23:55:00-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
