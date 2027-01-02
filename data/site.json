@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T16:20:30-06:00",
- "generated_at_ct": "Jan 1, 2027, 4:20 PM CT",
+ "generated_at": "2027-01-02T00:46:24-06:00",
+ "generated_at_ct": "Jan 2, 2027, 12:46 AM CT",
  "export": {
-  "generated_at": "2027-01-01T16:20:30-06:00",
-  "generated_at_ct": "Jan 1, 2027, 4:20 PM CT",
+  "generated_at": "2027-01-02T00:46:24-06:00",
+  "generated_at_ct": "Jan 2, 2027, 12:46 AM CT",
   "source": "Public RSS and the live market file. Headlines and the brief refresh several times a day."
  },
  "disclaimer": "Info only. Scanner setups are paper-only and have no proven edge yet. Support and resistance are simple recent highs and lows, not backtested levels. possible_direction follows stated keyword or flow/price rules; it is not a forecast. This file contains no account balances, positions, or credentials.",
@@ -18,18 +18,18 @@
     "sources": "Yahoo Finance"
    },
    {
+    "icon": "▼",
+    "text": "Bitcoin -4.36% to $47,174.11 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
+    "icon": "▼",
+    "text": "Ether -3.4% to $1,543.24 versus the prior close",
+    "sources": "Yahoo Finance"
+   },
+   {
     "icon": "▲",
     "text": "10-yr yield +2.85% to 5.2% versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▼",
-    "text": "Bitcoin -2.61% to $48,038.12 versus the prior close",
-    "sources": "Yahoo Finance"
-   },
-   {
-    "icon": "▼",
-    "text": "Ether -1.45% to $1,574.4 versus the prior close",
     "sources": "Yahoo Finance"
    },
    {
@@ -39,36 +39,43 @@
    },
    {
     "icon": "%",
-    "text": "Polymarket, Fed Decision in January?: 25 bps increase 91.5%",
+    "text": "Polymarket, Fed Decision in January?: 25 bps increase 90.5%",
     "sources": "Polymarket Gamma API"
    },
    {
     "icon": "“",
-    "text": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
-    "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/?.tsrc=rss",
+    "text": "3 Top Consumer Stocks to Buy in January and Hold for 10 Years",
+    "url": "https://www.fool.com/investing/2027/01/02/3-top-consumer-stocks-to-buy-in-january-and-hold-for-10-years/?.tsrc=rss",
     "sources": "fool.com"
    },
    {
     "icon": "“",
-    "text": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
-    "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/?.tsrc=rss",
-    "sources": "247wallst.com"
+    "text": "3 Tanker Stocks With Oil Shipping Exposure Investors Should Watch Now",
+    "url": "https://finance.yahoo.com/energy/articles/3-tanker-stocks-oil-shipping-060752934.html?.tsrc=rss",
+    "sources": "Yahoo Finance"
    },
    {
     "icon": "“",
-    "text": "Every major Wall Street S&P 500 price target for 2027",
-    "url": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more?.tsrc=rss",
-    "sources": "thestreet.com"
+    "text": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027",
+    "url": "https://www.fool.com/investing/2027/01/02/prediction-jensen-huang-will-be-out-as-nvidia-s-ceo-again-by-the-end-of-2027/?.tsrc=rss",
+    "sources": "fool.com"
    }
   ],
-  "could_move": "The headline mentions crypto. Any follow-through would be in the coins and in listed proxies. Bitcoin is -2.61% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together. 10-yr yield is +2.85% versus the prior close (Yahoo Finance). Possibility, not a call.",
+  "could_move": "The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way. WTI crude is -1.25% versus the prior close (Yahoo Finance). Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq. Nasdaq is -0.96% versus the prior close (Yahoo Finance). Possibility, not a call. Kalshi prices Hike 25bps at 90.5%. A data surprise could change that price. Possibility, not a call.",
   "watch": "No high or medium impact US release is on the calendar feed right now.",
-  "posted_at": "2027-01-01T16:20:30-06:00",
-  "posted_at_ct": "Jan 1, 2027, 4:20 PM CT",
+  "posted_at": "2027-01-02T00:46:24-06:00",
+  "posted_at_ct": "Jan 2, 2027, 12:46 AM CT",
   "url": "https://www.instagram.com/reel/Dg753QyhL0g/",
   "note": "Templated from live quotes and RSS titles. No figure is added beyond those sources."
  },
  "stock_movers": [
+  {
+   "ticker": "NVDA",
+   "text": "NVDA -1.33% (last 134.85)",
+   "source": "Yahoo Finance",
+   "as_of": "2026-12-31T15:00:00-06:00",
+   "direction": "down"
+  },
   {
    "ticker": "XLI",
    "text": "XLI -1.49% (last 165.39)",
@@ -117,93 +124,89 @@
    "source": "Yahoo Finance (S&P sector ETF)",
    "as_of": "2026-12-31T15:00:00-06:00",
    "direction": "down"
-  },
-  {
-   "ticker": "XLC",
-   "text": "XLC -0.51% (last 113.92)",
-   "source": "Yahoo Finance (S&P sector ETF)",
-   "as_of": "2026-12-31T15:00:00-06:00",
-   "direction": "down"
   }
  ],
  "news": [
   {
-   "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
-   "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/?.tsrc=rss",
+   "title": "3 Top Consumer Stocks to Buy in January and Hold for 10 Years",
+   "url": "https://www.fool.com/investing/2027/01/02/3-top-consumer-stocks-to-buy-in-january-and-hold-for-10-years/?.tsrc=rss",
    "source": "fool.com",
-   "time": "2027-01-01T16:05:09-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
-   "related": [
-    {
-     "name": "Bitcoin",
-     "symbol": "BTC-USD",
-     "change_pct": -2.61,
-     "price": 48038.12,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2027-01-01T15:37:28-06:00"
-    },
-    {
-     "name": "Ether",
-     "symbol": "ETH-USD",
-     "change_pct": -1.45,
-     "price": 1574.4,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2027-01-01T15:37:28-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
-   "url": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/?.tsrc=rss",
-   "source": "247wallst.com",
-   "time": "2027-01-01T16:02:08-06:00",
-   "tickers": [],
-   "direction": "unclear",
-   "why": "Possibility, not a call. The headline mentions crypto. Any follow-through would be in the coins and in listed proxies.",
-   "related": [
-    {
-     "name": "Bitcoin",
-     "symbol": "BTC-USD",
-     "change_pct": -2.61,
-     "price": 48038.12,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2027-01-01T15:37:28-06:00"
-    },
-    {
-     "name": "Ether",
-     "symbol": "ETH-USD",
-     "change_pct": -1.45,
-     "price": 1574.4,
-     "kind": "crypto",
-     "source": "Yahoo Finance",
-     "as_of": "2027-01-01T15:37:28-06:00"
-    }
-   ]
-  },
-  {
-   "title": "Every major Wall Street S&P 500 price target for 2027",
-   "url": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more?.tsrc=rss",
-   "source": "thestreet.com",
-   "time": "2027-01-01T15:50:35-06:00",
+   "time": "2027-01-02T00:35:02-06:00",
    "tickers": [],
    "direction": "unclear",
    "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
    "related": []
   },
   {
-   "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
-   "url": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/?.tsrc=rss",
-   "source": "fool.com",
-   "time": "2027-01-01T15:35:01-06:00",
+   "title": "3 Tanker Stocks With Oil Shipping Exposure Investors Should Watch Now",
+   "url": "https://finance.yahoo.com/energy/articles/3-tanker-stocks-oil-shipping-060752934.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "2027-01-02T00:07:52-06:00",
    "tickers": [],
    "direction": "unclear",
-   "why": "Possibility, not a call. No clear market link in the title. This note does not add a trade.",
-   "related": []
+   "why": "Possibility, not a call. The headline mentions oil. Moves in crude can carry energy stocks one way and fuel users such as airlines the other way.",
+   "related": [
+    {
+     "name": "WTI crude",
+     "symbol": "CL=F",
+     "change_pct": -1.25,
+     "price": 77.94,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-30T02:19:15-06:00"
+    }
+   ]
+  },
+  {
+   "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027",
+   "url": "https://www.fool.com/investing/2027/01/02/prediction-jensen-huang-will-be-out-as-nvidia-s-ceo-again-by-the-end-of-2027/?.tsrc=rss",
+   "source": "fool.com",
+   "time": "2027-01-01T23:20:02-06:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions tech or chips. Those stories often show up in the Nasdaq.",
+   "related": [
+    {
+     "name": "Nasdaq",
+     "symbol": "^IXIC",
+     "change_pct": -0.96,
+     "price": 24493.168,
+     "kind": "index",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-31T16:15:59-06:00"
+    }
+   ]
+  },
+  {
+   "title": "Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending",
+   "url": "https://beincrypto.com/tom-lee-fed-ai-boom-bitcoin/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "source": "beincrypto.com",
+   "time": "2027-01-01T22:32:42-06:00",
+   "tickers": [],
+   "direction": "unclear",
+   "why": "Possibility, not a call. The headline mentions the Fed or interest rates. That can move bond yields, the dollar, gold, stocks and crypto together.",
+   "related": [
+    {
+     "name": "10-yr yield",
+     "symbol": "^TNX",
+     "change_pct": 2.85,
+     "price": 5.2,
+     "kind": "rate",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-31T13:59:54-06:00"
+    },
+    {
+     "name": "Gold",
+     "symbol": "GC=F",
+     "change_pct": 0.13,
+     "price": 3569.0,
+     "kind": "commodity",
+     "source": "Yahoo Finance",
+     "as_of": "2026-12-30T02:19:14-06:00"
+    }
+   ]
   },
   {
    "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
@@ -325,53 +328,53 @@
    ]
   }
  ],
- "news_fetched_at": "2027-01-01T16:20:30-06:00",
- "news_fetched_at_ct": "Jan 1, 2027, 4:20 PM CT",
+ "news_fetched_at": "2027-01-02T00:46:24-06:00",
+ "news_fetched_at_ct": "Jan 2, 2027, 12:46 AM CT",
  "headlines_stale": false,
  "levels": [
   {
    "symbol": "BTC",
-   "support": 47645.0,
-   "resistance": 49656.21,
-   "last": 48048.67,
+   "support": 46346.14,
+   "resistance": 49596.25,
+   "last": 47139.28,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T15:37:36-06:00",
+   "as_of": "2027-01-01T20:29:30-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "ETH",
-   "support": 1560.55,
+   "support": 1523.3,
    "resistance": 1628.04,
-   "last": 1575.08,
+   "last": 1542.46,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T15:37:36-06:00",
+   "as_of": "2027-01-01T20:29:30-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "SOL",
-   "support": 58.99,
+   "support": 57.11,
    "resistance": 61.23,
-   "last": 59.45,
+   "last": 57.95,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T15:37:36-06:00",
+   "as_of": "2027-01-01T20:29:30-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "XRP",
-   "support": 0.735,
+   "support": 0.7158,
    "resistance": 0.7547,
-   "last": 0.7385,
+   "last": 0.7224,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T15:37:36-06:00",
+   "as_of": "2027-01-01T20:29:30-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   },
   {
    "symbol": "DOGE",
-   "support": 0.04426,
+   "support": 0.04308,
    "resistance": 0.04682,
-   "last": 0.04452,
+   "last": 0.04383,
    "source": "Coinbase Exchange",
-   "as_of": "2027-01-01T15:37:36-06:00",
+   "as_of": "2027-01-01T20:29:30-06:00",
    "note": "Coinbase session low and high. Range extremes from the exchange stats, not tested support or resistance."
   }
  ],
